@@ -552,7 +552,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain TWO real-world applications of mixtures: (a) why winter road crews spread **rock salt** onto damp roads when air temperatures drop to −5 °C, and (b) why engineers build bridges from **steel** formulations rather than pure iron.",
         modelAnswer:
-          "(a) Rock salt dissolves in thin surface water to create an impure mixture whose freezing point drops well below −5 °C (down to around −10 °C), stopping dangerous sheet ice from forming. (b) Steel is an engineered alloy formulation containing carefully measured proportions of iron with carbon and chromium. Those precise additions make steel far stronger, harder, and more corrosion-resistant than soft pure iron.",
+          "(a) Rock salt dissolves in thin surface water to create an impure mixture whose freezing point drops well below −5 °C (down to around −10 °C), stopping dangerous sheet ice from forming. (b) Steel is an engineered alloy formulation containing carefully measured proportions of iron with carbon (and, in some steels, other metals such as chromium). Those precise additions make steel far stronger and harder than soft pure iron.",
         markScheme: [
           {
             point:
@@ -566,7 +566,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Gives much greater strength, hardness, and corrosion resistance/durability than pure iron",
+              "Gives much greater strength, hardness and durability than pure iron",
             keywords: ["stronger", "harder", "corrosion", "durable"],
           },
         ],

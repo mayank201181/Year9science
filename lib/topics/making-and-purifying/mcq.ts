@@ -751,7 +751,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Soluble salts are **much less soluble in cold water than in hot water**. As the hot saturated solution cools slowly, it can no longer hold all the dissolved ions, so they arrange neatly into hydrated crystals. A common misconception is thinking solubility rises as water cools or that cooling boils water away.",
+          "Most soluble salts are **less soluble in cold water than in hot water**. As the hot saturated solution cools slowly, it can no longer hold all the dissolved ions, so they arrange neatly into crystals. A common misconception is thinking solubility rises as water cools or that cooling boils water away.",
         hints: [
           "Compare how much salt can dissolve in hot water versus cold water.",
           "What happens to excess dissolved salt ions when the solution can no longer hold them?",
@@ -1058,7 +1058,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "purity-formulations",
         question:
-          "Why is pure iron rarely used on its own for structural bridges, whereas **steel** (an alloy formulation of iron with carefully measured carbon and chromium) is used widely?",
+          "Why is pure iron rarely used on its own for structural bridges, whereas **steel** (an alloy formulation of iron with carefully measured amounts of carbon) is used widely?",
         options: [
           "Pure iron melts at room temperature while steel stays solid",
           "Pure iron is a mixture whose composition changes randomly",
@@ -1067,7 +1067,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Alloys like steel are **formulations**: adding exact, carefully measured amounts of carbon (and other metals) disrupts the regular iron layers, producing a much stronger, harder, corrosion-resistant material engineered for a specific purpose.",
+          "Alloys like steel are **formulations**: adding exact, carefully measured amounts of carbon (and other metals) disrupts the regular iron layers, producing a much stronger, harder material engineered for a specific purpose.",
         hints: [
           "Is steel a pure element or a designed mixture (formulation)?",
           "Think about why engineers add measured percentages of other elements to iron.",
@@ -1193,7 +1193,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Dissolved non-volatile impurity particles sit at the liquid surface and **obstruct** solvent molecules trying to escape into the gas phase, so more thermal energy (a higher temperature) is needed for boiling. A common trap is thinking dissolved impurities weaken surface escape or speed up boiling — the exact opposite happens.",
+          "Dissolved non-volatile impurity particles sit at the liquid surface and **obstruct** solvent molecules trying to escape into the gas phase, so more thermal energy (a higher temperature) is needed for boiling. A common trap is thinking dissolved impurities make surface escape easier or speed up boiling — the exact opposite happens.",
         hints: [
           "Think about what must happen at the liquid surface for molecules to escape as gas.",
           "How do non-volatile solute particles sitting at the surface interfere with escaping water molecules?",

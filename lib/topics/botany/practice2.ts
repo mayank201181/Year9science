@@ -490,7 +490,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Correct uptake rates: 2 mm/min (dark) and 5 mm/min (bright light)",
-            keywords: ["2 mm/min", "5 mm/min", "2", "5"],
+            keywords: ["2 mm/min", "5 mm/min", "2 mm per min", "5 mm per min"],
           },
           {
             point: "Correct percentage increase: ((5 − 2) ÷ 2) × 100 = 150%",

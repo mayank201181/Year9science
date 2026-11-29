@@ -742,7 +742,7 @@ export const mcqPapers: Paper[] = [
         options: ["5.6 m", "180 m", "18 m", "42.5 m"],
         answerIndex: 2,
         explanation:
-          "Rearranging {{W = F * d}} gives {{d = W / F = 45 000 / 2500 = 18 \"m\"}}. Choosing 180 m drops a zero during division, while 42.5 m subtracts 2.5 from 45 instead of dividing.",
+          "Rearranging {{W = F * d}} gives {{d = W / F = 45 000 / 2500 = 18 \"m\"}}. Choosing 180 m adds an extra zero during division, while 42.5 m subtracts 2.5 from 45 instead of dividing.",
         hints: [
           "Rearrange {{W = F * d}} to make distance {{d}} the subject.",
           "Divide 45 000 J by 2500 N carefully, cancelling two zeros first.",
@@ -1033,13 +1033,13 @@ export const mcqPapers: Paper[] = [
         question: "An MRT train slows down approaching a station using **regenerative braking** instead of friction pads alone. Which main store transfer does regenerative braking achieve?",
         options: [
           "Chemical store of the battery into gravitational potential store of the rails",
-          "Kinetic store of the train into chemical or electrical energy stored for reuse",
+          "Kinetic store of the train, sent electrically to batteries or other trains for reuse",
           "Nuclear store of the motor into elastic potential store of the train wheels",
           "Thermal store of the surrounding air back into the kinetic store of the train",
         ],
         answerIndex: 1,
         explanation:
-          "Regenerative braking runs the traction motor in reverse as a generator, shifting energy from the train's **kinetic store** via electrical working back into chemical/electrical stores for reuse. A common misconception is assuming braking can pull random thermal energy out of cool air back into useful motion.",
+          "Regenerative braking runs the traction motor in reverse as a generator, shifting energy from the train's **kinetic store** via electrical working back to the power supply, where it can charge batteries (a chemical store) or run other trains. A common misconception is assuming braking can pull random thermal energy out of cool air back into useful motion.",
         hints: [
           "Which energy store decreases whenever a moving train slows down?",
           "Instead of wasting all that energy as heat in brake pads, where does a generator send it?",
@@ -2050,7 +2050,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "At 25% efficiency, total input = {{200 / 0.25 = 800 \"J\"}}. At 50% efficiency, total input = {{200 / 0.50 = 400 \"J\"}}. Energy saved per cycle = {{800 - 400 = 400 \"J\"}}. Choosing 800 J gives the old input rather than the saving, while 100 J multiplies by efficiency instead of dividing.",
+          "At 25% efficiency, total input = {{200 / 0.25 = 800 \"J\"}}. At 50% efficiency, total input = {{200 / 0.50 = 400 \"J\"}}. Energy saved per cycle = {{800 - 400 = 400 \"J\"}}. Choosing 800 J gives the old input rather than the saving, while 200 J simply repeats the useful work rather than finding the saving.",
         hints: [
           "Calculate the old total input using {{200 / 0.25}} and the new total input using {{200 / 0.50}}.",
           "Subtract the new input from the old input to find the energy saved.",

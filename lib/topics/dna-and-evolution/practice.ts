@@ -252,7 +252,7 @@ export const practice: TopicPractice = {
             "Remember Photo 51 from King's College London (1952) and the Cambridge 3D model (1953).",
             "What structural shape did they deduce?",
           ],
-          explanation: "**Rosalind Franklin** (with Maurice Wilkins) captured **Photo 51** via X-ray diffraction, providing the helical measurements that enabled **Watson and Crick** (1953) to construct the 3D **double-helix** model.",
+          explanation: "**Rosalind Franklin** (working in the same King's College unit as Maurice Wilkins) captured **Photo 51** via X-ray diffraction, providing the helical measurements that enabled **Watson and Crick** (1953) to construct the 3D **double-helix** model.",
         },
         {
           id: "dna-and-evolution-p1-q06",

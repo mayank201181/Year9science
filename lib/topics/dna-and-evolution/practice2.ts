@@ -54,7 +54,7 @@ export const morePapers: Paper[] = [
           "Recall the imaging technique and famous photograph captured at King's College London in 1952.",
           "Explain what Watson and Crick built in Cambridge in 1953 using those measurements and Chargaff's base ratios.",
         ],
-        modelAnswer: "At King's College London in 1952, Rosalind Franklin and Maurice Wilkins produced sharp X-ray diffraction images of DNA, notably Photo 51, whose X-shaped cross proved DNA had a uniform helical form. In 1953 at Cambridge, James Watson and Francis Crick combined Franklin's X-ray measurements with Chargaff's base-pairing ratios to construct the 3D model. Together this work established that DNA is a two-stranded double helix.",
+        modelAnswer: "At King's College London in 1952, Rosalind Franklin and Maurice Wilkins produced sharp X-ray diffraction images of DNA, notably Franklin's Photo 51, whose X-shaped cross proved DNA had a uniform helical form. In 1953 at Cambridge, James Watson and Francis Crick combined Franklin's X-ray measurements with Chargaff's base-pairing ratios to construct the 3D model. Together this work established that DNA is a two-stranded double helix.",
         markScheme: [
           { point: "Franklin and Wilkins captured X-ray diffraction images (Photo 51) proving DNA is helical", keywords: ["x-ray", "diffraction", "photo 51"] },
           { point: "Watson and Crick used these measurements (with Chargaff's ratios) to build the 3D model in 1953", keywords: ["3d model", "construct", "built", "chargaff"] },

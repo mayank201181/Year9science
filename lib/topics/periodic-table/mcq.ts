@@ -966,7 +966,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "group7-group0",
-        question: "A student tests an unknown colourless halide salt solution (KX) with two reagents: adding chlorine water turns it brown, AND adding bromine water also turns it brown. What is the unknown salt KX?",
+        question: "A student tests an unknown colourless halide salt solution (KX) with two reagents: adding chlorine water turns it brown, AND adding bromine water also causes a displacement reaction that turns it brown. What is the unknown salt KX?",
         options: [
           "Potassium iodide (KI)",
           "Potassium bromide (KBr)",
@@ -1059,7 +1059,7 @@ export const mcqPapers: Paper[] = [
           "Which pair shares the exact same number of outer-shell electrons?",
         ],
         explanation:
-          "Fluorine (2,7) and chlorine (2,8,7) both have 7 outer-shell electrons, placing them in Group 7 with matching chemical behaviour. All other pairs sit in adjacent groups within the same period.",
+          "Fluorine (2,7) and chlorine (2,8,7) both have 7 outer-shell electrons, placing them in Group 7 with matching chemical behaviour. All other pairs sit in different groups: carbon/nitrogen and lithium/beryllium are neighbours in Period 2, while neon (Group 0, Period 2) and sodium (Group 1, Period 3) are in different periods.",
       },
       {
         id: "periodic-table-m3-q13",
@@ -1534,7 +1534,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "mendeleev-layout",
-        question: "In 1869 Dmitri Mendeleev predicted two undiscovered elements he nicknamed eka-aluminium and eka-silicon. Which pair of real elements later filled those exact gaps?",
+        question: "Between 1869 and 1871 Dmitri Mendeleev predicted two undiscovered elements he nicknamed eka-aluminium and eka-silicon. Which pair of real elements later filled those exact gaps?",
         options: [
           "Lithium and potassium",
           "Chlorine and bromine",
@@ -2344,7 +2344,7 @@ export const mcqPapers: Paper[] = [
           "Check each ion by adjusting neutral atomic number for its charge (lose for +, gain for −).",
         ],
         explanation:
-          "Na⁺ (11 − 1 = 10 e⁻), F⁻ (9 + 1 = 10 e⁻), and neutral Ne (10 e⁻) all have 10 electrons arranged as 2,8. In the other sets, K⁺, Cl⁻, and Ar have 18 electrons (2,8,8), while Li⁺ and He have only 2 electrons.",
+          "Na⁺ (11 − 1 = 10 e⁻), F⁻ (9 + 1 = 10 e⁻), and neutral Ne (10 e⁻) all have 10 electrons arranged as 2,8. Each other set mixes configurations: K⁺ and Cl⁻ are 2,8,8 but Ne is 2,8; Cl⁻ and Ar are 2,8,8 but Mg²⁺ is 2,8; Li⁺ and He are 2 but F⁻ is 2,8.",
       },
       {
         id: "periodic-table-m6-q16",

@@ -936,7 +936,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "hydrocarbons-alkanes",
         question:
-          "A student claims: 'Crude oil is a pure compound made of identical alkane molecules, which is why it burns at one exact temperature.' What is wrong with this claim?",
+          "A student claims: 'Crude oil is a pure compound made of identical alkane molecules, which is why it boils at one exact temperature.' What is wrong with this claim?",
         options: [
           "Crude oil is actually an element rather than a compound",
           "Crude oil is a mixture of many hydrocarbons with different boiling points",
@@ -1020,7 +1020,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "combustion-pollution",
         question:
-          "In the balanced complete combustion equation for **butane ({{2C_4H_{10}}})**:\n{{2C_4H_{10} + xO_2 -> 8CO_2 + 10H_2O}}\nWhat is the value of {{x}}?",
+          "In the balanced complete combustion equation for **butane ({{C_4H_{10}}})**:\n{{2C_4H_{10} + xO_2 -> 8CO_2 + 10H_2O}}\nWhat is the value of {{x}}?",
         options: ["9", "13", "18", "26"],
         answerIndex: 1,
         explanation:
@@ -1522,7 +1522,7 @@ export const mcqPapers: Paper[] = [
           "Which pair correctly matches one pollutant causing **photochemical smog** and one pollutant causing **global dimming**?",
         options: [
           "Carbon dioxide causes photochemical smog; methane causes global dimming",
-          "Carbon monoxide causes photochemical smog; sulfur dioxide causes global dimming",
+          "Carbon monoxide causes photochemical smog; nitrogen gas causes global dimming",
           "Nitrogen oxides cause photochemical smog; soot particulates cause global dimming",
           "Sulfur dioxide causes photochemical smog; carbon dioxide causes global dimming",
         ],
@@ -1619,7 +1619,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "cracking-alkenes",
         question:
-          "One molecule of **pentadecane ({{C_{15}H_{32}}})** cracks into **one molecule of heptane ({{C_7H_{16}}})**, **one molecule of ethene ({{C_2H_4}}})**, and **TWO identical molecules of alkene Q**. What is the formula of **Q**?",
+          "One molecule of **pentadecane ({{C_{15}H_{32}}})** cracks into **one molecule of heptane ({{C_7H_{16}}})**, **one molecule of ethene ({{C_2H_4}})**, and **TWO identical molecules of alkene Q**. What is the formula of **Q**?",
         options: ["C₃H₆", "C₆H₁₂", "C₃H₈", "C₂H₄"],
         answerIndex: 0,
         explanation:

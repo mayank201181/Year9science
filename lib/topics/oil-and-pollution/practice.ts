@@ -100,7 +100,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 0,
       explanation:
-        "**Carbon monoxide (CO)** forms when carbon fuels burn in limited oxygen. It binds irreversibly to haemoglobin, blocking oxygen transport around the body.",
+        "**Carbon monoxide (CO)** forms when carbon fuels burn in limited oxygen. It binds very tightly to haemoglobin, blocking oxygen transport around the body.",
       hints: [
         "Compare complete combustion (CO₂) with incomplete combustion (limited O₂).",
         "Which colourless, odourless gas stops red blood cells carrying oxygen?",
@@ -870,7 +870,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 1,
           explanation:
-            "Crude oil naturally contains almost exclusively saturated alkanes; fractional distillation only sorts them physically. **Steam cracking** chemically decomposes long alkanes at ~850 °C by breaking {{C-C}} bonds to generate abundant **alkenes**.",
+            "Crude oil naturally contains very few alkenes; fractional distillation only sorts them physically. **Steam cracking** chemically decomposes long alkanes at ~850 °C by breaking {{C-C}} bonds to generate abundant **alkenes**.",
           hints: [
             "Does crude oil naturally contain large quantities of ethene before cracking?",
             "Compare physical separation vs chemical bond-breaking.",
@@ -1026,7 +1026,7 @@ export const practice: TopicPractice = {
       guideRef: "cracking-alkenes",
       strategy: "Conserve both C and H simultaneously",
       question:
-        "One molecule of eicosane ({{C_{20}H_{42}}}) is cracked to yield **one** molecule of **octane ({{C_8H_{18}}})**, **one** molecule of **butene ({{C_4H_8}}})**, and **{{k}}** molecules of **ethene ({{C_2H_4}})**. Find the integer value of {{k}}.",
+        "One molecule of eicosane ({{C_{20}H_{42}}}) is cracked to yield **one** molecule of **octane ({{C_8H_{18}}})**, **one** molecule of **butene ({{C_4H_8}})**, and **{{k}}** molecules of **ethene ({{C_2H_4}})**. Find the integer value of {{k}}.",
       answer: { type: "number", value: 4, display: "4" },
       traps: [
         {

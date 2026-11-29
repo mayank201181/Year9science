@@ -88,14 +88,14 @@ export const morePapers: Paper[] = [
           "Connect reduced thermal dissipation to the definition of efficiency.",
         ],
         modelAnswer:
-          "In standard bicycle friction brakes, rubbing pads do mechanical work that transfers the bicycle's kinetic store into the thermal store of the pads, rims, and surrounding air as wasted heat. In regenerative braking, the train's electric motor runs in reverse as a generator, shifting the kinetic store via electrical working back into a chemical or electrical store for later reuse. Because less kinetic energy is dissipated thermally, a higher proportion of the total input energy is used usefully, raising overall efficiency.",
+          "In standard bicycle friction brakes, rubbing pads do mechanical work that transfers the bicycle's kinetic store into the thermal store of the pads, rims, and surrounding air as wasted heat. In regenerative braking, the train's electric motor runs in reverse as a generator, shifting energy from the kinetic store via electrical working back to the power supply, where it can charge batteries (a chemical store) or run other trains. Because less kinetic energy is dissipated thermally, a higher proportion of the total input energy is used usefully, raising overall efficiency.",
         markScheme: [
           {
             point: "Friction braking shifts kinetic energy into the thermal store of pads/wheels/air (wasted dissipation)",
             keywords: ["thermal store", "wasted heat", "dissipated"],
           },
           {
-            point: "Regenerative braking runs the motor as a generator, shifting kinetic energy via electrical working back to a chemical/electrical store",
+            point: "Regenerative braking runs the motor as a generator, shifting kinetic energy via electrical working back to the supply or batteries (chemical store) for reuse",
             keywords: ["generator", "electrical working", "reuse"],
           },
           {
@@ -501,7 +501,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "work-power-resources",
         question:
-          "A 1000 kg car travels at 10 m/s and later accelerates to 20 m/s. (a) Calculate the car's kinetic energy at both speeds using {{E_k = 1/2 m v^2}}. (b) If the brakes exert a constant opposing force of 5000 N, calculate the braking distance at both speeds and explain why doubling speed quadruples stopping distance. [4 marks]",
+          "A 1000 kg car travels at 10 m/s and later accelerates to 20 m/s. (a) Calculate the car's kinetic energy at both speeds using {{E_k = 1/2 m v^2}}. (b) If the brakes exert a constant opposing force of 5000 N, calculate the braking distance at both speeds and explain why doubling speed quadruples braking distance. [4 marks]",
         marks: 4,
         hints: [
           "Substitute v = 10 and v = 20 separately into {{E_k = 1/2 * m * v^2}}, remembering to square speed first.",

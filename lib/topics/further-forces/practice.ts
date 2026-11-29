@@ -764,7 +764,7 @@ export const practice: TopicPractice = {
           question:
             "A hiker seals an empty plastic water bottle tightly at the top of a 4000 m mountain and brings it down to sea level. Explain why the bottle collapses inward by the time they reach the coast.",
           modelAnswer:
-            "At high altitude atmospheric pressure is much lower, so the air trapped inside the sealed bottle is at low pressure. Back at sea level, outside atmospheric pressure is far greater because there is a greater weight of denser air overhead. Outside air molecules therefore strike the exterior walls more frequently and harder than internal particles hit the inside, creating an unbalanced inward force that crushes the bottle.",
+            "At high altitude atmospheric pressure is much lower, so the air trapped inside the sealed bottle is at low pressure. Back at sea level, outside atmospheric pressure is far greater because there is a greater weight of denser air overhead. Outside air molecules therefore strike the exterior walls more frequently than internal particles hit the inside, creating an unbalanced inward force that crushes the bottle.",
           markScheme: [
             {
               point: "Trapped air inside the bottle was sealed at low mountain atmospheric pressure.",

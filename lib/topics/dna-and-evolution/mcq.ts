@@ -483,7 +483,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Compare the generation time of a bacterium (~20 minutes) with an elephant (~15 years).",
+          "Compare the generation time of a bacterium (~20 minutes) with an elephant (~20–25 years).",
           "How does fast reproduction affect the speed of natural selection?",
         ],
         explanation: "Because bacteria divide roughly every **20 minutes**, thousands of generations pass in a single year — creating frequent random mutations and allowing resistant alleles to sweep through a population very rapidly.",
@@ -792,7 +792,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: ["What conditions do decomposer bacteria and fungi need in order to rot a dead organism?"],
-        explanation: "Decomposers need **oxygen, water, and warmth** to decay organic tissue. Amber (like glacial ice and acidic peat bogs) seals out air and water, halting decay so the organism stays intact.",
+        explanation: "Decomposers need **oxygen, water, and warmth** to decay organic tissue. Amber seals out air and water (glacial ice and acidic peat bogs likewise stop decomposers through cold, lack of oxygen or acidity), halting decay so the organism stays intact.",
       },
       {
         id: "dna-and-evolution-m3-q03",
@@ -891,7 +891,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "fossils-extinction-biodiversity",
-        question: "The flightless **dodo** of Mauritius went extinct within 100 years of human arrival in the 1600s. Which combination of factors caused its rapid extinction?",
+        question: "The flightless **dodo** of Mauritius went extinct within about 100 years of human arrival around 1600. Which combination of factors caused its rapid extinction?",
         options: [
           "A sudden volcanic ice age freezing the entire Indian Ocean",
           "Over-hunting by humans combined with invasive rats and pigs eating dodo eggs",
@@ -1274,7 +1274,7 @@ export const mcqPapers: Paper[] = [
           "Match King's College London (1952 X-ray diffraction, Photo 51) to the right scientists.",
           "Match Cambridge University (1953 3D double-helix model) to the right pair.",
         ],
-        explanation: "**Rosalind Franklin** and **Maurice Wilkins** captured X-ray diffraction evidence (Photo 51) at King's College London in 1952, which **James Watson** and **Francis Crick** combined with Chargaff's base ratios in Cambridge (1953) to construct the 3D **double-helix** model. Crediting only Watson and Crick omits Franklin's vital experimental proof.",
+        explanation: "**Rosalind Franklin** and **Maurice Wilkins** captured X-ray diffraction evidence at King's College London in 1952 (including Franklin's Photo 51), which **James Watson** and **Francis Crick** combined with Chargaff's base ratios in Cambridge (1953) to construct the 3D **double-helix** model. Crediting only Watson and Crick omits Franklin's vital experimental proof.",
       },
       {
         id: "dna-and-evolution-m4-q09",
@@ -1781,7 +1781,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Compare how quickly bacteria evolve (~20 min per generation) vs elephants or polar bears (~10–15 years per generation).",
+          "Compare how quickly bacteria evolve (~20 min per generation) vs elephants or polar bears (~10–25 years per generation).",
           "What happens if the habitat changes faster than advantageous alleles can spread?",
         ],
         explanation: "Evolution by natural selection operates across **generations**. Because large mammals reproduce slowly, **rapid environmental change** can outpace their ability to shift allele frequencies, leading to population collapse and **extinction**.",
@@ -2188,7 +2188,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "variation-inheritance",
-        question: "In Labrador retrievers, black coat (`B`) is dominant over yellow coat (`b`). A black dog is crossed with a yellow dog (`bb`) across several litters, producing **14 black and 16 yellow puppies**. If two of those **black puppies** later breed and have **12 puppies**, how many are expected to have **black coats**?",
+        question: "In one dog breed, black coat (`B`) is dominant over yellow coat (`b`). A black dog is crossed with a yellow dog (`bb`) across several litters, producing **14 black and 16 yellow puppies**. If two of those **black puppies** later breed and have **12 puppies**, how many are expected to have **black coats**?",
         options: [
           "6 black puppies",
           "9 black puppies",

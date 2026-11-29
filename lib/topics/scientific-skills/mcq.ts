@@ -606,7 +606,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "diagrams-tables-calculations",
         question: "Three trials at 50 °C give `11.4 s`, `11.8 s`, and `11.6 s`, while at 30 °C a student writes `24.1 s`, `24.5 s`, `36.9 s`, and `24.3 s`. How many seconds faster is the true mean at 50 °C than at 30 °C?",
         options: [
-          "15.8 s faster",
+          "15.9 s faster",
           "12.7 s faster",
           "13.1 s faster",
           "11.6 s faster",
@@ -617,7 +617,7 @@ export const mcqPapers: Paper[] = [
           "Next exclude the anomaly 36.9 s at 30 °C and find the mean of the 3 concordant trials.",
           "Subtract the 50 °C mean from the 30 °C mean.",
         ],
-        explanation: "Mean at 50 °C = (11.4 + 11.8 + 11.6) ÷ 3 = 11.6 s. Excluding anomaly 36.9 s at 30 °C gives (24.1 + 24.5 + 24.3) ÷ 3 = 24.3 s. Difference = 24.3 − 11.6 = **12.7 s faster**. Keeping the anomaly wrongly gives 15.8 s.",
+        explanation: "Mean at 50 °C = (11.4 + 11.8 + 11.6) ÷ 3 = 11.6 s. Excluding anomaly 36.9 s at 30 °C gives (24.1 + 24.5 + 24.3) ÷ 3 = 24.3 s. Difference = 24.3 − 11.6 = **12.7 s faster**. Keeping the anomaly wrongly gives 15.9 s.",
       },
       {
         id: "scientific-skills-m2-q14",
@@ -1118,7 +1118,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "evaluating-techniques",
-        question: "A pupil switches from a `100 cm³` measuring cylinder (`1 cm³` divisions) to a `50 cm³` burette (`0.1 cm³` divisions) to deliver `25.0 cm³` of alkali. However, an air bubble stays trapped below the burette tap, making every delivered volume `1.5 cm³` smaller than read. How are **resolution** and **accuracy** affected?",
+        question: "A pupil switches from a `100 cm³` measuring cylinder (`1 cm³` divisions) to a `50 cm³` burette (`0.1 cm³` divisions) to deliver `25.0 cm³` of alkali. However, an air bubble trapped below the burette tap escapes during each delivery, making every delivered volume `1.5 cm³` smaller than read. How are **resolution** and **accuracy** affected?",
         options: [
           "Both resolution and accuracy improve automatically because burettes are finer",
           "Resolution decreases while accuracy stays unaffected by the trapped air bubble",

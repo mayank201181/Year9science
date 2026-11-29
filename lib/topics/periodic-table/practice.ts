@@ -30,7 +30,7 @@ export const practice: TopicPractice = {
       question: "Write the electronic configuration of a neutral chlorine atom (atomic number 17), separating shell counts with commas.",
       answer: {
         type: "text",
-        accept: ["2,8,7", "2.8.7", "2-8-7"],
+        accept: ["2,8,7", "2.8.7", "2-8-7", "2, 8, 7"],
         display: "2,8,7",
       },
       traps: [
@@ -185,7 +185,7 @@ export const practice: TopicPractice = {
       difficulty: "warmup",
       guideRef: "group7-group0",
       question: "Which Group number contains the unreactive monatomic noble gases helium, neon, and argon?",
-      answer: { type: "number", value: 0, display: "0" },
+      answer: { type: "text", accept: ["0", "18", "group 0", "group 18"], display: "0" },
       hints: [
         "It sits on the far right edge of the Periodic Table.",
       ],
@@ -232,7 +232,7 @@ export const practice: TopicPractice = {
           question: "Write the electronic configuration of a neutral sulfur atom (atomic number 16), separated by commas.",
           answer: {
             type: "text",
-            accept: ["2,8,6", "2.8.6", "2-8-6"],
+            accept: ["2,8,6", "2.8.6", "2-8-6", "2, 8, 6"],
             display: "2,8,6",
           },
           traps: [
@@ -496,7 +496,7 @@ export const practice: TopicPractice = {
           question: "Neon (atomic number 10) sits in Group 0 and Period 2. Write the electronic configuration of a neutral neon atom, separated by commas.",
           answer: {
             type: "text",
-            accept: ["2,8", "2.8", "2-8"],
+            accept: ["2,8", "2.8", "2-8", "2, 8"],
             display: "2,8",
           },
           hints: [

@@ -180,10 +180,10 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "pressure-solids-fluids",
-        question: "Three identical small holes are punched vertically down the side of a tall water bottle (top, middle and bottom). Which jet shoots out the **farthest** horizontally, and why?",
+        question: "Three identical small holes are punched vertically down the side of a tall water bottle (top, middle and bottom). Which jet leaves the bottle at the **greatest speed**, and why?",
         options: [
           "The top hole, because atmospheric air pushes down directly on the water",
-          "All three shoot equally far, because water pressure is identical everywhere",
+          "All three leave equally fast, because water pressure is identical everywhere",
           "The bottom hole, because liquid pressure increases with depth below the surface",
           "The middle hole, because gravity pulls sideways most strongly at half height",
         ],
@@ -345,7 +345,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "In **elastic deformation**, an object obeys Hooke's Law and **returns to its exact original length** once the stretching force is removed. Choosing that it stays permanently stretched confuses elastic deformation with **plastic (inelastic) deformation**.",
+          "In **elastic deformation**, an object **returns to its exact original length** once the stretching force is removed. Choosing that it stays permanently stretched confuses elastic deformation with **plastic (inelastic) deformation**.",
         hints: [
           "Contrast the two types of deformation: elastic vs plastic (inelastic).",
           "Does an elastic spring recover its starting length after unloading?",

@@ -44,7 +44,7 @@ export const mcqPapers: Paper[] = [
           "Sunlight must pass through the upper epidermis to reach the main photosynthesising cells underneath.",
         ],
         explanation:
-          "Upper epidermal cells are flat and transparent without chloroplasts so light passes straight through to the palisade mesophyll below. Water loss is prevented by the waxy cuticle rather than the absence of chloroplasts.",
+          "Upper epidermal cells are flat and transparent without chloroplasts so light passes straight through to the palisade mesophyll below. Gas and water loss through the top surface are limited by the waxy cuticle, not by the absence of chloroplasts.",
       },
       {
         id: "botany-m1-q03",

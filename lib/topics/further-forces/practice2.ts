@@ -571,10 +571,10 @@ export const morePapers: Paper[] = [
           "For (2), never say 'suction pulls' — compare the low pressure under the cup with the ~101 kPa atmospheric pressure outside.",
         ],
         modelAnswer:
-          "(1) As the aeroplane climbs to higher altitude, there is less air overhead so outside atmospheric pressure drops below the higher-pressure air trapped inside the middle ear, pushing the eardrum outward until air escapes to equalise the pressure (the pop). (2) Pressing a suction cup flat forces air out from underneath, creating a region of very low pressure inside the cup. Much higher outside atmospheric pressure (~101 kPa) then pushes the cup inward against the glass with a large net force, holding it tightly in place.",
+          "(1) As the aeroplane climbs to higher altitude, there is less air overhead so outside atmospheric pressure falls and the cabin pressure is allowed to fall with it, dropping below the higher-pressure air trapped inside the middle ear, pushing the eardrum outward until air escapes to equalise the pressure (the pop). (2) Pressing a suction cup flat forces air out from underneath, creating a region of very low pressure inside the cup. Much higher outside atmospheric pressure (~101 kPa) then pushes the cup inward against the glass with a large net force, holding it tightly in place.",
         markScheme: [
           {
-            point: "Climbing to higher altitude lowers outside atmospheric pressure below trapped middle-ear pressure, making the eardrum bulge until pressures equalise.",
+            point: "Climbing to higher altitude lowers cabin air pressure below trapped middle-ear pressure, making the eardrum bulge until pressures equalise.",
             keywords: ["higher altitude", "middle ear", "equalise", "eardrum"],
           },
           {

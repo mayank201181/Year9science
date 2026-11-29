@@ -352,7 +352,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "One coulomb of charge flowing past a point per second",
           "One joule of energy transferred per coulomb of charge",
-          "One volt of potential difference across one ohm of wire",
+          "One volt of potential difference per ampere of current",
           "One joule of energy transferred every single second",
         ],
         answerIndex: 3,
@@ -1132,7 +1132,7 @@ export const mcqPapers: Paper[] = [
           "One joule of energy transferred per coulomb of charge",
           "One coulomb of charge passing a circuit point each second",
           "One joule of energy transferred by a device each second",
-          "One ohm of resistance opposing each ampere of current",
+          "One ohm of resistance per ampere of current",
         ],
         answerIndex: 0,
         hints: [
@@ -1746,7 +1746,7 @@ export const mcqPapers: Paper[] = [
           "Convert your time from seconds into minutes (÷ 60).",
         ],
         explanation:
-          "Convert {{144 kJ = 144000}} J. Time in seconds is {{t = 144000 / 1200 = 120}} s = 2 minutes. Answering 120 minutes forgets the seconds-to-minutes conversion, while 0.12 forgets to convert kJ to J.",
+          "Convert {{144 kJ = 144000}} J. Time in seconds is {{t = 144000 / 1200 = 120}} s = 2 minutes. Answering 120 minutes forgets the seconds-to-minutes conversion, while 0.12 forgets to convert kJ to J and also skips the seconds-to-minutes step.",
       },
       {
         id: "further-electricity-m5-q17",

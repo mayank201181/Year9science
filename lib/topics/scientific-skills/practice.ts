@@ -611,7 +611,7 @@ export const practice: TopicPractice = {
           kind: "mcq",
           difficulty: "core",
           guideRef: "evaluating-techniques",
-          question: "A pupil boils water over a Bunsen burner to keep a reaction tube at `40 °C`, but the temperature fluctuates between `35 °C` and `47 °C`. What is the best concrete improvement?",
+          question: "A pupil heats water over a Bunsen burner to keep a reaction tube at `40 °C`, but the temperature fluctuates between `35 °C` and `47 °C`. What is the best concrete improvement?",
           options: [
             "Stir the water faster with a plastic ruler during the reaction",
             "Use a thermostatically controlled electric water bath set to 40 °C",
