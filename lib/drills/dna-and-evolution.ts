@@ -43,12 +43,12 @@ const TRAITS: readonly TraitSpec[] = [
   { organism: "rabbits", domLetter: "L", recLetter: "l", domPheno: "long ears", recPheno: "short ears" },
   { organism: "fruit flies", domLetter: "W", recLetter: "w", domPheno: "normal wings", recPheno: "vestigial wings" },
   { organism: "tomato plants", domLetter: "R", recLetter: "r", domPheno: "red fruit", recPheno: "yellow fruit" },
-  { organism: "humans", domLetter: "D", recLetter: "d", domPheno: "dimples", recPheno: "no dimples" },
-  { organism: "humans", domLetter: "F", recLetter: "f", domPheno: "healthy (unaffected)", recPheno: "cystic fibrosis" },
+  { organism: "sheep", domLetter: "W", recLetter: "w", domPheno: "white wool", recPheno: "black wool" },
+  { organism: "maize plants", domLetter: "P", recLetter: "p", domPheno: "purple kernels", recPheno: "yellow kernels" },
   { organism: "dogs", domLetter: "S", recLetter: "s", domPheno: "short fur", recPheno: "long fur" },
   { organism: "beetles", domLetter: "G", recLetter: "g", domPheno: "green shell", recPheno: "brown shell" },
   { organism: "cats", domLetter: "H", recLetter: "h", domPheno: "short hair", recPheno: "long hair" },
-  { organism: "snapdragons", domLetter: "A", recLetter: "a", domPheno: "axial flowers", recPheno: "terminal flowers" },
+  { organism: "pea plants", domLetter: "A", recLetter: "a", domPheno: "axial flowers", recPheno: "terminal flowers" },
 ];
 
 function makeSeq(rng: { pick<T>(items: readonly T[]): T }, len: number): string[] {
@@ -323,7 +323,7 @@ export const drills: Drill[] = [
       const hab = rng.pick(habitats);
 
       if (tier === 1) {
-        const start = rng.pick([20, 25, 40, 50, 80, 100]);
+        const start = rng.pick([20, 40, 60, 80, 100, 200]);
         const pctSurv = rng.pick([20, 25, 30, 40, 50, 60, 70, 75, 80, 85, 90]);
         const surv = clean((start * pctSurv) / 100, 1);
         const eaten = clean(start - surv, 1);
@@ -457,7 +457,7 @@ export const drills: Drill[] = [
 
       if (tier === 1) {
         if (rng.bool(0.5)) {
-          const oldFossil = rng.pick(["trilobite", "ammonite", "ancient fern", "armoured fish", "early reptile"]);
+          const oldFossil = rng.pick(["coral", "brachiopod shell", "sea snail shell", "sponge", "sea lily (crinoid)"]);
           const youngFossil = rng.pick(["dinosaur", "Archaeopteryx", "early horse", "sabre-toothed cat", "woolly mammoth"]);
           const youngAge = rng.int(12, 165);
           const gap = rng.int(25, 290);
@@ -469,7 +469,7 @@ export const drills: Drill[] = [
             solution: [`Age difference = ${oldAge} − ${youngAge} = **${gap}** million years.`],
           };
         }
-        const total = rng.pick([100, 150, 200, 250, 300, 400, 500, 600]);
+        const total = rng.pick([100, 200, 300, 400, 500, 600]);
         const extPct = rng.pick([60, 70, 75, 80, 85, 90, 95]);
         const survPct = 100 - extPct;
         const survivors = clean((total * survPct) / 100, 1);

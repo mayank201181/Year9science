@@ -540,7 +540,7 @@ export const guide: TopicGuide = {
         {
           title: "Explaining Static Charging Without Saying Protons Move",
           problem:
-            "A pupil rubs a perspex (acetate) rod with a dry woollen cloth. The perspex rod becomes positively charged. Explain how this happens.",
+            "A pupil rubs a perspex (acrylic) rod with a dry woollen cloth. The perspex rod becomes positively charged. Explain how this happens.",
           steps: [
             "Friction between the two insulators transfers **electrons**.",
             "Negatively charged **electrons move OFF the perspex rod** onto the woollen cloth.",
@@ -563,7 +563,7 @@ export const guide: TopicGuide = {
         "When explaining how an object becomes positively charged by friction, NEVER write 'it gained protons'—always write 'it **lost electrons**'.",
       ],
       thinkDeeper:
-        "Why does a plastic-cased toaster NOT exist, whereas a plastic-cased phone charger needs only a 2-pin plug (or a plastic earth pin) in Singapore?",
+        "Why must a metal-cased toaster have an earth wire, whereas a plastic-cased phone charger needs only a 2-pin plug (or a plastic earth pin) in Singapore?",
     },
   ],
 
@@ -673,7 +673,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "USB-C Fast Charging & Power",
-        detail: "Since {{P = I * V}}, doubling a charger's voltage from 5 V to 20 V lets a laptop draw 60 W at just 3 A instead of 12 A—keeping cables thin and cool!",
+        detail: "Since {{P = I * V}}, raising a charger's voltage from 5 V to 20 V (four times higher) lets a laptop draw 60 W at just 3 A instead of 12 A—keeping cables thin and cool!",
         emoji: "📱",
       },
     ],

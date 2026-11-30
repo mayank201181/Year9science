@@ -23,7 +23,7 @@ export const guide: TopicGuide = {
       },
       body: `A **salt** is an ionic compound formed when the hydrogen ions ({{H^+}}) of an acid are replaced by metal ions (or ammonium ions). You can make soluble salts by reacting an acid with a metal, an insoluble metal oxide/hydroxide (a **base**), or a metal carbonate.
 
-### 1. The Three General Word Equations
+### 1. The Four General Word Equations
 - **Acid + Metal oxide → Salt + Water**  *(neutralisation; no gas)*
 - **Acid + Metal hydroxide → Salt + Water**  *(neutralisation; no gas)*
 - **Acid + Metal carbonate → Salt + Water + Carbon dioxide**  *(effervescence / fizzing)*
@@ -174,7 +174,7 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
         {
           title: "Diagnosing a Flawed Salt Preparation",
           problem:
-            "Jayden reacts dilute sulfuric acid with excess magnesium carbonate, filters the mixture, and then heats the blue-clear filtrate fiercely on a roaring Bunsen flame until all the water boils away completely. Explain two problems with boiling the solution completely to dryness.",
+            "Jayden reacts dilute sulfuric acid with excess magnesium carbonate, filters the mixture, and then heats the clear, colourless filtrate fiercely on a roaring Bunsen flame until all the water boils away completely. Explain two problems with boiling the solution completely to dryness.",
           steps: [
             "Check what happens when a salt solution is heated fiercely to complete dryness: hydrated salt crystals lose their water of crystallisation and turn into a dull, anhydrous powder (and some salts thermally decompose).",
             "Check the safety hazard: as the last liquid evaporates rapidly, hot concentrated salt spits out of the evaporating basin.",

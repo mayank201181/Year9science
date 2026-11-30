@@ -66,7 +66,7 @@ const VT_GRAPH_SVG = `<svg viewBox="0 0 560 260" xmlns="http://www.w3.org/2000/s
 
 const LEVER_MOMENTS_SVG = `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Balanced horizontal beam on a pivot with a 180 N load 1.5 m to the left and unknown force F at 0.9 m to the right">
   <rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
-  <text x="280" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Balanced Uniform Beam in Equilibrium</text>
+  <text x="280" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Balanced Light Beam in Equilibrium</text>
   <line x1="130" y1="78" x2="130" y2="118" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="3 3"/>
   <line x1="310" y1="78" x2="310" y2="118" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="3 3"/>
   <line x1="418" y1="78" x2="418" y2="118" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="3 3"/>

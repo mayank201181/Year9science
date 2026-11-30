@@ -301,7 +301,7 @@ export const drills: Drill[] = [
         traps: [
           {
             spec: { type: "number", value: savedW },
-            feedback: `${savedW} W is the power saved per second — multiply by ${secs} s and divide by 1000 for kJ.`,
+            feedback: `${savedW} W is the power saved (joules saved each second) — multiply by ${secs} s and divide by 1000 for kJ.`,
           },
         ],
         hint: "Find the watts saved first, convert minutes to seconds (× 60), multiply to get joules, then divide by 1000 for kJ.",

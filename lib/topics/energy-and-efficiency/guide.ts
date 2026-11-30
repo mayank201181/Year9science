@@ -355,7 +355,7 @@ To boost efficiency, engineers shrink the downward wasted arrow:
   <!-- Panel 3: IR Radiation -->
   <rect x="376" y="34" width="170" height="202" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="461" y="54" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--brand)">3. IR Radiation</text>
-  <text x="461" y="69" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">EM waves (any medium)</text>
+  <text x="461" y="69" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">EM waves (no medium needed)</text>
   <!-- Hot emitter circle -->
   <circle cx="408" cy="122" r="18" fill="var(--bad)" />
   <text x="408" y="126" text-anchor="middle" font-size="10" font-weight="800" fill="var(--surface)">SUN</text>

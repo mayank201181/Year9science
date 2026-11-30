@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "Alfred Russel Wallace spent months collecting over 700 beetle species right in Singapore's Bukit Timah rainforest during the 1850s — observations that helped him independently discover natural selection alongside Charles Darwin.",
     "You share ~99.9% of your DNA with every other human on Earth, ~98.8% with chimpanzees, and ~60% with bananas — powerful molecular proof that all living organisms share a common evolutionary ancestor.",
     "The Svalbard Global Seed Vault inside an Arctic mountain in Norway stays naturally chilled by permafrost and mechanical freezers at −18 °C, storing over 1.2 million backup crop samples to prevent agricultural extinction.",
-    "In 1952, Rosalind Franklin took over 100 hours of X-ray exposure to capture 'Photo 51', whose crisp X-shaped diffraction cross directly revealed the geometry and helical pitch of DNA.",
+    "In 1952, Rosalind Franklin used over 60 hours of X-ray exposure to capture 'Photo 51', whose crisp X-shaped diffraction cross directly revealed the geometry and helical pitch of DNA.",
   ],
   activities: [
     {
@@ -24,14 +24,14 @@ export const extras: TopicExtras = {
         "Filter the red liquid through a strainer into a clear glass.",
         "Slowly tilt the glass and pour an equal layer of ice-cold alcohol down the inside wall so it floats on top — within 60 seconds, cloudy white threads of real strawberry DNA precipitate out at the boundary!",
       ],
-      maths: "Strawberries are octoploid (8 copies of every chromosome per cell instead of our 2!), releasing four times more DNA per cell than human cells — making the tangled polymer visible to the naked eye!",
+      maths: "Strawberries are octoploid (8 copies of every chromosome per cell instead of our 2!), so every cell carries extra copies of each gene — and with millions of cells mashed together, the tangled DNA clumps become visible to the naked eye!",
     },
     {
       title: "Camouflage Natural Selection Toothpick Hunt",
       emoji: "🦅",
       materials: [
         "30 green toothpicks (or paper dots) and 30 bright yellow/red toothpicks",
-        "A patch of green grass (or coloured towel/paper habitat) and a 30-second timer",
+        "A patch of green grass (or coloured towel/paper habitat) and a 20-second timer",
       ],
       steps: [
         "Scatter all 30 green and 30 bright toothpicks evenly over the green habitat (Generation 0: 50% green, 50% bright).",

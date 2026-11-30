@@ -117,7 +117,7 @@ export const paper: ExamPaper = {
       solution: [
         "Gametes from each parent: T and t.",
         "Punnett square outcomes: TT, Tt, Tt, tt (4 equally likely combinations).",
-        "Only tt produces dwarf stems: {{1 / 4 = 25}}%.",
+        "Only tt produces dwarf stems: {{1 / 4 * 100 = 25}}%.",
       ],
     },
     {

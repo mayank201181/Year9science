@@ -562,7 +562,7 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
 
 | Pollutant | Source | Environmental & Health Problems |
 |---|---|---|
-| **Carbon monoxide (CO)** | Incomplete combustion of carbon fuels (faulty boilers, car exhausts) | **Toxic, colourless, odourless gas** — binds irreversibly to **haemoglobin** in red blood cells, stopping oxygen transport (can be fatal) |
+| **Carbon monoxide (CO)** | Incomplete combustion of carbon fuels (faulty boilers, car exhausts) | **Toxic, colourless, odourless gas** — binds very strongly to **haemoglobin** in red blood cells, stopping oxygen transport (can be fatal) |
 | **Particulates / Soot (C)** | Incomplete combustion (especially diesel engines & wood fires) | Causes **global dimming** (reflects sunlight), blackens buildings, and penetrates deep into lungs triggering **asthma & respiratory disease** |
 | **Sulfur dioxide (SO₂)** | Burning fossil fuels (coal, diesel) containing **sulfur impurities** | Dissolves in rainwater to form **acid rain** (kills fish/aquatic life, damages trees, corrodes limestone buildings & metal bridges) |
 | **Nitrogen oxides (NOₓ)** | High temperatures inside **car engines** make atmospheric **N₂ and O₂** react | Causes **acid rain**, photochemical smog, and triggers breathing problems / asthma |

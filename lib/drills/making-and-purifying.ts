@@ -29,13 +29,10 @@ const INSOLUBLE_BASES = [
   { metal: "copper(II)", baseType: "hydroxide", solid: "copper(II) hydroxide", gas: null },
   { metal: "iron(II)", baseType: "oxide", solid: "iron(II) oxide", gas: null },
   { metal: "iron(II)", baseType: "carbonate", solid: "iron(II) carbonate", gas: "carbon dioxide" },
-  { metal: "lithium", baseType: "carbonate", solid: "lithium carbonate", gas: "carbon dioxide" },
-  { metal: "sodium", baseType: "carbonate", solid: "sodium carbonate", gas: "carbon dioxide" },
-  { metal: "potassium", baseType: "carbonate", solid: "potassium carbonate", gas: "carbon dioxide" },
   { metal: "aluminium", baseType: "oxide", solid: "aluminium oxide", gas: null },
 ] as const;
 
-const REACTIVE_METALS = ["magnesium", "zinc", "iron", "calcium", "aluminium"] as const;
+const REACTIVE_METALS = ["magnesium", "zinc", "iron"] as const;
 
 function saltAccepts(metal: string, ending: string): string[] {
   const full = `${metal} ${ending}`.toLowerCase();
@@ -604,7 +601,7 @@ export const drills: Drill[] = [
       const acid = rng.pick(ACIDS);
       const scenarios = [
         {
-          desc: `An unknown black/green powder in **${tube}** reacts with **${vol} cm³** of dilute **${acid.name}** to form a **blue** solution and vigorous fizzing that turns limewater milky.`,
+          desc: `An unknown green powder in **${tube}** reacts with **${vol} cm³** of dilute **${acid.name}** to form a **blue** solution and vigorous fizzing that turns limewater milky.`,
           ask: "Name the exact **solid reactant** used.",
           display: "copper(II) carbonate",
           accept: ["copper(ii) carbonate", "copper carbonate", "copper (ii) carbonate"],

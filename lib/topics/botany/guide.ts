@@ -230,7 +230,7 @@ export const guide: TopicGuide = {
         "Starch test: boil in water → turn flame OFF & heat in ethanol water bath (dissolves chlorophyll) → rinse in warm water → iodine turns blue-black.",
         "Always destarch plants in darkness for 24–48 h before starting a photosynthesis experiment so any starch found was made during the test.",
         "On a limiting-factor graph, the sloping section is limited by the x-axis factor; the flat plateau is limited by another factor.",
-        "Above the optimum temperature (~40–45 °C), photosynthesis drops sharply because enzymes denature (never say enzymes are 'killed'!).",
+        "Well above the optimum temperature (beyond ~40–45 °C), photosynthesis drops sharply because enzymes denature (never say enzymes are 'killed'!).",
       ],
       strategies: [
         "Read the **slope vs plateau**: 'As light increases from 0 to X, light is the limiting factor; above X the curve levels off, so CO₂ or temperature is now limiting.'",

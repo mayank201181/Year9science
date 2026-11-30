@@ -43,7 +43,7 @@ export const extras: TopicExtras = {
         "Compare your slowest rotor with a crumpled paper ball of the same mass to see how wind dispersal extends travel distance.",
       ],
       maths:
-        "Even a 1 m/s forest breeze moves a seed falling for 2.5 s by 2.5 metres further than a 0.6 s drop — multiplying the area of new soil a tree can colonise away from its shaded parent canopy!",
+        "Even a 1 m/s forest breeze moves a seed falling for 2.5 s 2.5 metres sideways, against only 0.6 metres for a 0.6 s drop — multiplying the area of new soil a tree can colonise away from its shaded parent canopy!",
     },
   ],
   bonusDiagrams: [

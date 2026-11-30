@@ -161,7 +161,7 @@ export const guide: TopicGuide = {
       heading: "Mendeleev's Periodic Table & Metals vs Non-Metals",
       discovery: {
         problem:
-          "In 1869, scientists did not yet know about protons, neutrons, or electrons — they could only weigh atoms (atomic mass) and watch how they reacted. When Dmitri Mendeleev lined up the 60 known elements by atomic mass, tellurium (mass 128) landed in Group 7 with the halogens while iodine (mass 127) landed in Group 6 with oxygen and sulfur, even though iodine clearly behaved like a halogen! What bold move did Mendeleev make?",
+          "In 1869, scientists did not yet know about protons, neutrons, or electrons — they could only weigh atoms (atomic mass) and watch how they reacted. When Dmitri Mendeleev lined up the 63 known elements by atomic mass, tellurium (mass 128) landed in Group 7 with the halogens while iodine (mass 127) landed in Group 6 with oxygen and sulfur, even though iodine clearly behaved like a halogen! What bold move did Mendeleev make?",
         idea:
           "Mendeleev trusted **chemical properties** over strict mass order: he **swapped** tellurium and iodine into their proper chemical families, AND he boldly **left empty gaps** for elements not yet discovered — predicting their exact densities and melting points before anyone ever found them!",
       },
@@ -662,12 +662,12 @@ export const guide: TopicGuide = {
       {
         emoji: "🏊",
         title: "Halogens Keeping Water & Teeth Safe",
-        detail: "Fluoride ions (F⁻) strengthen tooth enamel against decay, trace chlorine (Cl₂) disinfects Singapore's NEWater and swimming pools, and iodine solutions sterilise hospital wounds.",
+        detail: "Fluoride ions (F⁻) strengthen tooth enamel against decay, trace chlorine (Cl₂) disinfects Singapore's tap water and swimming pools, and iodine solutions sterilise hospital wounds.",
       },
       {
         emoji: "🎈",
         title: "Why Airships Switched from Hydrogen to Helium",
-        detail: "Hydrogen is slightly less dense than helium, but it is explosively flammable. Helium has a full outer shell (Group 0), giving low density with total chemical inertness.",
+        detail: "Hydrogen is even less dense than helium (about half its density), but it is explosively flammable. Helium has a full outer shell (Group 0), giving low density with total chemical inertness.",
       },
       {
         emoji: "💡",

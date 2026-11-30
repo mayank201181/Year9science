@@ -114,7 +114,7 @@ A **repeatable method** reads like a precise recipe that another student could f
       id: "diagrams-tables-calculations",
       heading: "Scientific Diagrams, Results Tables & Data Calculations",
       discovery: {
-        problem: "Three trials measuring the time for a marble chip to stop fizzing give **34.2 s**, **34.6 s**, **51.8 s**, and **34.4 s**. One student calculates the mean as **38.75 s** and writes `38.75 s` in every row of the table. Spot all three mistakes!",
+        problem: "Four trials measuring the time for a marble chip to stop fizzing give **34.2 s**, **34.6 s**, **51.8 s**, and **34.4 s**. One student calculates the mean as **38.75 s** and writes `38.75 s` in every row of the table. Spot all three mistakes!",
         idea: "First, **51.8 s** is way out of line with the other three trials — it is an **anomalous result** and must be circled and **excluded** from the mean: {{(34.2 + 34.6 + 34.4) / 3}} = **34.4 s**. Second, **units (`s`) belong ONLY in the column header**, never beside individual numbers. Third, the mean should match the **1 decimal place** precision of the raw stopwatch readings, not jump to 2 decimal places.",
       },
       body: [

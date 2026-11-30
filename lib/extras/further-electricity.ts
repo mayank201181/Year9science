@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook:
     "Electrons in a copper kettle wire drift slower than a garden snail (under 0.2 mm per second!), yet the kettle switches on almost instantaneously—how can an electric circuit react at nearly the speed of light if the electrons barely crawl?",
   didYouKnow: [
-    "In a 1 mm² copper wire carrying 1 A, electrons drift at roughly 0.07 mm/s—taking over 4 hours to travel 1 metre! The kettle turns on instantly because the electric field pushes ALL free electrons along the entire loop together like a bicycle chain.",
+    "In a 1 mm² copper wire carrying 1 A, electrons drift at roughly 0.07 mm/s—taking nearly 4 hours to travel 1 metre! The kettle turns on instantly because the electric field pushes ALL free electrons along the entire loop together like a bicycle chain.",
     "Singapore's BS 1363 3-pin plug was invented in 1947 after World War II copper shortages forced British engineers to wire homes in ring circuits—and its longer earth pin physically unlocks the shutters over the live and neutral holes before power can ever connect!",
     "A single lightning bolt transfers roughly 15–30 coulombs of charge in less than a millisecond—producing a peak current of 30 000 A (about 2300 times a full 13 A household fuse!).",
     "Superconductors cooled with liquid nitrogen drop to EXACTLY 0 Ω resistance: an electric current started in a superconducting ring keeps circulating for years with zero battery attached!",

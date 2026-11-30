@@ -565,7 +565,7 @@ export const drills: Drill[] = [
         const fuelMass = rng.pick([50, 100, 150, 200, 250, 300, 400, 500, 600, 800, 1000]);
         const sulfurPct = rng.pick([0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0]);
         const sulfurMass = clean((fuelMass * sulfurPct) / 100);
-        const vehicle = rng.pick(["cargo ship", "coal power station", "container vessel", "industrial furnace"]);
+        const vehicle = rng.pick(["cargo ship", "oil-fired power station", "container vessel", "industrial furnace"]);
         return {
           prompt: `A **${vehicle}** burns **${fuelMass} tonnes** of heavy fuel oil containing **${sulfurPct}%** sulfur impurities by mass. Calculate the mass (in tonnes) of **sulfur** burned into {{SO_2}}.`,
           answer: { type: "number", value: sulfurMass, display: `${sulfurMass}` },

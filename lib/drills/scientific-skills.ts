@@ -34,7 +34,7 @@ const EXPERIMENTS: readonly ExperimentSpec[] = [
   { context: "testing parachute canopy materials", iv: "canopy fabric (nylon, cotton, plastic)", dv: "time to fall 2.0 metres", cv: "mass hanging from parachute", ivKind: "categoric" },
   { context: "comparing brands of paper towel", iv: "brand of paper towel", dv: "volume of water absorbed", cv: "area of paper towel square", ivKind: "categoric" },
   { context: "comparing fuels heating a copper can", iv: "type of alcohol fuel (methanol, ethanol, propanol)", dv: "temperature rise of water per gram burned", cv: "mass of water in the can", ivKind: "categoric" },
-  { context: "investigating human blood groups in a population", iv: "blood group (A, B, AB, O)", dv: "number of people in each group", cv: "total sample size surveyed", ivKind: "categoric" },
+  { context: "comparing washing powders removing a stain", iv: "brand of washing powder", dv: "time for the stain to disappear", cv: "temperature of the water", ivKind: "categoric" },
   { context: "testing antacid brands neutralising stomach acid", iv: "brand of antacid tablet", dv: "volume of acid neutralised", cv: "concentration of hydrochloric acid", ivKind: "categoric" },
   { context: "comparing soil types for drainage speed", iv: "type of soil (sand, clay, loam, chalk)", dv: "volume of water drained in 2 minutes", cv: "mass of dry soil used", ivKind: "categoric" },
   { context: "testing lubricants on a metal ramp", iv: "type of lubricant (oil, grease, graphite, dry)", dv: "force needed to pull a sled", cv: "mass of the sled", ivKind: "categoric" },
