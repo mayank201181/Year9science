@@ -458,7 +458,7 @@ export const drills: Drill[] = [
       if (tier === 1) {
         if (rng.bool(0.5)) {
           const oldFossil = rng.pick(["coral", "brachiopod shell", "sea snail shell", "sponge", "sea lily (crinoid)"]);
-          const youngFossil = rng.pick(["dinosaur", "Archaeopteryx", "early horse", "sabre-toothed cat", "woolly mammoth"]);
+          const youngFossil = rng.pick(["shark tooth", "fern leaf", "clam shell", "sea urchin", "crocodile tooth"]);
           const youngAge = rng.int(12, 165);
           const gap = rng.int(25, 290);
           const oldAge = youngAge + gap;

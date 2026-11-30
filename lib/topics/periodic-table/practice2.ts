@@ -612,7 +612,7 @@ export const morePapers: Paper[] = [
           "Connect chlorine's ability to kill bacteria to an everyday water-treatment use.",
         ],
         modelAnswer:
-          "Hold damp blue litmus paper inside the gas: it turns red first and then bleaches completely white. The paper turns red initially because chlorine dissolves in the moisture to form an acidic solution, and then turns white because chlorine acts as a strong bleach. In everyday life, trace chlorine is used to disinfect drinking water (such as Singapore's NEWater) and swimming pools to kill harmful bacteria.",
+          "Hold damp blue litmus paper inside the gas: it turns red first and then bleaches completely white. The paper turns red initially because chlorine dissolves in the moisture to form an acidic solution, and then turns white because chlorine acts as a strong bleach. In everyday life, trace chlorine is used to disinfect drinking water (such as Singapore's tap water) and swimming pools to kill harmful bacteria.",
         markScheme: [
           {
             point: "Damp blue litmus turns red first and then bleaches white",
@@ -623,8 +623,8 @@ export const morePapers: Paper[] = [
             keywords: ["acidic", "dissolves", "bleach"],
           },
           {
-            point: "Everyday use: disinfecting drinking water / NEWater / swimming pools",
-            keywords: ["disinfect", "drinking water", "newater", "swimming pool", "bacteria"],
+            point: "Everyday use: disinfecting drinking water / tap water / swimming pools",
+            keywords: ["disinfect", "drinking water", "tap water", "swimming pool", "bacteria"],
           },
         ],
         commonError:
@@ -660,7 +660,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Claiming helium is chosen because it is 'lighter than hydrogen' — hydrogen is actually slightly less dense than helium; safety (non-flammability) is the decisive advantage!",
+          "Claiming helium is chosen because it is 'lighter than hydrogen' — hydrogen is actually even less dense than helium (about half its density); safety (non-flammability) is the decisive advantage!",
       },
       {
         id: "periodic-table-p4-q10",

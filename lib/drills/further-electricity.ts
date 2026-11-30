@@ -361,8 +361,10 @@ export const drills: Drill[] = [
       ];
       const [r1, r2, rPar] = rng.pick(pairs);
       const mult = rng.int(1, 5);
-      // Choose supply V as a clean multiple of lcm-friendly value so branch currents are neat decimals
-      const V = clean(rPar * mult * rng.pick([1, 2, 3]));
+      // Choose supply V as a multiple of half the lcm of the two resistors so both branch currents terminate
+      const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b));
+      const lcm = (r1 * r2) / gcd(r1, r2);
+      const V = clean((lcm / 2) * mult);
       const i1 = clean(V / r1);
       const i2 = clean(V / r2);
       const iTot = clean(i1 + i2);

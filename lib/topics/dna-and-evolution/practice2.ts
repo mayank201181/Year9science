@@ -56,7 +56,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer: "At King's College London in 1952, Rosalind Franklin and Maurice Wilkins produced sharp X-ray diffraction images of DNA, notably Franklin's Photo 51, whose X-shaped cross proved DNA had a uniform helical form. In 1953 at Cambridge, James Watson and Francis Crick combined Franklin's X-ray measurements with Chargaff's base-pairing ratios to construct the 3D model. Together this work established that DNA is a two-stranded double helix.",
         markScheme: [
-          { point: "Franklin and Wilkins captured X-ray diffraction images (Photo 51) proving DNA is helical", keywords: ["x-ray", "diffraction", "photo 51"] },
+          { point: "Franklin (in the same laboratory as Wilkins) captured X-ray diffraction images (Photo 51) proving DNA is helical", keywords: ["x-ray", "diffraction", "photo 51"] },
           { point: "Watson and Crick used these measurements (with Chargaff's ratios) to build the 3D model in 1953", keywords: ["3d model", "construct", "built", "chargaff"] },
           { point: "Identifies DNA's 3D structure as a two-stranded double helix", keywords: ["double helix", "two-stranded"] },
         ],

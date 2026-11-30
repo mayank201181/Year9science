@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "A single banana holds about **420 000 J (420 kJ)** in its chemical store — enough mechanical energy to lift a 60 kg student 700 metres vertically if human muscles were 100% efficient (in reality muscles are about 20–25% efficient!).",
     "The Sun radiates about {{3.8 * 10^26}} W of electromagnetic waves into space every second. Just **one hour** of sunlight striking Earth carries more energy than the entire human species uses in a whole year!",
-    "Old incandescent light bulbs were essentially tiny heaters that happened to glow — up to **90%** of their electrical input dissipated thermally, whereas modern LEDs turn over **75–85%** into visible light.",
+    "Old incandescent light bulbs were essentially tiny heaters that happened to glow — up to **90%** of their electrical input dissipated thermally, whereas modern LEDs waste far less, turning roughly **30–50%** into visible light.",
     "Singapore's Tengeh Reservoir floating solar farm benefits from water evaporation underneath the panels, keeping the panels 5–15 °C cooler than rooftop panels and boosting their electrical efficiency by up to 10%.",
     "In 1898, Captain Matthew Sankey drew the very first proportional energy-flow diagram to show how much heat a steam engine wasted up its chimney — and engineers have called them **Sankey diagrams** ever since!",
   ],
@@ -89,7 +89,7 @@ export const extras: TopicExtras = {
     },
     {
       title: "Typical Device Efficiencies Compared",
-      svg: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Horizontal bar chart comparing typical efficiencies of filament lamp 10%, petrol car 25%, coal power station 35%, LED lamp 80%, and electric motor 85%">
+      svg: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Horizontal bar chart comparing typical efficiencies of filament lamp 10%, petrol car 25%, coal power station 35%, LED lamp 40%, and electric motor 85%">
   <rect width="560" height="250" rx="12" fill="var(--surface)" />
   <text x="280" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Typical Efficiencies of Real-World Devices</text>
   <!-- Grid ticks at 0%, 25%, 50%, 75%, 100% spanning x=180 to x=500 (320px = 100%) -->
@@ -119,14 +119,14 @@ export const extras: TopicExtras = {
   <text x="300" y="132" font-size="11" font-weight="800" fill="var(--ink-2)">~35%</text>
 
   <text x="170" y="166" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--ink)">Modern LED Bulb</text>
-  <rect x="180" y="150" width="256" height="22" rx="4" fill="var(--good)" />
-  <text x="444" y="166" font-size="11" font-weight="800" fill="var(--good)">~80%</text>
+  <rect x="180" y="150" width="128" height="22" rx="4" fill="var(--good)" />
+  <text x="316" y="166" font-size="11" font-weight="800" fill="var(--good)">~40%</text>
 
   <text x="170" y="200" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--ink)">EV Electric Motor</text>
   <rect x="180" y="184" width="272" height="22" rx="4" fill="var(--brand)" />
   <text x="460" y="200" font-size="11" font-weight="800" fill="var(--brand)">~85%</text>
 </svg>`,
-      caption: "Switching from petrol engines (~25%) to electric motors (~85%) and filament lamps (~10%) to LEDs (~80%) slashes wasted thermal dissipation dramatically.",
+      caption: "Switching from petrol engines (~25%) to electric motors (~85%) and filament lamps (~10%) to LEDs (~40%) slashes wasted thermal dissipation dramatically.",
     },
   ],
   history: {

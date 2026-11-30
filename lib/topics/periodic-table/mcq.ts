@@ -2180,7 +2180,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "Connect each halogen to toothpaste, swimming pools/NEWater, and hospital antiseptics.",
+          "Connect each halogen to toothpaste, swimming pools/tap water, and hospital antiseptics.",
           "Watch out for distractors that sneak in Group 0 noble gas uses (balloons, bulbs, signs) or lithium batteries!",
         ],
         explanation:

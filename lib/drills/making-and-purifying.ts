@@ -47,7 +47,31 @@ function saltAccepts(metal: string, ending: string): string[] {
       list.push(`${plain} (ii) sulphate`);
     }
   }
+  if (metal === "iron") {
+    const ends = ending === "sulfate" ? [ending, "sulphate"] : [ending];
+    for (const e of ends) list.push(`iron(ii) ${e}`, `iron (ii) ${e}`, `iron ii ${e}`);
+  }
   return list;
+}
+
+type Acid = (typeof ACIDS)[number];
+
+// Metal + acid → salt + hydrogen holds for hydrochloric and sulfuric acid only (not nitric acid).
+function acidForMetal(rng: Rng, acid: Acid): Acid {
+  return acid.saltEnd === "nitrate" ? rng.pick(ACIDS.filter((a) => a.saltEnd !== "nitrate")) : acid;
+}
+
+// Calcium sulfate is only sparingly soluble, so calcium bases are never paired with sulfuric acid
+// in questions about a soluble salt in the filtrate.
+function acidForBase(rng: Rng, acid: Acid, baseMetal: string): Acid {
+  return baseMetal === "calcium" && acid.saltEnd === "sulfate"
+    ? rng.pick(ACIDS.filter((a) => a.saltEnd !== "sulfate"))
+    : acid;
+}
+
+// Iron reacting with a dilute acid forms the iron(II) salt.
+function metalSaltName(metal: string, ending: string): string {
+  return metal === "iron" ? `iron(II) ${ending}` : `${metal} ${ending}`;
 }
 
 export const drills: Drill[] = [
@@ -61,7 +85,8 @@ export const drills: Drill[] = [
     level: 1,
     guideRef: "making-soluble-salts",
     generate(rng: Rng, tier: 1 | 2 | 3) {
-      const acid = rng.pick(ACIDS);
+      const pickedAcid = rng.pick(ACIDS);
+      let acid: Acid = pickedAcid;
 
       if (tier === 1) {
         const base = rng.pick(INSOLUBLE_BASES);
@@ -93,7 +118,8 @@ export const drills: Drill[] = [
           const useMetal = rng.bool(0.35);
           if (useMetal) {
             const metal = rng.pick(REACTIVE_METALS);
-            const saltDisplay = `${metal} ${acid.saltEnd}`;
+            acid = acidForMetal(rng, pickedAcid);
+            const saltDisplay = metalSaltName(metal, acid.saltEnd);
             const mass = rng.pick([0.5, 1.0, 1.5, 2.0, 2.5]);
             return {
               prompt: `A student adds **${fmt1(mass)} g** of **${metal}** ribbon to dilute **${acid.name}**. Name the soluble salt produced alongside hydrogen gas.`,
@@ -110,6 +136,7 @@ export const drills: Drill[] = [
             };
           }
           const base = rng.pick(INSOLUBLE_BASES);
+          acid = acidForBase(rng, pickedAcid, base.metal);
           const saltDisplay = `${base.metal} ${acid.saltEnd}`;
           return {
             prompt: `In a salt-making practical, dilute **${acid.formula}** is warmed with excess **${base.solid}** and filtered. Name the salt dissolved in the filtrate.`,
@@ -128,6 +155,7 @@ export const drills: Drill[] = [
         }
         // Reverse: give target salt and base, ask for acid name
         const base = rng.pick(INSOLUBLE_BASES);
+        acid = acidForBase(rng, pickedAcid, base.metal);
         const saltDisplay = `${base.metal} ${acid.saltEnd}`;
         return {
           prompt: `Which **acid** must be reacted with **${base.solid}** to prepare pure crystals of **${saltDisplay}**?`,
@@ -146,9 +174,10 @@ export const drills: Drill[] = [
       // Tier 3: deduce acid OR by-product gas OR target salt in practical scenarios
       const mode = rng.int(0, 2);
       const base = rng.pick(INSOLUBLE_BASES);
-      const saltDisplay = `${base.metal} ${acid.saltEnd}`;
       const vol = rng.pick([25, 30, 40, 50, 75, 100]);
       if (mode === 0) {
+        acid = acidForBase(rng, pickedAcid, base.metal);
+        const saltDisplay = `${base.metal} ${acid.saltEnd}`;
         return {
           prompt: `A technician needs **${saltDisplay}** crystals and already has solid **${base.solid}** and **${vol} cm³** of an unlabelled dilute acid. Name the exact **acid** required.`,
           answer: {
@@ -165,6 +194,7 @@ export const drills: Drill[] = [
       }
       if (mode === 1) {
         const carb = rng.pick(INSOLUBLE_BASES.filter((b) => b.baseType === "carbonate"));
+        acid = acidForBase(rng, pickedAcid, carb.metal);
         const carbSalt = `${carb.metal} ${acid.saltEnd}`;
         return {
           prompt: `Excess **${carb.solid}** is added to **${vol} cm³** of warm **${acid.formula}**. Fizzing occurs and the gas turns limewater milky. Name the soluble salt remaining in the filtrate.`,
@@ -181,7 +211,8 @@ export const drills: Drill[] = [
         };
       }
       const metal = rng.pick(REACTIVE_METALS);
-      const mSalt = `${metal} ${acid.saltEnd}`;
+      acid = acidForMetal(rng, pickedAcid);
+      const mSalt = metalSaltName(metal, acid.saltEnd);
       return {
         prompt: `When **${metal}** reacts with **${vol} cm³** of **${acid.formula}**, a gas gives a squeaky pop with a lit splint. Name the **salt** formed in solution.`,
         answer: {
@@ -599,6 +630,7 @@ export const drills: Drill[] = [
 
       // Tier 3: multi-step diagnostic combining salt colour, acid, and gas test
       const acid = rng.pick(ACIDS);
+      const metalAcid = acidForMetal(rng, acid);
       const scenarios = [
         {
           desc: `An unknown green powder in **${tube}** reacts with **${vol} cm³** of dilute **${acid.name}** to form a **blue** solution and vigorous fizzing that turns limewater milky.`,
@@ -623,13 +655,13 @@ export const drills: Drill[] = [
           ],
         },
         {
-          desc: `A grey metal strip in **${tube}** reacts briskly with **${vol} cm³** of dilute **${acid.name}**, giving a gas that pops with a lit splint and a **colourless** solution. The metal is **zinc**.`,
+          desc: `A grey metal strip in **${tube}** reacts briskly with **${vol} cm³** of dilute **${metalAcid.name}**, giving a gas that pops with a lit splint and a **colourless** solution. The metal is **zinc**.`,
           ask: "Name the **soluble salt** formed in solution.",
-          display: `zinc ${acid.saltEnd}`,
-          accept: saltAccepts("zinc", acid.saltEnd),
+          display: `zinc ${metalAcid.saltEnd}`,
+          accept: saltAccepts("zinc", metalAcid.saltEnd),
           sol: [
             "Squeaky pop confirms hydrogen gas from zinc + acid.",
-            `${acid.name} forms **${acid.saltEnd}** salts → **zinc ${acid.saltEnd}**.`,
+            `${metalAcid.name} forms **${metalAcid.saltEnd}** salts → **zinc ${metalAcid.saltEnd}**.`,
           ],
         },
         {

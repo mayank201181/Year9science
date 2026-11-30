@@ -438,7 +438,7 @@ export const paper: ExamPaper = {
       markScheme: [
         { point: "Names incomplete combustion (due to limited oxygen).", keywords: ["incomplete combustion", "incomplete"] },
         { point: "Names carbon monoxide (or CO).", keywords: ["carbon monoxide", "co"] },
-        { point: "Explains it binds to haemoglobin / red blood cells and reduces oxygen transport around the body.", keywords: ["haemoglobin", "hemoglobin", "red blood", "oxygen"] },
+        { point: "Explains it binds to haemoglobin / red blood cells and reduces oxygen transport around the body.", keywords: ["haemoglobin", "hemoglobin", "red blood", "carry oxygen", "carrying oxygen", "oxygen carr", "transport oxygen", "oxygen transport"] },
       ],
     },
     {

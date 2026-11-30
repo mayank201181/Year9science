@@ -1077,7 +1077,7 @@ export const practice: TopicPractice = {
       traps: [
         {
           spec: { type: "number", value: 90 },
-          feedback: "90 W is the POWER saved per second — now multiply by 36 000 s and convert to kJ!",
+          feedback: "90 W is the POWER saved (joules saved each second) — now multiply by 36 000 s and convert to kJ!",
         },
         {
           spec: { type: "number", value: 3240000 },
