@@ -562,7 +562,7 @@ export const guide: TopicGuide = {
             question:
               "Name the element displaced (produced) when aqueous bromine is added to colourless potassium iodide solution.",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["iodine", "i2"],
               display: "iodine",
             },

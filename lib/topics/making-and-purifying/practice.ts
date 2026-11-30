@@ -13,7 +13,7 @@ export const practice: TopicPractice = {
       question:
         "Name the salt formed when dilute sulfuric acid reacts with magnesium oxide.",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["magnesium sulfate", "magnesium sulphate"],
         display: "magnesium sulfate",
       },
@@ -270,7 +270,7 @@ export const practice: TopicPractice = {
           question:
             "Name the salt formed when dilute hydrochloric acid reacts with calcium carbonate.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["calcium chloride"],
             display: "calcium chloride",
           },
@@ -626,7 +626,7 @@ export const practice: TopicPractice = {
           question:
             "Name the salt produced when dilute nitric acid reacts with insoluble copper(II) oxide.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["copper(ii) nitrate", "copper nitrate", "copper (ii) nitrate", "copper 2 nitrate"],
             display: "copper(II) nitrate",
           },
@@ -750,7 +750,7 @@ export const practice: TopicPractice = {
           question:
             "A liquid mixture contains **methanol** (boiling point 65 °C), **ethanol** (boiling point 78 °C), and **water** (boiling point 100 °C). Which liquid distils over **first** during fractional distillation?",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["methanol"],
             display: "methanol",
           },
@@ -771,7 +771,7 @@ export const practice: TopicPractice = {
           question:
             "A reaction releases a gas that turns **damp blue litmus paper red and then white**. Name the gas.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["chlorine", "cl2", "chlorine gas"],
             display: "chlorine",
           },

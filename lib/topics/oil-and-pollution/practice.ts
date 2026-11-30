@@ -74,7 +74,7 @@ export const practice: TopicPractice = {
       question:
         "Name the orange aqueous reagent used to test for an unsaturated alkene (which turns colourless if a C=C bond is present).",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["bromine water", "orange bromine water", "aqueous bromine"],
         display: "bromine water",
       },
@@ -114,7 +114,7 @@ export const practice: TopicPractice = {
       question:
         "Name the alkane with molecular formula {{C_2H_6}}.",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["ethane"],
         display: "ethane",
       },
@@ -287,7 +287,7 @@ export const practice: TopicPractice = {
           question:
             "Name the alkane with 4 carbon atoms and molecular formula {{C_4H_{10}}}.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["butane"],
             display: "butane",
           },
@@ -374,7 +374,7 @@ export const practice: TopicPractice = {
           question:
             "Name the smallest alkene, whose molecular formula is {{C_2H_4}}.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["ethene", "ethylene"],
             display: "ethene",
           },

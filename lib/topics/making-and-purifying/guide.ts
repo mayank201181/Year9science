@@ -163,7 +163,7 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
             question:
               "Name the salt formed when dilute nitric acid reacts with insoluble zinc oxide.",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["zinc nitrate"],
               display: "zinc nitrate",
             },
@@ -486,7 +486,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
             question:
               "A mixture of ethanol (boiling point 78 °C) and water (boiling point 100 °C) is separated by fractional distillation. Which liquid distils over first?",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["ethanol"],
               display: "ethanol",
             },

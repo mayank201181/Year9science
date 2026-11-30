@@ -195,7 +195,7 @@ As the carbon chain length **increases** (more carbon atoms per molecule):
             question:
               "Name the alkane with molecular formula C₃H₈.",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["propane"],
               display: "propane",
             },
