@@ -89,7 +89,7 @@ export function SiteHeader() {
           <Link href="/cram" className="chip border-bad/30 bg-bad-soft text-bad text-sm lg:hidden" title="Custom Year 9 Science Exam Cram Sheet">
             🚨 <span className="hidden sm:inline">Cram</span>
           </Link>
-          <Link href="/formulas" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Year 9 Science Exam Traps, Pseudocode & SQL Vault">
+          <Link href="/formulas" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Year 9 Science Exam Traps, Formulas & Practicals Vault">
             🎯 <span className="hidden sm:inline">Exam Vault</span>
           </Link>
           <Link href="/episodes" className="chip border-brand/30 bg-brand-soft text-brand text-sm lg:hidden" title="Narrated Sitcom Episodes">
@@ -130,7 +130,7 @@ export function SiteHeader() {
                   🚨 Custom Exam Cram Sheet
                 </Link>
                 <Link role="menuitem" href="/formulas" className="block rounded-lg px-3 py-2 font-bold text-brand hover:bg-surface-2">
-                  🎯 Year 9 Science Science Vault
+                  🎯 Year 9 Science Vault
                 </Link>
                 <Link role="menuitem" href="/exam" className="block rounded-lg px-3 py-2 font-bold text-brand hover:bg-surface-2">
                   📝 Year 9 Science Mock Exams
