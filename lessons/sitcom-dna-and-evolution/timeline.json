@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Moth That Chose To Turn Black",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 59.176,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.408,
+     "cap": "Lab S2. Year 9 Science, Singapore. Ten minutes before the Biology quiz, and Neel has unveiled his revision poster.",
+     "who": "narr"
+    },
+    {
+     "id": "neel1",
+     "start": 8.708,
+     "end": 18.841,
+     "cap": "**Neel:** Check it out! Soot blackened the trees, so pale moths **decided** to turn black! Plus every species has 46 chromosomes, so sperm plus egg equals 92!",
+     "who": "neel"
+    },
+    {
+     "id": "helix1",
+     "start": 19.141,
+     "end": 30.576,
+     "cap": "**Helix:** NINETY-TWO?! If gametes carried 46 each, chromosome counts would double every generation: **46, 92, 184, 368**!",
+     "who": "helix"
+    },
+    {
+     "id": "beaker1",
+     "start": 30.876,
+     "end": 37.596,
+     "cap": "**Beaker:** Worse — he wrote that two brown-eyed parents with three brown-eyed kids are **guaranteed** a blue-eyed fourth baby!",
+     "who": "beaker"
+    },
+    {
+     "id": "spark1",
+     "start": 37.896,
+     "end": 43.144,
+     "cap": "**Spark:** And no moth can choose to rewrite its own DNA! Lab S2 emergency rewrite, right now!",
+     "who": "spark"
+    },
+    {
+     "id": "wong1",
+     "start": 43.444,
+     "end": 52.895,
+     "cap": "**Ms Wong:** Deep breath. Nearly every one of your **37 trillion** body cells packs **2 metres** of coiled **DNA**. Let's zoom from base pairs up to evolution and biodiversity!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "title",
+     "start": 53.195,
+     "end": 57.376,
+     "cap": "**BEAKER BREAKERS** — Episode 2: The Moth That Chose To Turn Black.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "dna",
+   "title": "Chromosomes, genes & the DNA double helix",
+   "short": "DNA & Genes",
+   "card": true,
+   "start": 59.176,
+   "end": 197.163,
+   "lines": [
+    {
+     "id": "disc1",
+     "start": 60.976,
+     "end": 71.792,
+     "cap": "**Ms Wong:** Human skin cells hold **46 chromosomes**. If sperm and egg held 46 too, fertilisation would double counts every generation: **46 → 92 → 184 → 368**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "gametes",
+     "start": 72.092,
+     "end": 88.732,
+     "cap": "**Helix:** Human **body cells** are **diploid** (**46**, in **23 pairs**; pair 23 is **XX** female, **XY** male). **Gametes** — sperm and egg — are **haploid** (**23** single). Fertilisation (**23 + 23 = 46**) forms a **zygote**!",
+     "who": "helix"
+    },
+    {
+     "id": "species",
+     "start": 89.032,
+     "end": 103.261,
+     "cap": "**Beaker:** Other species differ: fruit flies **8**, peas **14**, dogs **78** — bigger isn't more complex! A **chimp** body cell has **48**: sperm has **24**, a zygote has **48**, and a liver cell has **24 pairs**!",
+     "who": "beaker"
+    },
+    {
+     "id": "scale",
+     "start": 103.561,
+     "end": 117.087,
+     "cap": "**Helix:** Size order, largest to smallest: **Cell → Nucleus → Chromosomes → DNA → Genes → Bases**. A **gene** is a short section of DNA coding for one **protein**; your **genome** is all your genetic material.",
+     "who": "helix"
+    },
+    {
+     "id": "helix",
+     "start": 117.387,
+     "end": 130.549,
+     "cap": "**Ms Wong:** **DNA** (deoxyribonucleic acid) is a twisted **double helix**. Four chemical **bases** form its rungs: **Adenine (A)** pairs with **Thymine (T)**; **Cytosine (C)** pairs with **Guanine (G)** — **Apples in the Tree, Cars in the Garage**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "copy",
+     "start": 130.849,
+     "end": 141.644,
+     "cap": "**Helix:** Because **A–T** and **C–G** are **complementary**, each strand is a chemical template. Before cell division, the helix unzips and builds two identical double helices!",
+     "who": "helix"
+    },
+    {
+     "id": "strand",
+     "start": 141.944,
+     "end": 151.928,
+     "cap": "**Neel:** For **A T G C C A T G**, swap **A↔T** and **C↔G** one by one — giving **T A C G G T A C**!",
+     "who": "neel"
+    },
+    {
+     "id": "chargaff",
+     "start": 152.228,
+     "end": 168.505,
+     "cap": "**Beaker:** **Chargaff's Rule**: **%A = %T** and **%C = %G**, totalling **100%**. With **22% A**, **%T = 22%** (**44%** together). Remaining **100% − 44% = 56%**, divided by 2: **28% Cytosine**!",
+     "who": "beaker"
+    },
+    {
+     "id": "photo51",
+     "start": 168.805,
+     "end": 183.205,
+     "cap": "**Spark:** In 1952, **Rosalind Franklin** — alongside **Maurice Wilkins** at King's College London — took X-ray **Photo 51**, whose X-cross proved DNA is a helix. **Watson** and **Crick** built the 1953 3D double-helix model!",
+     "who": "spark"
+    },
+    {
+     "id": "blood",
+     "start": 183.505,
+     "end": 196.263,
+     "cap": "**Ms Wong:** Real-world tip: mature **red blood cells** lose their nucleus to carry oxygen, so forensic DNA profiling extracts nuclear DNA from **white blood cells** instead — unique to everyone except identical twins!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "variation",
+   "title": "Inherited, environmental & variation graphs",
+   "short": "Variation",
+   "card": true,
+   "start": 197.163,
+   "end": 307.243,
+   "lines": [
+    {
+     "id": "twins",
+     "start": 198.963,
+     "end": 210.504,
+     "cap": "**Ms Wong:** Identical twins **Maya** and **Sara** share **100% identical DNA** — same **blood group O** and brown eyes — yet Maya is **3 cm taller**, speaks **Mandarin**, and has a **chin scar**. Why?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "vocab",
+     "start": 210.804,
+     "end": 221.791,
+     "cap": "**Helix:** That's **variation** — differences between living organisms. Between different species is **interspecific** variation; within the same species is **intraspecific** variation.",
+     "who": "helix"
+    },
+    {
+     "id": "causes",
+     "start": 222.091,
+     "end": 238.581,
+     "cap": "**Beaker:** **Inherited (genetic)** traits come strictly from DNA — **ABO blood group**, natural eye colour, earlobes, cystic fibrosis. **Environmental** traits come from surroundings or injury — **scars**, **language**, suntan, yellowing plants — and are **NOT inherited**.",
+     "who": "beaker"
+    },
+    {
+     "id": "both",
+     "start": 238.881,
+     "end": 250.06,
+     "cap": "**Ms Wong:** **Combined** traits depend on **BOTH** genes and environment — **height**, **body mass**, skin tone, leaf size, fitness! Maya's 3 cm edge reflects nutrition, sleep, and health shaping her DNA.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "inbetween",
+     "start": 250.36,
+     "end": 261.453,
+     "cap": "**Spark:** Use the **In-Between Test**! Can someone measure **161.4 cm** between 161 and 162 cm? Yes! Can a blood group sit halfway between **A** and **O**? No way!",
+     "who": "spark"
+    },
+    {
+     "id": "cont",
+     "start": 261.753,
+     "end": 275.812,
+     "cap": "**Helix:** **Continuous variation** takes any value in a range — height, mass, hand span, leaf length — controlled by **many genes plus environment**. Plot a **histogram** with **touching bars**, making a **bell-shaped normal curve**!",
+     "who": "helix"
+    },
+    {
+     "id": "disc",
+     "start": 276.112,
+     "end": 291.92,
+     "cap": "**Beaker:** **Discontinuous variation** falls into **distinct categories** — **ABO blood group** (**A, B, AB, O**), biological sex, tongue rolling, pea flower colour — controlled by **one gene** (or very few). Plot a **bar chart with gaps**!",
+     "who": "beaker"
+    },
+    {
+     "id": "classex",
+     "start": 292.22,
+     "end": 306.343,
+     "cap": "**Neel:** Survey of 120 students: **hand span (mm)** is **continuous**, **both** genes and environment, drawn as a **histogram**! **ABO blood group** is **discontinuous**, **genetic only**, drawn as a **bar chart with gaps**!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "punnett",
+   "title": "Alleles, dominance & Punnett squares",
+   "short": "Punnett Squares",
+   "card": true,
+   "start": 307.243,
+   "end": 407.401,
+   "lines": [
+    {
+     "id": "terms1",
+     "start": 309.043,
+     "end": 322.248,
+     "cap": "**Helix:** **Alleles** are different versions of one gene — like **B** (brown eyes) and **b** (blue eyes). **Dominant** (**B**, capital) shows with just **one** copy (**BB** or **Bb**). **Recessive** (**b**) needs **two** copies (**bb**).",
+     "who": "helix"
+    },
+    {
+     "id": "terms2",
+     "start": 322.548,
+     "end": 334.58,
+     "cap": "**Ms Wong:** **Genotype** is your allele pair: **BB** (**homozygous dominant**), **Bb** (**heterozygous** carrier), **bb** (**homozygous recessive**). **Phenotype** is the observable physical trait you actually see!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "bbsetup",
+     "start": 334.88,
+     "end": 346.741,
+     "cap": "**Beaker:** Cross two heterozygous brown-eyed parents, **Bb × Bb**, in a **2×2 Punnett square** — a grid pairing each parent's gametes (**B, b**) to predict offspring probability.",
+     "who": "beaker"
+    },
+    {
+     "id": "bbfill",
+     "start": 347.041,
+     "end": 363.489,
+     "cap": "**Helix:** The four boxes give **BB, Bb, Bb, bb**! **Genotype** ratio: **1 BB : 2 Bb : 1 bb** (**25% : 50% : 25%**). **Phenotype** ratio: **3 dominant : 1 recessive** (**75% brown : 25% blue**)!",
+     "who": "helix"
+    },
+    {
+     "id": "peaex",
+     "start": 363.789,
+     "end": 376.44,
+     "cap": "**Neel:** Pea plants! Tall (**T**) is dominant over short (**t**). Cross heterozygous **Tt** with short **tt**: boxes give **Tt, Tt, tt, tt** — **1 : 1** ratio, **50%** probability of short (**tt**)!",
+     "who": "neel"
+    },
+    {
+     "id": "extracross",
+     "start": 376.74,
+     "end": 393.465,
+     "cap": "**Beaker:** Bonus: **BB × bb** gives **100% Bb** (all carriers, dominant phenotype). For expected counts, multiply probability by total offspring: **25% of 200** pea seeds predicts **50** short plants!",
+     "who": "beaker"
+    },
+    {
+     "id": "cointoss",
+     "start": 393.765,
+     "end": 406.501,
+     "cap": "**Spark:** Smash Neel's myth! Two **Bb** parents have three brown-eyed kids — is child four guaranteed blue eyes? NO! Each fertilisation is an independent coin toss: still **25%** (1 in 4) per pregnancy!",
+     "who": "spark"
+    }
+   ]
+  },
+  {
+   "id": "selection",
+   "title": "Darwin's theory of natural selection",
+   "short": "Natural Selection",
+   "card": true,
+   "start": 407.401,
+   "end": 529.471,
+   "lines": [
+    {
+     "id": "bust",
+     "start": 409.201,
+     "end": 421.34,
+     "cap": "**Helix:** Back to Neel's blunder — “the light moths decided to turn dark…”! Impossible! No moth rewrites its DNA. Rare **dark (melanic) moths ALREADY existed** from a random **mutation** in DNA!",
+     "who": "helix"
+    },
+    {
+     "id": "darwin",
+     "start": 421.64,
+     "end": 439.24,
+     "cap": "**Ms Wong:** **Evolution** is gradual change in a population's inherited traits over generations. In 1859, **Charles Darwin** published On the Origin of Species (after HMS Beagle and the **Galápagos Islands**), alongside **Alfred Russel Wallace**, who studied beetles right in Singapore's **Bukit Timah** forest!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "vcsrg",
+     "start": 439.54,
+     "end": 455.412,
+     "cap": "**Helix:** Hit all five steps with **V-C-S-R-G** — **Very Clever Species Reproduce Greatly**! **V**ariation (random **mutation**) → **C**ompetition / selection pressure → **S**urvival of better-adapted → **R**eproduction (passing **alleles**) → shift over many **G**enerations!",
+     "who": "helix"
+    },
+    {
+     "id": "moths",
+     "start": 455.712,
+     "end": 469.365,
+     "cap": "**Neel:** In **peppered moths**, coal soot killed pale lichen and blackened birch trunks. Birds ate pale moths while **dark mutants survived and passed on dark alleles**. Clean Air Acts later reversed it — pale moths rebounded!",
+     "who": "neel"
+    },
+    {
+     "id": "mothcalc",
+     "start": 469.665,
+     "end": 488.887,
+     "cap": "**Beaker:** Check the maths! Start with **120 light** and **80 dark** moths (**40%** dark). Birds eat **75%** of light (**30** survive) and **25%** of dark (**60** survive). Out of **90** survivors, dark hits **60 ÷ 90 = 66.7%**!",
+     "who": "beaker"
+    },
+    {
+     "id": "finches",
+     "start": 489.187,
+     "end": 499.213,
+     "cap": "**Spark:** On **Darwin's Galápagos finches**, hard-seed islands favoured birds born with thicker, stronger beaks during droughts, while insect-rich islands favoured narrow probing beaks!",
+     "who": "spark"
+    },
+    {
+     "id": "mrsa",
+     "start": 499.513,
+     "end": 515.065,
+     "cap": "**Helix:** **Antibiotic-resistant bacteria** like **MRSA** divide every **20 minutes**, so random mutations arise fast. Antibiotics kill non-resistant cells while **resistant** mutants multiply! NEVER write immune — and finish your full course!",
+     "who": "helix"
+    },
+    {
+     "id": "lamarck",
+     "start": 515.365,
+     "end": 528.571,
+     "cap": "**Ms Wong:** **Darwin vs Lamarck**: **Lamarck** wrongly claimed acquired traits — like a giraffe stretching its neck — pass to babies. Acquired changes don't rewrite gamete DNA; **Darwin** showed pre-existing alleles are selected over generations!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "fossils",
+   "title": "Fossils, extinction & protecting biodiversity",
+   "short": "Fossils & Bio",
+   "card": true,
+   "start": 529.471,
+   "end": 659.755,
+   "lines": [
+    {
+     "id": "gapq",
+     "start": 531.271,
+     "end": 539.697,
+     "cap": "**Ms Wong:** Life began over **3.5 billion years ago**, yet early fossils are rare. Does an incomplete fossil record disprove evolution? Not at all!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "howform",
+     "start": 539.997,
+     "end": 554.483,
+     "cap": "**Beaker:** **Fossils** form in **sedimentary rock** (never igneous lava!) three ways: **mineral replacement** of hard bones or shells; **preservation without decay** in **amber**, **ice**, or **peat bogs**; and **trace fossils** like footprints or burrows.",
+     "who": "beaker"
+    },
+    {
+     "id": "strata",
+     "start": 554.783,
+     "end": 571.572,
+     "cap": "**Helix:** In undisturbed rock strata, **deeper means older**: **520 Ma** trilobites → **360 Ma** fish and amphibians → **150 Ma** dinosaurs and transitional **Archaeopteryx** (dinosaur teeth plus bird feathers) → **2 Ma** modern mammals!",
+     "who": "helix"
+    },
+    {
+     "id": "gaps",
+     "start": 571.872,
+     "end": 585.333,
+     "cap": "**Neel:** Three exam reasons for fossil gaps: early life was **soft-bodied** and decayed; **geological activity** (earthquakes, volcanic heat, erosion) destroyed rocks; and many fossils remain buried and **undiscovered**!",
+     "who": "neel"
+    },
+    {
+     "id": "extinct",
+     "start": 585.633,
+     "end": 600.908,
+     "cap": "**Spark:** **Extinction** means **every single individual** dies out permanently (unlike **endangered**). Hook **H-C-P-D-C**: **H**abitat loss (top human cause), **C**limate change, new **P**redators (rats and humans wiping out Mauritius's **dodo**), new **D**iseases, stronger **C**ompetitors!",
+     "who": "spark"
+    },
+    {
+     "id": "asteroid",
+     "start": 601.208,
+     "end": 614.371,
+     "cap": "**Spark:** Plus catastrophic events! The **Chicxulub asteroid** 66 million years ago threw dust into the sky, **blocking sunlight** globally — plants couldn't **photosynthesise**, collapsing food chains and ending non-avian dinosaurs!",
+     "who": "spark"
+    },
+    {
+     "id": "biodiv",
+     "start": 614.671,
+     "end": 628.559,
+     "cap": "**Helix:** **Biodiversity** — the variety of species and genes — keeps interdependent food webs **stable**, supplies rainforest **medicines** and crops, and lets diverse wild bananas survive disease unlike identical clones!",
+     "who": "helix"
+    },
+    {
+     "id": "losscalc",
+     "start": 628.859,
+     "end": 641.552,
+     "cap": "**Beaker:** Wetland biodiversity maths: **80** native bird species drop to **52**. Species lost = **80 − 52 = 28**. Divide by **80** (**0.35**) and multiply by 100%: a **35% decrease**!",
+     "who": "beaker"
+    },
+    {
+     "id": "conserve",
+     "start": 641.852,
+     "end": 658.855,
+     "cap": "**Ms Wong:** Conservation tools: **protected reserves** (Singapore's **1.6 km² Bukit Timah** beats North America for native tree species, plus **Sungei Buloh**), **captive breeding**, **seed banks** (**Svalbard** at **−18 °C**, **Kew**), and **gene banks** freezing gametes for rare alleles!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 659.755,
+   "end": 735.531,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 661.555,
+     "end": 666.845,
+     "cap": "**Ms Wong:** Final bell in Lab S2 — three memory hooks and six Year 9 traps that save easy marks.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "hooks",
+     "start": 667.145,
+     "end": 677.087,
+     "cap": "**Neel:** **Apples in the Tree, Cars in the Garage** (**A–T, C–G**)! **V-C-S-R-G** (natural selection)! And **H-C-P-D-C** (extinction causes)!",
+     "who": "neel"
+    },
+    {
+     "id": "t1",
+     "start": 677.387,
+     "end": 688.971,
+     "cap": "**Beaker:** Trap 1: halve body-cell chromosomes for **gametes** (**46 → 23**), and ALWAYS **double %A** before subtracting from **100%** in Chargaff questions!",
+     "who": "beaker"
+    },
+    {
+     "id": "t2",
+     "start": 689.271,
+     "end": 697.953,
+     "cap": "**Spark:** Trap 2: **height** is **both** genetic and environmental — and continuous data uses a **histogram** (touching bars), NEVER a bar chart with gaps!",
+     "who": "spark"
+    },
+    {
+     "id": "t3",
+     "start": 698.253,
+     "end": 708.472,
+     "cap": "**Helix:** Trap 3: **genotype** = allele letters (**Bb**); **phenotype** = physical trait (brown eyes). A **3 : 1** ratio is **25%** per pregnancy, never a guarantee!",
+     "who": "helix"
+    },
+    {
+     "id": "t4",
+     "start": 708.772,
+     "end": 717.476,
+     "cap": "**Neel:** Trap 4: NEVER write **immune** or **decide to adapt**! Write **random mutation** created **resistant** bacteria that survive and pass on **alleles**!",
+     "who": "neel"
+    },
+    {
+     "id": "t5",
+     "start": 717.776,
+     "end": 726.075,
+     "cap": "**Ms Wong:** Trap 5: reject Lamarck! Acquired traits (scars, stretched necks) never alter DNA — always name **alleles** or **genes** passed to offspring!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "t6",
+     "start": 726.375,
+     "end": 734.631,
+     "cap": "**Beaker:** Trap 6: fossils form in **sedimentary rock** (never igneous!), early life was **soft-bodied**, and **endangered** is NOT **extinct**!",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 735.531,
+   "end": 849.855,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 737.331,
+     "end": 742.493,
+     "cap": "**Neel:** Five quick-fire Lab S2 questions! Shout each answer before the timer runs out.",
+     "who": "neel"
+    },
+    {
+     "id": "q1",
+     "start": 742.793,
+     "end": 751.903,
+     "cap": "**Beaker:** DNA has **18% Guanine (G)**. What is **% Adenine (A)** — and how many chromosomes are in a human **gamete**?",
+     "who": "beaker"
+    },
+    {
+     "id": "a1",
+     "start": 756.203,
+     "end": 760.619,
+     "cap": "**Beaker:** **32% Adenine** (**18 + 18 = 36%**, **64% ÷ 2 = 32%**), and **23 single chromosomes**!",
+     "who": "beaker"
+    },
+    {
+     "id": "q2",
+     "start": 760.919,
+     "end": 767.276,
+     "cap": "**Spark:** Is **ABO blood group** continuous or discontinuous variation — and which graph should you draw?",
+     "who": "spark"
+    },
+    {
+     "id": "a2",
+     "start": 771.576,
+     "end": 775.139,
+     "cap": "**Spark:** **Discontinuous variation** (categories **A, B, AB, O**), plotted as a **bar chart with gaps**!",
+     "who": "spark"
+    },
+    {
+     "id": "q3",
+     "start": 775.439,
+     "end": 786.788,
+     "cap": "**Helix:** Brown fur (**B**) is dominant to white (**b**) in mice. Cross **Bb × Bb**: what percentage are expected to have **white fur (bb)**?",
+     "who": "helix"
+    },
+    {
+     "id": "a3",
+     "start": 791.088,
+     "end": 794.203,
+     "cap": "**Helix:** **25%**! **BB, Bb, Bb, bb** — **1 in 4** is **bb**!",
+     "who": "helix"
+    },
+    {
+     "id": "q4",
+     "start": 794.503,
+     "end": 801.948,
+     "cap": "**Ms Wong:** What random DNA change creates a new allele like resistance — and what word must you NEVER write instead of **resistant**?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a4",
+     "start": 806.248,
+     "end": 808.68,
+     "cap": "**Ms Wong:** A random **mutation**! And NEVER write **immune**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "q5",
+     "start": 808.98,
+     "end": 815.807,
+     "cap": "**Neel:** Which rock type holds almost all fossils — and give TWO reasons the fossil record is incomplete!",
+     "who": "neel"
+    },
+    {
+     "id": "a5",
+     "start": 820.107,
+     "end": 825.675,
+     "cap": "**Neel:** **Sedimentary rock**! Gaps from **soft-bodied** decay and **geological activity / erosion** (plus undiscovered fossils)!",
+     "who": "neel"
+    },
+    {
+     "id": "outro",
+     "start": 825.975,
+     "end": 831.841,
+     "cap": "**Neel:** How many did you nail? Head to **Practise** now to lock in DNA, Punnett squares, and natural selection!",
+     "who": "neel"
+    },
+    {
+     "id": "sting1",
+     "start": 832.141,
+     "end": 842.275,
+     "cap": "**Neel:** Fixed poster peace offering! **23 + 23 = 46**, **25%** coin toss, and **random mutation** — zero decision-making moths!",
+     "who": "neel"
+    },
+    {
+     "id": "sting2",
+     "start": 842.575,
+     "end": 848.655,
+     "cap": "**Helix:** Wait… he even drew a **histogram** with touching bars for height?! Stamp it, Lab S2 — **full marks**!",
+     "who": "helix"
+    }
+   ]
+  }
+ ],
+ "total": 849.855
+}

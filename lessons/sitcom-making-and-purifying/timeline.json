@@ -1,0 +1,577 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Copper Crystal Caper",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 69.268,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.835,
+     "cap": "Lab S2, Year 9 Science Lab, Singapore. Chemistry practical morning — and Neel is making blue copper(II) sulfate crystals.",
+     "who": "narr"
+    },
+    {
+     "id": "neel1",
+     "start": 9.135,
+     "end": 19.119,
+     "cap": "**Neel:** Easy! I dropped **copper wire** into dilute **sulfuric acid**, cranked the flame to **boil it dry**, and logged **100% pure orange juice** as chemically pure!",
+     "who": "neel"
+    },
+    {
+     "id": "beaker1",
+     "start": 19.419,
+     "end": 28.805,
+     "cap": "**Beaker:** Stop! Unreactive **copper metal** won't react with dilute acid, boiling dry leaves spitting **anhydrous** powder, and orange juice is a **mixture**!",
+     "who": "beaker"
+    },
+    {
+     "id": "neel2",
+     "start": 29.105,
+     "end": 39.047,
+     "cap": "**Neel:** Fine! I ran chromatography with a **pen line** under the water, got **Rf = 1.54 cm**, and tested hydrogen with a **glowing splint**!",
+     "who": "neel"
+    },
+    {
+     "id": "spark1",
+     "start": 39.347,
+     "end": 46.941,
+     "cap": "**Spark:** Pen ink runs! **Rf** is ALWAYS between **0 and 1** with **no units**! Hydrogen needs a **LIT** splint — **glowing** is for oxygen!",
+     "who": "spark"
+    },
+    {
+     "id": "helix1",
+     "start": 47.241,
+     "end": 55.263,
+     "cap": "**Helix:** Even my goggles are sweating! Every medicine tablet, drop of drinking water, and crystal relies on proper **making** and **purifying**!",
+     "who": "helix"
+    },
+    {
+     "id": "wong1",
+     "start": 55.563,
+     "end": 63.499,
+     "cap": "**Ms Wong:** Deep breath! Let's fix Neel's salts, test true purity, master distillation and chromatography, and identify four classic lab gases!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "title",
+     "start": 63.799,
+     "end": 67.468,
+     "cap": "**BEAKER BREAKERS** — Episode 5: The Copper Crystal Caper.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "salts",
+   "title": "Making soluble salts from acids",
+   "short": "Making salts",
+   "card": true,
+   "start": 69.268,
+   "end": 199.723,
+   "lines": [
+    {
+     "id": "def",
+     "start": 71.068,
+     "end": 89.841,
+     "cap": "**Ms Wong:** A **salt** forms when acid **H⁺** ions are replaced by metal (or NH₄⁺) ions: **+ oxide/hydroxide → salt + water**; **+ carbonate → + CO₂**; **+ reactive metal → salt + H₂** (Mg, Zn, Fe — NOT Cu, Ag, Au, Na, K!).",
+     "who": "ms_wong"
+    },
+    {
+     "id": "naming",
+     "start": 90.141,
+     "end": 105.395,
+     "cap": "**Beaker:** Name salts **metal** first, **acid ending** second! **Hydro-Chloride · Sulf-Sulfate · Nitri-Nitrate**: **HCl** → **chloride**, **H₂SO₄** → **sulfate**, **HNO₃** → **nitrate** (zinc chloride, sulfate, nitrate)!",
+     "who": "beaker"
+    },
+    {
+     "id": "copperex",
+     "start": 105.695,
+     "end": 121.545,
+     "cap": "**Neel:** For **copper(II) nitrate**: **nitrate** needs **nitric acid**, and unreactive copper won't react! Use black **CuO** (or green **CuCO₃**): **nitric acid + CuO → copper(II) nitrate + water**! (ZnO → **zinc nitrate**!)",
+     "who": "neel"
+    },
+    {
+     "id": "problem",
+     "start": 121.845,
+     "end": 133.899,
+     "cap": "**Ms Wong:** For blue **copper(II) sulfate** from warm sulfuric acid and black **CuO**: too little powder leaves acid mixed in! Solution: add insoluble **CuO in excess** so **100% of the acid** reacts!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "step12",
+     "start": 134.199,
+     "end": 146.188,
+     "cap": "**Beaker:** Steps 1–2: **warm** dilute acid gently (do **not** boil) to boost kinetic energy and reaction speed. Stir in black **CuO** spatula by spatula until **unreacted solid stays** at the bottom!",
+     "who": "beaker"
+    },
+    {
+     "id": "step3",
+     "start": 146.488,
+     "end": 158.264,
+     "cap": "**Helix:** Step 3: **filter** through filter paper in a funnel into a conical flask! Excess black CuO stays trapped as the **residue**; pure blue salt solution passes through as the **filtrate**!",
+     "who": "helix"
+    },
+    {
+     "id": "step45",
+     "start": 158.564,
+     "end": 171.727,
+     "cap": "**Ms Wong:** Steps 4–5: **evaporate gently** over a **water bath** to the **crystallisation point** (crystals form on a cool glass rod). **Cool slowly** so large blue hydrated crystals grow, then **pat dry** between filter paper!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "boildry",
+     "start": 172.027,
+     "end": 184.485,
+     "cap": "**Spark:** Worked flaw! Jayden boils filtered magnesium sulfate fiercely dry. Two problems: hot salt **spits** (safety hazard), and losing water of crystallisation yields dull **anhydrous powder** (or decomposes it)!",
+     "who": "spark"
+    },
+    {
+     "id": "titration",
+     "start": 184.785,
+     "end": 198.823,
+     "cap": "**Beaker:** Why NOT excess solid for **NaCl** from **HCl + NaOH**? Both are **soluble**, so excess NaOH passes through filter paper — chemists use a **titration** with an indicator instead!",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "purity",
+   "title": "Purity, heating curves & formulations",
+   "short": "Purity & blends",
+   "card": true,
+   "start": 199.723,
+   "end": 318.805,
+   "lines": [
+    {
+     "id": "juice",
+     "start": 201.523,
+     "end": 214.92,
+     "cap": "**Neel:** The carton shouts **'100% Pure Orange Juice'** — why isn't it pure? Chemically, a **pure substance** is a **single element** (gold, O₂) or **single compound** (distilled water). Juice is a **mixture** of water, sugars, citric acid, and vitamins!",
+     "who": "neel"
+    },
+    {
+     "id": "mpbp",
+     "start": 215.22,
+     "end": 227.337,
+     "cap": "**Ms Wong:** Check purity via **melting** and **boiling points**! A **pure substance** melts and boils at one **sharp, fixed temperature** — ice at **0 °C**, water at **100 °C** — a **flat horizontal plateau** on a heating curve!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "impure",
+     "start": 227.637,
+     "end": 243.979,
+     "cap": "**Beaker:** Impurities disrupt crystal packing and hinder surface boiling! Twin shift rule: impurities **LOWER** m.p. over a **range** (sloped, **−4 to −1 °C**) and **RAISE** b.p. (**101 to 104 °C**), widening the liquid window!",
+     "who": "beaker"
+    },
+    {
+     "id": "roadsalt",
+     "start": 244.279,
+     "end": 255.628,
+     "cap": "**Spark:** Winter road crews spread **rock salt** (NaCl) before a **−5 °C** night! Dissolved salt forms impure saltwater freezing below **0 °C** (around **−10 °C** or lower), preventing sheet ice!",
+     "who": "spark"
+    },
+    {
+     "id": "paracetamol",
+     "start": 255.928,
+     "end": 272.611,
+     "cap": "**Ms Wong:** Pure **paracetamol** melts at **169 °C**: **A** (**162–167 °C**, 5 °C range) = **impure**; **B** (sharp **169 °C**) = **pure**; **C** (sharp **136 °C**) = **other pure** (aspirin)! Wax **52–59 °C** = **7 °C** range!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "formdef",
+     "start": 272.911,
+     "end": 286.863,
+     "cap": "**Helix:** A **formulation** is a **designed useful mixture** with **carefully measured quantities** for exact properties — like **medicines**, **paints**, **alloys** (steel, bronze, brass), **fuels**, **cosmetics**, and **NPK fertilisers**!",
+     "who": "helix"
+    },
+    {
+     "id": "paint",
+     "start": 287.163,
+     "end": 300.859,
+     "cap": "**Neel:** Paint by mass: **45% solvent** (thins to spread, evaporates), **30% binder/resin** (sticks dry film), **20% pigment** (colour), and **5% additives** (anti-mould or faster drying) — totalling **100%**!",
+     "who": "neel"
+    },
+    {
+     "id": "tablet",
+     "start": 301.159,
+     "end": 317.905,
+     "cap": "**Beaker:** A **400 mg** tablet holds **300 mg** paracetamol, **80 mg** binder, and **20 mg** lubricant (**= 400 mg**). Active = **(300 ÷ 400) × 100% = 75%**! (And **125 mg** ibuprofen in **500 mg** = **25%**!)",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "distill",
+   "title": "Simple & fractional distillation",
+   "short": "Distillation",
+   "card": true,
+   "start": 318.805,
+   "end": 405.097,
+   "lines": [
+    {
+     "id": "spill",
+     "start": 320.605,
+     "end": 331.315,
+     "cap": "**Neel:** Oops — I spilled **ethanol** (**78 °C**) into **water** (**100 °C**)! They are **miscible** (mix into one clear liquid), so filtration and a separating funnel are useless!",
+     "who": "neel"
+    },
+    {
+     "id": "simple",
+     "start": 331.615,
+     "end": 343.199,
+     "cap": "**Ms Wong:** **Simple distillation** recovers a **pure liquid solvent from a solution** (e.g. water from seawater or ink). Vapour rises past a **thermometer** into a **Liebig condenser**, cools, and drips out as **distillate**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "liebig",
+     "start": 343.499,
+     "end": 352.267,
+     "cap": "**Spark:** Liebig condenser rule: cold water enters at the **BOTTOM** and leaves at the **TOP** — keeping the cooling jacket completely full for efficient **counter-current cooling**!",
+     "who": "spark"
+    },
+    {
+     "id": "fractional",
+     "start": 352.567,
+     "end": 367.393,
+     "cap": "**Beaker:** For two **miscible liquids** with close boiling points (**ethanol 78 °C**, **water 100 °C**), use **fractional distillation**! A glass-bead **fractionating column** adds surface area and a **temperature gradient** (hot bottom, cooler top)!",
+     "who": "beaker"
+    },
+    {
+     "id": "gradient",
+     "start": 367.693,
+     "end": 379.363,
+     "cap": "**Helix:** Higher-boiling **water vapour** condenses on cooler glass beads and drips back down, while the **lowest boiling point** liquid (**ethanol**, **78 °C**) reaches the top and distils **first**!",
+     "who": "helix"
+    },
+    {
+     "id": "propanone",
+     "start": 379.663,
+     "end": 391.417,
+     "cap": "**Neel:** Worked check: **propanone** (**56 °C**) plus **water** (**100 °C**) → **fractional distillation**! Since **56 °C < 100 °C**, **propanone** reaches the top and collects **first**!",
+     "who": "neel"
+    },
+    {
+     "id": "newater",
+     "start": 391.717,
+     "end": 404.197,
+     "cap": "**Ms Wong:** Singapore's **desalination** and **NEWater** plants purify seawater and reclaimed water via membrane filtration and distillation-style stages, tested continuously for conductivity and fixed physical constants!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "chroma",
+   "title": "Paper chromatography & Rf values",
+   "short": "Chromatography",
+   "card": true,
+   "start": 405.097,
+   "end": 510.292,
+   "lines": [
+    {
+     "id": "phases",
+     "start": 406.897,
+     "end": 419.015,
+     "cap": "**Ms Wong:** **Paper chromatography** separates dissolved inks or dyes with two phases: **stationary phase** (paper — water trapped in cellulose fibres) and **mobile phase** (moving solvent like water or ethanol).",
+     "who": "ms_wong"
+    },
+    {
+     "id": "solubility",
+     "start": 419.315,
+     "end": 429.043,
+     "cap": "**Helix:** Dyes partition between paper and solvent. Substances **more soluble** in the mobile phase — and **less attracted** to the stationary paper — travel **further up**!",
+     "who": "helix"
+    },
+    {
+     "id": "rules",
+     "start": 429.343,
+     "end": 443.401,
+     "cap": "**Beaker:** Hook **P-B-S-F** (**Pencil, Below, Spot ÷ Front**)! Draw the line in **pencil** (insoluble graphite — pen ink runs!), keep **solvent BELOW**, add a **lid** (for ethanol), and mark the **solvent front** early!",
+     "who": "beaker"
+    },
+    {
+     "id": "reading",
+     "start": 443.701,
+     "end": 454.603,
+     "cap": "**Spark:** A **pure substance** gives **1 spot** (in that solvent); a **mixture** splits into **2+ spots**! Spots at the **same height** in the same solvent (matching **Rf**) are likely the **same substance**!",
+     "who": "spark"
+    },
+    {
+     "id": "diffsolv",
+     "start": 454.903,
+     "end": 465.313,
+     "cap": "**Ms Wong:** Think deeper: black dye giving **1 spot** at **Rf = 0.40** in water isn't 100% proved pure — two dyes could match! Repeat in a **different solvent** (ethanol) to see if it splits!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "rfformula",
+     "start": 465.613,
+     "end": 480.568,
+     "cap": "**Beaker:** **Rf = spot distance ÷ solvent distance**, measured from the **pencil baseline** to the **spot centre**! Always **0 < Rf < 1** (over 1 means upside down!), **NO units**, and varies with solvent or temperature!",
+     "who": "beaker"
+    },
+    {
+     "id": "rfworked",
+     "start": 480.868,
+     "end": 497.764,
+     "cap": "**Neel:** Worked **Rf**: solvent **8.0 cm**, blue spot **3.6 cm** → **3.6 ÷ 8.0 = 0.45** (no units ✓). Run to **12.0 cm** → spot = **0.45 × 12.0 = 5.4 cm**! Green dye: **4.2 ÷ 7.0 = 0.6**!",
+     "who": "neel"
+    },
+    {
+     "id": "forensic",
+     "start": 498.064,
+     "end": 509.392,
+     "cap": "**Helix:** Real-world use: **forensic scientists** match **Rf values** of ink on forged cheques against suspect pens, while **anti-doping labs** screen athletes' samples for banned substances!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "title": "Chemical tests for common gases",
+   "short": "Gas tests",
+   "card": true,
+   "start": 510.292,
+   "end": 617.919,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 512.092,
+     "end": 527.388,
+     "cap": "**Neel:** Unknown white powder + dilute **HCl** fizzes a colourless, odourless gas! Is it **H₂** (reactive metal) or **CO₂** (carbonate)? Every exam gas test needs TWO parts: exact **test method** AND **positive result**!",
+     "who": "neel"
+    },
+    {
+     "id": "h2",
+     "start": 527.688,
+     "end": 539.293,
+     "cap": "**Spark:** **Hydrogen (H₂)**: hold a **lit (burning) splint** at the tube mouth → burns with a **squeaky pop**! Explosive combustion with air (**2H₂ + O₂ → 2H₂O**) creates a mini shockwave!",
+     "who": "spark"
+    },
+    {
+     "id": "o2",
+     "start": 539.593,
+     "end": 552.628,
+     "cap": "**Helix:** **Oxygen (O₂)**: insert a **glowing splint** (flame blown out to an orange ember) → glowing splint **relights**! High O₂ accelerates combustion. Never swap **lit** (H₂) and **glowing** (O₂)!",
+     "who": "helix"
+    },
+    {
+     "id": "co2",
+     "start": 552.928,
+     "end": 565.024,
+     "cap": "**Beaker:** **Carbon dioxide (CO₂)**: bubble gas through **limewater** (aqueous calcium hydroxide, **Ca(OH)₂**) → turns **milky / cloudy white**, precipitating insoluble white **calcium carbonate** (**Ca(OH)₂ + CO₂ → CaCO₃ + H₂O**)!",
+     "who": "beaker"
+    },
+    {
+     "id": "caves",
+     "start": 565.324,
+     "end": 575.82,
+     "cap": "**Ms Wong:** Think deeper: bubbling excess **CO₂** turns milky limewater **clear again**, forming **soluble calcium hydrogencarbonate** (**Ca(HCO₃)₂**) — the exact reaction carving out limestone caves!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "cl2",
+     "start": 576.12,
+     "end": 593.827,
+     "cap": "**Beaker:** **Chlorine (Cl₂)** (toxic — **fume cupboard**!): **damp blue litmus** turns **red** (**HCl**), then **bleaches white** (**HClO**). Dry paper won't react — pool techs monitor Cl₂ tightly!",
+     "who": "beaker"
+    },
+    {
+     "id": "worked",
+     "start": 594.127,
+     "end": 608.249,
+     "cap": "**Neel:** Worked mystery + HCl: **Tube 1** turns **limewater milky** → **CO₂** from a **metal carbonate**! **Tube 2** gives a **squeaky pop** with a **lit splint** → **H₂** from a **reactive metal** (Mg or Zn)!",
+     "who": "neel"
+    },
+    {
+     "id": "hook",
+     "start": 608.549,
+     "end": 617.019,
+     "cap": "**Ms Wong:** Remember all four with **H-Pop · O-Glow · C-Lime · Cl-Bleach** — always write BOTH the exact **reagent or splint** and the **positive observation**!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 617.919,
+   "end": 702.207,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 619.719,
+     "end": 623.729,
+     "cap": "**Ms Wong:** Before the bell — three memory hooks and six Year 9 exam traps to dodge.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "hooks",
+     "start": 624.029,
+     "end": 634.397,
+     "cap": "**Neel:** **Hydro-Chloride · Sulf-Sulfate · Nitri-Nitrate** · **P-B-S-F** (Pencil, Below, Spot ÷ Front) · **H-Pop · O-Glow · C-Lime · Cl-Bleach**!",
+     "who": "neel"
+    },
+    {
+     "id": "t1",
+     "start": 634.697,
+     "end": 645.684,
+     "cap": "**Beaker:** Trap 1: NEVER pick **copper metal** + dilute acid — use **CuO** or **CuCO₃** **in excess**, and keep **residue** (trapped solid) separate from **filtrate** (solution)!",
+     "who": "beaker"
+    },
+    {
+     "id": "t2",
+     "start": 645.984,
+     "end": 656.949,
+     "cap": "**Spark:** Trap 2: NEVER boil a salt solution fiercely dry (spits + anhydrous powder) — evaporate gently over a **water bath** to **crystallisation point**, cool slowly, and pat dry!",
+     "who": "spark"
+    },
+    {
+     "id": "t3",
+     "start": 657.249,
+     "end": 668.385,
+     "cap": "**Helix:** Trap 3: Don't just say impurities 'change' melting point — they **LOWER** m.p. and **RAISE** b.p., both over a **range**! And orange juice is a **mixture**, never pure!",
+     "who": "helix"
+    },
+    {
+     "id": "t4",
+     "start": 668.685,
+     "end": 677.901,
+     "cap": "**Ms Wong:** Trap 4: Cold water enters the **BOTTOM** of a Liebig condenser (leaves **TOP**), and **fractional distillation** separates miscible liquids — **lowest boiling point** first!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "t5",
+     "start": 678.201,
+     "end": 688.228,
+     "cap": "**Neel:** Trap 5: Draw the baseline in **pencil** with solvent **below**, measure from the **pencil baseline** (not paper edge), and keep **0 < Rf < 1** with **NO units**!",
+     "who": "neel"
+    },
+    {
+     "id": "t6",
+     "start": 688.528,
+     "end": 701.307,
+     "cap": "**Beaker:** Trap 6: Never swap **lit** (H₂ pop) and **glowing** (O₂ relights), always name **limewater** for CO₂, and write **damp** blue litmus turning **red then bleached white** for Cl₂!",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 702.207,
+   "end": 833.832,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 704.007,
+     "end": 709.703,
+     "cap": "**Neel:** Five quick-fire Lab S2 questions! Shout each answer out loud before the timer finishes.",
+     "who": "neel"
+    },
+    {
+     "id": "q1",
+     "start": 710.003,
+     "end": 717.341,
+     "cap": "**Beaker:** Q1: Name the salt from **nitric acid** + **zinc oxide** — and why is zinc oxide added **in excess**?",
+     "who": "beaker"
+    },
+    {
+     "id": "a1",
+     "start": 721.641,
+     "end": 729.983,
+     "cap": "**Beaker:** **Zinc nitrate** (plus water)! Adding **in excess** guarantees **all the acid reacts**, then filtration removes leftover solid!",
+     "who": "beaker"
+    },
+    {
+     "id": "q2",
+     "start": 730.283,
+     "end": 739.947,
+     "cap": "**Ms Wong:** Q2: Pure paracetamol melts at **169 °C**. Sample A melts **162–167 °C** — pure or impure, and why?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a2",
+     "start": 744.247,
+     "end": 749.793,
+     "cap": "**Ms Wong:** **Impure paracetamol**! Impurities **lower** the melting point and cause melting over a **5 °C range**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "q3",
+     "start": 750.093,
+     "end": 758.285,
+     "cap": "**Spark:** Q3: **Propanone** (**56 °C**) and **water** (**100 °C**) are mixed. Which method — and which liquid distils **first**?",
+     "who": "spark"
+    },
+    {
+     "id": "a3",
+     "start": 762.585,
+     "end": 768.601,
+     "cap": "**Spark:** **Fractional distillation**! **Propanone** has the **lower boiling point** (**56 °C < 100 °C**), so it distils **first**!",
+     "who": "spark"
+    },
+    {
+     "id": "q4",
+     "start": 768.901,
+     "end": 779.952,
+     "cap": "**Helix:** Q4: A green dye spot moves **4.2 cm** from the pencil baseline; the solvent front moves **7.0 cm**. Calculate **Rf**!",
+     "who": "helix"
+    },
+    {
+     "id": "a4",
+     "start": 784.252,
+     "end": 792.593,
+     "cap": "**Helix:** **Rf = 4.2 ÷ 7.0 = 0.6** — **no units**, safely between **0 and 1**!",
+     "who": "helix"
+    },
+    {
+     "id": "q5",
+     "start": 792.893,
+     "end": 797.48,
+     "cap": "**Ms Wong:** Q5: Give the exact **test and positive result** for **oxygen** AND for **chlorine**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a5",
+     "start": 801.78,
+     "end": 807.647,
+     "cap": "**Neel:** **Oxygen**: **glowing splint relights**! **Chlorine**: **damp blue litmus** turns **red**, then **bleaches white**!",
+     "who": "neel"
+    },
+    {
+     "id": "outro",
+     "start": 807.947,
+     "end": 813.899,
+     "cap": "**Ms Wong:** Brilliant chemistry! Head to **Practise** now to lock in making salts, purity, chromatography, and gas tests.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "sting1",
+     "start": 814.199,
+     "end": 824.844,
+     "cap": "**Neel:** Redeemed lab tray, Ms Wong! Warm sulfuric acid, excess black **CuO**, filtered residue, gentle water bath, cooled slowly — sparkling blue crystals!",
+     "who": "neel"
+    },
+    {
+     "id": "sting2",
+     "start": 825.144,
+     "end": 832.632,
+     "cap": "**Beaker:** Wait — he even drew his chromatography line in **pencil** with solvent **below**?! Stamp it, Lab S2 — **pure full marks**!",
+     "who": "beaker"
+    }
+   ]
+  }
+ ],
+ "total": 833.832
+}

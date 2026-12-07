@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Potassium Panic",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.751,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.744,
+     "cap": "Lab S2, Year 9 Science Lab. Monday morning. Neel has redesigned the Periodic Table.",
+     "who": "narr"
+    },
+    {
+     "id": "neel1",
+     "start": 7.044,
+     "end": 13.423,
+     "cap": "**Neel:** Easy! **Helium** has **2 outer electrons**, so I moved it into **Group 2** right above magnesium and calcium!",
+     "who": "neel"
+    },
+    {
+     "id": "beaker1",
+     "start": 13.723,
+     "end": 21.445,
+     "cap": "**Beaker:** Stop! Helium's **2 electrons** completely fill its first shell, making it inert — it belongs in **Group 0**, NOT Group 2!",
+     "who": "beaker"
+    },
+    {
+     "id": "neel2",
+     "start": 21.745,
+     "end": 28.081,
+     "cap": "**Neel:** Fine! Then I drew **potassium** (atomic number **19**) as **2, 8, 9**. Saves drawing a fourth circle!",
+     "who": "neel"
+    },
+    {
+     "id": "helix1",
+     "start": 28.381,
+     "end": 36.829,
+     "cap": "**Helix:** No! Up to calcium, shell 3 fills to **8** before shell 4 starts — potassium is **2, 8, 8, 1**, in **Group 1, Period 4**!",
+     "who": "helix"
+    },
+    {
+     "id": "spark1",
+     "start": 37.129,
+     "end": 45.513,
+     "cap": "**Spark:** Worse! Neel poured **bromine** into **sodium chloride** expecting chlorine gas, and wrote that sodium plus water makes **sodium oxide and oxygen**!",
+     "who": "spark"
+    },
+    {
+     "id": "wong1",
+     "start": 45.813,
+     "end": 53.195,
+     "cap": "**Ms Wong:** Put the beaker down! Once you unlock protons and the **2, 8, 8, 2** shell rule, the Periodic Table becomes a **prediction engine**.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "title",
+     "start": 53.495,
+     "end": 56.951,
+     "cap": "**BEAKER BREAKERS** — Episode 4: The Potassium Panic.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "atoms",
+   "title": "Atoms, isotopes & electron shells",
+   "short": "Atoms & shells",
+   "card": true,
+   "start": 58.751,
+   "end": 170.963,
+   "lines": [
+    {
+     "id": "jump",
+     "start": 60.551,
+     "end": 70.108,
+     "cap": "**Ms Wong:** Notice the **+8** jumps! **Li (3)**, **Na (11)**, and **K (19)** all fizz or ignite in water, while **Ne (10)** and **Ar (18)** stay unreactive!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "particles",
+     "start": 70.408,
+     "end": 86.024,
+     "cap": "**Beaker:** Every atom has a dense **nucleus** with **protons** (mass **1**, charge **+1**) and **neutrons** (mass **1**, charge **0**), plus **electrons** (mass ≈ **1/1836**, charge **−1**) orbiting in **shells**.",
+     "who": "beaker"
+    },
+    {
+     "id": "tile",
+     "start": 86.324,
+     "end": 101.279,
+     "cap": "**Neel:** For **sodium (23, 11)**, use **PEN & MAN**: **P**rotons = **E**lectrons = atomic **N**umber (the **smaller** number, **11**); **M**ass (**23**, larger) − **A**tomic (**11**) = **12 neutrons**!",
+     "who": "neel"
+    },
+    {
+     "id": "isotopes",
+     "start": 101.579,
+     "end": 124.811,
+     "cap": "**Helix:** **Isotopes** are atoms of the same element with the **same protons** but **different neutrons**: **Cl-35** (17 p, 18 n) and **Cl-37** (17 p, 20 n). Same electrons mean identical chemistry; **75% Cl-35** + **25% Cl-37** gives Aᵣ = **35.5**!",
+     "who": "helix"
+    },
+    {
+     "id": "shells",
+     "start": 125.111,
+     "end": 142.391,
+     "cap": "**Beaker:** Fill shells inside-out as **2, 8, 8, 2** (up to calcium, Z = 20)! Shells = **Period**; outer electrons = **Group** — **Li (2,1)**, **Cl (2,8,7)**, **Ca (2,8,8,2)** — except **helium (2)** in **Group 0**!",
+     "who": "beaker"
+    },
+    {
+     "id": "kwork",
+     "start": 142.691,
+     "end": 158.307,
+     "cap": "**Neel:** Fixing **potassium** (Z = **19**, mass **39**): **19 p, 19 e**, **39 − 19 = 20 n**, shells **2, 8, 8, 1** (sum **19**) → **Period 4, Group 1**! Bonus: **fluorine (19, 9)** has **10 neutrons**!",
+     "who": "neel"
+    },
+    {
+     "id": "xwork",
+     "start": 158.607,
+     "end": 170.063,
+     "cap": "**Ms Wong:** Reverse it! **Element X** in **Period 3, Group 6** has 3 shells and 6 outer electrons → **2, 8, 6** → **2 + 8 + 6 = 16** (**sulfur, S**)! And **aluminium (13)** is **2, 8, 3**.",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "mendeleev",
+   "title": "Mendeleev & metals vs non-metals",
+   "short": "Mendeleev",
+   "card": true,
+   "start": 170.963,
+   "end": 289.468,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 172.763,
+     "end": 186.416,
+     "cap": "**Ms Wong:** In **1869**, protons were unknown! **John Newlands** lined elements strictly by **atomic mass** with no gaps, so metals and non-metals clashed — and **tellurium (128)** beat **iodine (127)** into Group 7!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "moves",
+     "start": 186.716,
+     "end": 200.519,
+     "cap": "**Beaker:** **Dmitri Mendeleev** made two bold moves with **63** elements: he **left gaps** and predicted undiscovered **gallium** (eka-aluminium) and **germanium** (eka-silicon), AND he **swapped pairs** like **Te and I** to align chemical families!",
+     "who": "beaker"
+    },
+    {
+     "id": "modern",
+     "start": 200.819,
+     "end": 222.003,
+     "cap": "**Helix:** Discovering **protons** and **isotopes** proved him right: tellurium (**52 p**) has heavier common isotopes than iodine (**53 p**), just like **argon (18 p, 39.9)** outweighs **potassium (19 p, 39.1)**. Today we order strictly by **atomic number**!",
+     "who": "helix"
+    },
+    {
+     "id": "midpoint",
+     "start": 222.303,
+     "end": 239.113,
+     "cap": "**Neel:** Estimate like Mendeleev! Above his gap sits **Al (27)**, below sits **In (115)**: midpoint **(27 + 115) ÷ 2 = 71** (true **gallium** = **69.7**)! Between **Si (28)** and **Sn (119)** gives **73.5** (true **germanium** = **72.6**).",
+     "who": "neel"
+    },
+    {
+     "id": "staircase",
+     "start": 239.413,
+     "end": 254.987,
+     "cap": "**Ms Wong:** A **stepped line** splits **metals** (left/centre) from **non-metals** (top right). Metals are shiny, **malleable** (hammered flat), **ductile** (wires), and conduct; non-metals are dull, **brittle** (shatter), and insulate — exceptions: **graphite** conducts, **mercury** is liquid!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "oxides",
+     "start": 255.287,
+     "end": 278.135,
+     "cap": "**Beaker:** Metals have **1–3** outer electrons, so they **lose electrons** to form **positive ions** and **basic/alkaline oxides** (**pH > 7**, e.g. **Na₂O, MgO**). Non-metals have **5–7**, **gain or share** electrons, and form **acidic oxides** (**pH < 7**, e.g. **CO₂, SO₂**).",
+     "who": "beaker"
+    },
+    {
+     "id": "classify",
+     "start": 278.435,
+     "end": 288.568,
+     "cap": "**Spark:** Test **Element Y**: yellow solid that shatters when hammered (**brittle**), doesn't conduct electricity, and forms a **pH 3** oxide (**acidic**). Verdict: **non-metal** — it's **sulfur**!",
+     "who": "spark"
+    }
+   ]
+  },
+  {
+   "id": "alkali",
+   "title": "Group 1: The alkali metals",
+   "short": "Group 1",
+   "card": true,
+   "start": 289.468,
+   "end": 414.16,
+   "lines": [
+    {
+     "id": "props",
+     "start": 291.268,
+     "end": 312.729,
+     "cap": "**Ms Wong:** **Group 1 alkali metals** (**Li, Na, K, Rb, Cs**, **1 outer e⁻**) cut easily, **tarnish** in air, are **stored under oil**, and **float** (**Li = 0.53 g/cm³** powers EV & phone batteries!). Melting points **DECREASE** down (**181 → 98 → 63 → 39 → 29 °C**)!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "water",
+     "start": 313.029,
+     "end": 333.829,
+     "cap": "**Beaker:** With cold water: **alkali metal + water → metal hydroxide + hydrogen** (NEVER oxide!). Balanced: **2Na + 2H₂O → 2NaOH + H₂**. The **hydroxide** turns universal indicator **purple/blue** (pH **13–14**, alkaline!), and **H₂** fizzes with a **squeaky pop**!",
+     "who": "beaker"
+    },
+    {
+     "id": "troughs",
+     "start": 334.129,
+     "end": 351.089,
+     "cap": "**Neel:** Watch cold water! **Li (2,1; 181 °C)** floats and fizzes steadily. **Na (2,8,1; 98 °C)** **melts into a silvery ball** and whizzes vigorously. **K (2,8,8,1; 63 °C)** melts instantly, fizzes violently, and ignites with a **lilac flame**!",
+     "who": "neel"
+    },
+    {
+     "id": "others",
+     "start": 351.389,
+     "end": 367.176,
+     "cap": "**Beaker:** Alkali metals also react vigorously with **chlorine** to form white solid **metal chlorides** (**2Na + Cl₂ → 2NaCl**), and with **oxygen** to form metal oxides (**4Li + O₂ → 2Li₂O**).",
+     "who": "beaker"
+    },
+    {
+     "id": "whyup",
+     "start": 367.476,
+     "end": 384.436,
+     "cap": "**Spark:** Why does reactivity **INCREASE** down Group 1? **More shells** (larger radius) → outer e⁻ **further from the positive nucleus** + **greater shielding** → **weaker electrostatic attraction** → outer e⁻ **lost more easily** (**+1 ion**)! **Bigger atom = Better Loser**!",
+     "who": "spark"
+    },
+    {
+     "id": "mass",
+     "start": 384.736,
+     "end": 400.501,
+     "cap": "**Ms Wong:** Conservation of mass! Drop **2.3 g** sodium into **100.0 g** water in an open beaker: reactants = **102.3 g**. Final reading = **102.2 g**, so escaped **H₂** = **102.3 − 102.2 = 0.1 g**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "rubidium",
+     "start": 400.801,
+     "end": 413.26,
+     "cap": "**Neel:** Predict **rubidium** below potassium: it melts **below 63 °C** (**39 °C**) and with **5 shells** reacts **even more violently** in water to form **rubidium hydroxide + hydrogen**!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "halogens",
+   "title": "Group 7: Halogens & displacement",
+   "short": "Group 7",
+   "card": true,
+   "start": 414.16,
+   "end": 524.472,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 415.96,
+     "end": 432.429,
+     "cap": "**Ms Wong:** Meet **Group 7 halogens** (**F₂, Cl₂, Br₂, I₂**): toxic non-metals with **7 outer electrons**, existing as **diatomic** (paired-atom) molecules. They react by **gaining 1 electron** to form **−1 halide ions** (**F⁻, Cl⁻, Br⁻, I⁻**).",
+     "who": "ms_wong"
+    },
+    {
+     "id": "states",
+     "start": 432.729,
+     "end": 452.527,
+     "cap": "**Beaker:** Down Group 7, colours darken and **m.p. and b.p. INCREASE** (stronger **intermolecular forces**)! **F & Cl Fly** (yellow & green gases), **Br Brews** (red-brown **liquid**, only liquid non-metal at 20 °C), **I is Ice-solid** (dark grey solid, purple vapour)!",
+     "who": "beaker"
+    },
+    {
+     "id": "statework",
+     "start": 452.827,
+     "end": 471.536,
+     "cap": "**Spark:** State at temperature **T**: **T < m.p. → solid**; **m.p. < T < b.p. → liquid**; **T > b.p. → gas**! **Bromine** (m.p. **−7 °C**, b.p. **59 °C**): **−20 °C** solid, **25 °C** (Singapore) liquid, **80 °C** gas! **Chlorine** (−101 to −35 °C) at **−60 °C** is **liquid**!",
+     "who": "spark"
+    },
+    {
+     "id": "whydown",
+     "start": 471.836,
+     "end": 489.201,
+     "cap": "**Helix:** Reactivity **DECREASES** down Group 7 — opposite to Group 1! **More shells** and **more shielding** put the outer shell further from the nucleus → **weaker electrostatic attraction** for an incoming electron → **harder to gain 1 e⁻**! **Smaller atom = Stronger Grabber**!",
+     "who": "helix"
+    },
+    {
+     "id": "displace",
+     "start": 489.501,
+     "end": 513.757,
+     "cap": "**Beaker:** A **more reactive halogen** (higher up!) displaces a less reactive one from aqueous halide salt: **Cl₂ + 2KBr → 2KCl + Br₂** (**orange-brown**); **Cl₂ + 2KI → 2KCl + I₂** & **Br₂ + 2KI → 2KBr + I₂** (**brown**)! **Br₂ + KCl** or **I₂ + KBr** → **NO REACTION**!",
+     "who": "beaker"
+    },
+    {
+     "id": "uses",
+     "start": 514.057,
+     "end": 523.572,
+     "cap": "**Ms Wong:** Everyday halogens: **fluoride (F⁻)** strengthens tooth enamel, trace **chlorine (Cl₂)** disinfects Singapore's tap water and swimming pools, and **iodine** sterilises hospital wounds.",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "nobles",
+   "title": "Group 0 & the master trend map",
+   "short": "Group 0",
+   "card": true,
+   "start": 524.472,
+   "end": 592.541,
+   "lines": [
+    {
+     "id": "inert",
+     "start": 526.272,
+     "end": 540.779,
+     "cap": "**Ms Wong:** Finally, **Group 0 noble gases** (**He, Ne, Ar, Kr, Xe**): colourless, odourless, **monatomic** (single-atom) gases that are **inert** (unreactive) because every atom has a **full outer shell** — **He (2)**, **Ne (2,8)**, **Ar (2,8,8)**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "trend",
+     "start": 541.079,
+     "end": 556.588,
+     "cap": "**Spark:** Down Group 0, **boiling points and densities INCREASE** (**He −269 → Ne −246 → Ar −186 → Kr −153 °C**) because heavier single atoms have stronger intermolecular attractions!",
+     "who": "spark"
+    },
+    {
+     "id": "uses",
+     "start": 556.888,
+     "end": 571.672,
+     "cap": "**Helix:** Everyday uses: **helium** lifts balloons and airships (low density + non-flammable, unlike explosive hydrogen!); **neon** powers glowing signs; **argon** fills filament light bulbs and welding shields to block oxygen!",
+     "who": "helix"
+    },
+    {
+     "id": "master",
+     "start": 571.972,
+     "end": 591.641,
+     "cap": "**Beaker:** One rule unites all three groups! **Group 1** loses 1 e⁻ (**Reactivity ↑**, m.p. **↓**); **Group 7** gains 1 e⁻ (**Reactivity ↓**, m.p./b.p. **↑**, diatomic); **Group 0** has a **full shell** (**inert**, b.p. **↑**, monatomic)!",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 592.541,
+   "end": 674.1,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 594.341,
+     "end": 598.992,
+     "cap": "**Ms Wong:** Before the bell — three memory hooks and seven Year 9 Periodic Table traps to dodge!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "hooks",
+     "start": 599.292,
+     "end": 609.361,
+     "cap": "**Neel:** **PEN & MAN** (particles) · **Bigger Loser (G1 ↑) vs Stronger Grabber (G7 ↓)** · **F & Cl Fly, Br Brews, I is Ice-solid**!",
+     "who": "neel"
+    },
+    {
+     "id": "t1",
+     "start": 609.661,
+     "end": 616.211,
+     "cap": "**Helix:** Trap 1: **Isotopes** have the **same number of protons** and **different numbers of neutrons** — never different protons!",
+     "who": "helix"
+    },
+    {
+     "id": "t2",
+     "start": 616.511,
+     "end": 624.959,
+     "cap": "**Neel:** Trap 2: **Smaller = atomic number**, **larger = mass number** — and potassium is **2, 8, 8, 1**, NEVER **2, 8, 9**!",
+     "who": "neel"
+    },
+    {
+     "id": "t3",
+     "start": 625.259,
+     "end": 631.872,
+     "cap": "**Ms Wong:** Trap 3: Don't say noble gases all have 8 outer electrons (**helium has 2**!) — always say **a full outer shell**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "t4",
+     "start": 632.172,
+     "end": 640.983,
+     "cap": "**Beaker:** Trap 4: Group 1 + water makes **metal hydroxide + hydrogen** (NOT oxide!), and Group 1 melting points **DECREASE** down!",
+     "who": "beaker"
+    },
+    {
+     "id": "t5",
+     "start": 641.283,
+     "end": 652.888,
+     "cap": "**Spark:** Trap 5: Check **Group 1 (↑)** vs **Group 7 (↓)** reactivity — always state **shells, distance/shielding, weaker electrostatic attraction**, and outer e⁻ **lost or gained**!",
+     "who": "spark"
+    },
+    {
+     "id": "t6",
+     "start": 653.188,
+     "end": 664.644,
+     "cap": "**Beaker:** Trap 6: Halogens are **diatomic** — write **Cl₂, Br₂, I₂** (never bare Cl or Br!) in displacement equations, and **higher wins**!",
+     "who": "beaker"
+    },
+    {
+     "id": "t7",
+     "start": 664.944,
+     "end": 673.2,
+     "cap": "**Ms Wong:** Trap 7: Don't mix up **brittle** (shatters — non-metals) with **malleable** (hammers flat — metals), and remember **graphite** conducts while **mercury** is liquid!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 674.1,
+   "end": 793.651,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 675.9,
+     "end": 681.98,
+     "cap": "**Neel:** Five quick-fire Periodic Table questions! Say each answer out loud before the timer finishes.",
+     "who": "neel"
+    },
+    {
+     "id": "q1",
+     "start": 682.28,
+     "end": 689.917,
+     "cap": "**Helix:** Q1: Neutral **potassium** (atomic number **19**, mass **39**). Neutrons, shells, Group, and Period?",
+     "who": "helix"
+    },
+    {
+     "id": "a1",
+     "start": 694.217,
+     "end": 700.02,
+     "cap": "**Helix:** **20 neutrons** (**39 − 19**), shells **2, 8, 8, 1**, **Group 1, Period 4**!",
+     "who": "helix"
+    },
+    {
+     "id": "q2",
+     "start": 700.32,
+     "end": 707.104,
+     "cap": "**Ms Wong:** Q2: Give **two bold moves** in Mendeleev's 1869 table, plus the oxide pH of a **non-metal**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a2",
+     "start": 711.404,
+     "end": 721.047,
+     "cap": "**Ms Wong:** **Left gaps & predicted properties** (Ga, Ge) + **swapped pairs** (Te, I); non-metals form **acidic oxides (pH < 7)**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "q3",
+     "start": 721.347,
+     "end": 727.128,
+     "cap": "**Beaker:** Q3: Name the two products of **potassium + cold water**, and its flame colour!",
+     "who": "beaker"
+    },
+    {
+     "id": "a3",
+     "start": 731.428,
+     "end": 735.439,
+     "cap": "**Beaker:** **Potassium hydroxide + hydrogen** (**2K + 2H₂O → 2KOH + H₂**), with a **lilac flame**!",
+     "who": "beaker"
+    },
+    {
+     "id": "q4",
+     "start": 735.739,
+     "end": 742.971,
+     "cap": "**Spark:** Q4: **Bromine (Br₂)** added to colourless **potassium iodide (KI)**. Reaction, colour, balanced equation?",
+     "who": "spark"
+    },
+    {
+     "id": "a4",
+     "start": 747.271,
+     "end": 753.116,
+     "cap": "**Spark:** **Yes!** Turns **brown** as iodine forms: **Br₂ + 2KI → 2KBr + I₂**!",
+     "who": "spark"
+    },
+    {
+     "id": "q5",
+     "start": 753.416,
+     "end": 759.304,
+     "cap": "**Ms Wong:** Q5: Why does **helium (2)** sit in **Group 0**, and why are noble gases inert?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a5",
+     "start": 763.604,
+     "end": 771.284,
+     "cap": "**Neel:** Its **2 electrons fill** shell 1 — every **Group 0** atom has a **full outer shell**, making it monatomic and unreactive!",
+     "who": "neel"
+    },
+    {
+     "id": "outro",
+     "start": 771.584,
+     "end": 776.213,
+     "cap": "**Ms Wong:** Brilliant chemistry! Now head to **Practise** for the Quick check and Periodic Table drills.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "sting1",
+     "start": 776.513,
+     "end": 787.479,
+     "cap": "**Neel:** Fixed everything, Ms Wong! Helium is in **Group 0**, potassium is **2, 8, 8, 1**, and I just dropped a tiny piece of **potassium** into my water bottle for a gentle fizz!",
+     "who": "neel"
+    },
+    {
+     "id": "sting2",
+     "start": 787.779,
+     "end": 792.451,
+     "cap": "**Ms Wong:** Safety screen UP, Lab S2 — that **lilac flame** is definitely NOT a gentle fizz!",
+     "who": "ms_wong"
+    }
+   ]
+  }
+ ],
+ "total": 793.651
+}

@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Refinery Ruckus",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.897,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.749,
+     "cap": "Lab S2, Year 9 Science Lab, Singapore. Chemistry showcase morning — and Neel built a model Jurong Island refinery.",
+     "who": "narr"
+    },
+    {
+     "id": "neel1",
+     "start": 9.049,
+     "end": 18.415,
+     "cap": "**Neel:** Behold! I poured **raw crude oil** into my toy car, logged **ethanol** as a hydrocarbon, and claimed boiling pentane **snaps C–C bonds**!",
+     "who": "neel"
+    },
+    {
+     "id": "beaker1",
+     "start": 18.715,
+     "end": 27.632,
+     "cap": "**Beaker:** Freeze! Raw oil **clogs injectors**, hydrocarbons hold hydrogen and carbon **ONLY**, and boiling overcomes **intermolecular forces**!",
+     "who": "beaker"
+    },
+    {
+     "id": "neel2",
+     "start": 27.932,
+     "end": 35.889,
+     "cap": "**Neel:** Relax! My tower is **cool bottom, hot top**, alkenes turn bromine water **clear**, and **catalytic converters** stop global warming!",
+     "who": "neel"
+    },
+    {
+     "id": "spark1",
+     "start": 36.189,
+     "end": 44.296,
+     "cap": "**Spark:** Upside down! Columns are **HOT bottom, COOL top**, bromine water turns **COLOURLESS** — not clear — and converters still emit **CO₂**!",
+     "who": "spark"
+    },
+    {
+     "id": "helix1",
+     "start": 44.596,
+     "end": 53.151,
+     "cap": "**Helix:** Look across to **Jurong Island**: those silver columns supply Changi jet fuel and plastics — while burning fuels hits our air and climate!",
+     "who": "helix"
+    },
+    {
+     "id": "wong1",
+     "start": 53.451,
+     "end": 60.405,
+     "cap": "**Ms Wong:** Put the tar down, Neel! Let's master **alkanes**, **fractional distillation**, **cracking**, **combustion**, and fighting **atmospheric pollution**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "title",
+     "start": 60.705,
+     "end": 64.097,
+     "cap": "**BEAKER BREAKERS** — Episode 6: The Refinery Ruckus.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "alkanes",
+   "title": "Crude oil, hydrocarbons & alkanes",
+   "short": "Alkanes",
+   "card": true,
+   "start": 65.897,
+   "end": 187.476,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 67.697,
+     "end": 79.58,
+     "cap": "**Neel:** Cooking gas **propane** (**C₃H₈**) ignites with one spark, yet sticky road **bitumen** (**C₃₅H₇₂**) won't burn at room temp — both are only C and H! Why?",
+     "who": "neel"
+    },
+    {
+     "id": "origin",
+     "start": 79.88,
+     "end": 90.845,
+     "cap": "**Ms Wong:** **Crude oil** is a **finite** fossil fuel formed over millions of years from ancient **marine plankton** buried with no oxygen. It is a **mixture** of **hydrocarbons** — compounds of **hydrogen and carbon ONLY**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "formula",
+     "start": 91.145,
+     "end": 107.679,
+     "cap": "**Beaker:** Most crude oil molecules are **alkanes** — **saturated hydrocarbons** with **single C–C bonds** only, obeying **CₙH₂ₙ₊₂**. Each carbon makes 4 bonds: 2 hydrogens per carbon plus 2 end caps gives **2n + 2**!",
+     "who": "beaker"
+    },
+    {
+     "id": "table",
+     "start": 107.979,
+     "end": 124.768,
+     "cap": "**Helix:** Hook **Monkeys Eat Peeled Bananas**: **Methane** (**CH₄**, −162 °C), **Ethane** (**C₂H₆**, −89 °C), **Propane** (**C₃H₈**, −42 °C), **Butane** (**C₄H₁₀**, −0.5 °C) are gases at 25 °C; **Pentane** (**C₅H₁₂**, +36 °C) is liquid!",
+     "who": "helix"
+    },
+    {
+     "id": "trends",
+     "start": 125.068,
+     "end": 138.465,
+     "cap": "**Spark:** Longer carbon chains create larger surface area and stronger **intermolecular forces** between molecules: **boiling point increases**, **viscosity** (thickness) **increases**, while **flammability** and **volatility** (ease of evaporating) **decrease**!",
+     "who": "spark"
+    },
+    {
+     "id": "boiling",
+     "start": 138.765,
+     "end": 157.176,
+     "cap": "**Beaker:** Exam trap! Boiling liquid **pentane** (**C₅H₁₂**) at **36 °C** NEVER snaps **C–C** or **C–H covalent bonds**! Boiling only overcomes weak **intermolecular forces** between intact molecules — breaking covalent bonds needs over **500 °C** (**cracking**)!",
+     "who": "beaker"
+    },
+    {
+     "id": "worked1",
+     "start": 157.476,
+     "end": 173.369,
+     "cap": "**Ms Wong:** Worked **octane** (**n = 8**): **2(8) + 2 = 18 H** → **C₈H₁₈**. Longer than butane (**C₄H₁₀**), so **higher b.p.** (**126 °C** vs **−0.5 °C**) and **higher viscosity**! **Decane** (**n = 10**) → **22 H** (**C₁₀H₂₂**)!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "worked2",
+     "start": 173.669,
+     "end": 186.576,
+     "cap": "**Neel:** Check **C₃H₈**, **C₆H₁₂**, **C₂H₅OH**, **CH₄**: **C₂H₅OH** (**ethanol**) contains **oxygen**, so it is **NOT** a hydrocarbon! Never drop **ONLY** — and **C₃H₈** is **propane**!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "distill",
+   "title": "Fractional distillation of crude oil",
+   "short": "Distillation",
+   "card": true,
+   "start": 187.476,
+   "end": 301.887,
+   "lines": [
+    {
+     "id": "problem",
+     "start": 189.276,
+     "end": 199.239,
+     "cap": "**Neel:** Raw crude oil clogs car fuel injectors and won't burn cleanly! How does one tower separate hundreds of hydrocarbons continuously by **boiling point**?",
+     "who": "neel"
+    },
+    {
+     "id": "column",
+     "start": 199.539,
+     "end": 214.749,
+     "cap": "**Ms Wong:** **Fractional distillation**! A furnace heats crude oil (**350–400 °C**) so it **evaporates** into vapour entering a column **HOT at the bottom (~350 °C)** and **COOL at the top (~25 °C)**. Rising vapours **condense** on trays matching their boiling points!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "fractions1",
+     "start": 215.049,
+     "end": 229.513,
+     "cap": "**Beaker:** Top three fractions: **1. Refinery gases (LPG, C₁–C₄, < 25 °C)** leave as gas for cooking and heating; **2. Petrol (C₅–C₁₀, 40–110 °C)** for cars; **3. Kerosene (C₁₀–C₁₆, 150–250 °C)** for jet aircraft fuel!",
+     "who": "beaker"
+    },
+    {
+     "id": "fractions2",
+     "start": 229.813,
+     "end": 244.96,
+     "cap": "**Helix:** Bottom three: **4. Diesel oil (C₁₄–C₂₀, 250–300 °C)** for lorries, buses, and trains; **5. Heavy fuel oil (C₂₀–C₃₅, 300–350 °C)** for cargo ships and power plants; **6. Bitumen (> C₃₅, > 350 °C)** for roads and roofs! Hook: **Really Polite Kids Don't Fight Bullies**!",
+     "who": "helix"
+    },
+    {
+     "id": "trends",
+     "start": 245.26,
+     "end": 253.879,
+     "cap": "**Spark:** Moving **top to bottom**: chain length **increases**, boiling point **increases**, viscosity **increases**, colour gets **darker** (colourless → yellow → brown → black), and flammability **decreases**!",
+     "who": "spark"
+    },
+    {
+     "id": "physical",
+     "start": 254.179,
+     "end": 267.405,
+     "cap": "**Ms Wong:** Two exam gems: fractional distillation is a **physical separation** (**no bonds broken**), and each **fraction** is still a **mixture** — petrol alone holds over **100 hydrocarbons** from **C₅ to C₁₀**, not one pure alkane!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "trays",
+     "start": 267.705,
+     "end": 286.543,
+     "cap": "**Beaker:** Worked trays (**340, 260, 180, 80, 20 °C**): **hexadecane** (b.p. **287 °C**) condenses at **260 °C** (diesel); **octane** (**126 °C**) condenses at **80 °C** (petrol); **butane** (**−0.5 °C**) exits the top past 20 °C as **refinery gas**!",
+     "who": "beaker"
+    },
+    {
+     "id": "compare",
+     "start": 286.843,
+     "end": 300.987,
+     "cap": "**Neel:** **Petrol** (top) has **shorter chains**, **lower viscosity**, and **higher flammability** than **heavy fuel oil** (bottom)! And Singapore's **Jurong Island** — a top-five global refining hub — powers **Changi** jets, ships, and plastics!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "cracking",
+   "title": "Cracking & testing for alkenes",
+   "short": "Cracking",
+   "card": true,
+   "start": 301.887,
+   "end": 414.1,
+   "lines": [
+    {
+     "id": "demand",
+     "start": 303.687,
+     "end": 315.505,
+     "cap": "**Neel:** Refinery headache! Distilling 100 barrels gives too much thick **heavy fuel oil**, too little **petrol**, and zero raw materials for **plastics**! How do chemists solve supply versus demand?",
+     "who": "neel"
+    },
+    {
+     "id": "methods",
+     "start": 315.805,
+     "end": 331.571,
+     "cap": "**Ms Wong:** **Cracking** — **thermal decomposition** snapping strong **C–C covalent bonds**! **Catalytic cracking** uses a hot **aluminium oxide or zeolite catalyst** at **500–600 °C**; **steam cracking** uses **steam** at **800–900 °C** with no catalyst!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "decane",
+     "start": 331.871,
+     "end": 347.999,
+     "cap": "**Beaker:** Cracking turns a long alkane into a **shorter alkane** plus **alkene(s)**, conserving every atom: **C₁₀H₂₂ → C₈H₁₈ + C₂H₄** (**10 C = 8 + 2**, **22 H = 18 + 4** ✓) — or **C₁₂H₂₆ → C₆H₁₄ + 2C₃H₆**!",
+     "who": "beaker"
+    },
+    {
+     "id": "alkenes",
+     "start": 348.299,
+     "end": 363.872,
+     "cap": "**Helix:** **Alkenes** are **unsaturated hydrocarbons** with a reactive **C=C double bond** obeying **CₙH₂ₙ** — **ethene** (**C₂H₄**), **propene** (**C₃H₆**), **butene** (**C₄H₈**). **No methene** (needs 2+ carbons!) — ethene **monomers** make **poly(ethene)** plastics!",
+     "who": "helix"
+    },
+    {
+     "id": "worked1",
+     "start": 364.172,
+     "end": 379.873,
+     "cap": "**Spark:** Balance by subtraction! **Tetradecane** (**C₁₄H₃₀**) → **octane** (**C₈H₁₈**) + **X**: **14 − 8 = 6 C**, **30 − 18 = 12 H** → **C₆H₁₂** (**hexene**, fits **CₙH₂ₙ** ✓)! **C₁₂H₂₆** → **C₁₀H₂₂** leaves **C₂H₄** (**ethene**)!",
+     "who": "spark"
+    },
+    {
+     "id": "bromine",
+     "start": 380.173,
+     "end": 392.547,
+     "cap": "**Ms Wong:** Test for a **C=C** double bond by shaking with **orange bromine water**! An unsaturated **alkene** turns it **orange to colourless** as bromine adds across **C=C**; a saturated **alkane** **stays orange**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "colourless",
+     "start": 392.847,
+     "end": 402.041,
+     "cap": "**Beaker:** Gold exam rule: ALWAYS write **orange to colourless** — NEVER **clear**! Orange bromine water is already transparent, so clear loses the mark!",
+     "who": "beaker"
+    },
+    {
+     "id": "bottles",
+     "start": 402.341,
+     "end": 413.2,
+     "cap": "**Neel:** Unlabelled **hexane** (**C₆H₁₄**) vs **hexene** (**C₆H₁₂**): shake with orange bromine water — **hexene** turns **colourless**, while **hexane** **stays orange**!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "combust",
+   "title": "Complete & incomplete combustion",
+   "short": "Combustion",
+   "card": true,
+   "start": 414.1,
+   "end": 493.073,
+   "lines": [
+    {
+     "id": "bunsen",
+     "start": 415.9,
+     "end": 426.289,
+     "cap": "**Neel:** Same methane gas! Bunsen air hole **OPEN** gives a roaring **blue flame** and clean beaker; air hole **CLOSED** gives a flickering **yellow flame** coated in black soot! Why?",
+     "who": "neel"
+    },
+    {
+     "id": "complete",
+     "start": 426.589,
+     "end": 441.416,
+     "cap": "**Ms Wong:** **Oxygen supply**! Plentiful **excess O₂** gives **complete combustion** (hot blue flame, maximum energy): **hydrocarbon + oxygen → carbon dioxide + water**, like **CH₄ + 2O₂ → CO₂ + 2H₂O**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "balance",
+     "start": 441.716,
+     "end": 456.5,
+     "cap": "**Beaker:** Balance using **C → H → O**! For **propane** (**C₃H₈**): **3 C → 3CO₂**; **8 H → 4H₂O**; **O** last: **3(2) + 4(1) = 10 O** → **5O₂**! Balanced: **C₃H₈ + 5O₂ → 3CO₂ + 4H₂O**!",
+     "who": "beaker"
+    },
+    {
+     "id": "incomplete",
+     "start": 456.8,
+     "end": 467.573,
+     "cap": "**Spark:** **Limited O₂** causes **incomplete combustion**: cooler smoky yellow flame, **less energy** per gram, producing **toxic carbon monoxide (CO) + carbon soot (C) + water**!",
+     "who": "spark"
+    },
+    {
+     "id": "monoxide",
+     "start": 467.873,
+     "end": 482.145,
+     "cap": "**Helix:** **Carbon monoxide (CO)** from faulty boilers or exhausts is **colourless and odourless** — and binds to **haemoglobin** roughly **200 times tighter** than O₂, blocking oxygen transport! Homes install **CO alarms**!",
+     "who": "helix"
+    },
+    {
+     "id": "soot",
+     "start": 482.445,
+     "end": 492.173,
+     "cap": "**Ms Wong:** Solid **soot particulates (C)** from diesel engines and wood fires reflect sunlight causing **global dimming**, blacken buildings, and trigger **asthma** — trapped by diesel **particulate filters**!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "pollute",
+   "title": "Acid rain, greenhouse gases & solutions",
+   "short": "Pollution",
+   "card": true,
+   "start": 493.073,
+   "end": 618.599,
+   "lines": [
+    {
+     "id": "sources",
+     "start": 494.873,
+     "end": 512.708,
+     "cap": "**Beaker:** Split the two **acid rain** sources! **SO₂** comes from **sulfur impurities** inside coal and diesel; **NOₓ** forms when **air N₂ (78%) and O₂ (21%)** react at high **car-engine temperatures** — NOT from petrol!",
+     "who": "beaker"
+    },
+    {
+     "id": "acidrain",
+     "start": 513.008,
+     "end": 528.709,
+     "cap": "**Helix:** **SO₂** and **NOₓ** dissolve in rainwater forming **acid rain** — killing aquatic life, damaging trees, and corroding limestone and metal bridges — while **NOₓ** also triggers photochemical **smog** and **asthma**!",
+     "who": "helix"
+    },
+    {
+     "id": "sulfurclaim",
+     "start": 529.009,
+     "end": 541.532,
+     "cap": "**Neel:** Claim: 'Sulfur-free petrol completely stops car acid rain.' **Wrong!** It stops **SO₂**, but hot engines still make **NOₓ** from **air**, so cars still need a **catalytic converter**!",
+     "who": "neel"
+    },
+    {
+     "id": "greenhouse",
+     "start": 541.832,
+     "end": 556.275,
+     "cap": "**Spark:** **Enhanced greenhouse effect**: short-wave sunlight warms Earth; **CO₂** (fossil fuels) and **CH₄** (cattle, rice paddies, landfills) trap outgoing long-wave **infrared heat**, driving **global warming**, rising seas, and extreme weather!",
+     "who": "spark"
+    },
+    {
+     "id": "distinct",
+     "start": 556.575,
+     "end": 571.743,
+     "cap": "**Ms Wong:** Never scramble pollutant effects! **CO₂/CH₄** → **global warming** (NOT acid rain or ozone hole); **SO₂/NOₓ** → **acid rain**; **CO** → **haemoglobin blocker**; **soot** → **global dimming and asthma**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "desulf",
+     "start": 572.043,
+     "end": 587.872,
+     "cap": "**Helix:** **Desulfurisation** strips sulfur from fuels and scrubs power-station chimneys. **IMO 2020** slashed ship fuel sulfur from **3.5% to 0.5%**, cutting acid rain around busy ports like Singapore!",
+     "who": "helix"
+    },
+    {
+     "id": "catconv",
+     "start": 588.172,
+     "end": 606.412,
+     "cap": "**Beaker:** **Three-way catalytic converters** (platinum, rhodium, palladium honeycombs) run **2CO + 2NO → 2CO₂ + N₂**, cutting **CO** and **NOₓ** by over **90%** — yet they still emit greenhouse **CO₂**, so they don't stop warming!",
+     "who": "beaker"
+    },
+    {
+     "id": "clean",
+     "start": 606.712,
+     "end": 617.699,
+     "cap": "**Ms Wong:** Clean energy cuts CO₂ too: **electric vehicles**, **solar and wind renewables**, better **insulation**, diesel **particulate filters**, and **hydrogen fuel cells** producing **only water**!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 618.599,
+   "end": 700.881,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 620.399,
+     "end": 624.409,
+     "cap": "**Ms Wong:** Before the bell — three memory hooks and six Year 9 exam traps to dodge.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "hooks",
+     "start": 624.709,
+     "end": 635.845,
+     "cap": "**Neel:** **Monkeys Eat Peeled Bananas** (CH₄ to C₄H₁₀) · **Really Polite Kids Don't Fight Bullies** (Refinery gases to Bitumen) · **C → H → O** (balance oxygen last)!",
+     "who": "neel"
+    },
+    {
+     "id": "t1",
+     "start": 636.145,
+     "end": 645.319,
+     "cap": "**Beaker:** Trap 1: NEVER drop **ONLY** in the **hydrocarbon** definition — hydrogen and carbon **ONLY**! Ethanol (**C₂H₅OH**) has oxygen, so it is **not** a hydrocarbon!",
+     "who": "beaker"
+    },
+    {
+     "id": "t2",
+     "start": 645.619,
+     "end": 655.752,
+     "cap": "**Spark:** Trap 2: Boiling alkanes NEVER snaps covalent bonds — longer chains have stronger **intermolecular forces** (higher b.p., **higher viscosity**, **lower flammability**)!",
+     "who": "spark"
+    },
+    {
+     "id": "t3",
+     "start": 656.052,
+     "end": 663.903,
+     "cap": "**Ms Wong:** Trap 3: Column is **HOT bottom (~350 °C), COOL top (~25 °C)**! Distillation is **physical** (each fraction is still a mixture); **cracking** breaks covalent bonds!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "t4",
+     "start": 664.203,
+     "end": 673.483,
+     "cap": "**Neel:** Trap 4: Bromine water turns **orange to colourless** — NEVER write **clear**! And check BOTH **C** and **H** atom counts in every cracking equation!",
+     "who": "neel"
+    },
+    {
+     "id": "t5",
+     "start": 673.783,
+     "end": 685.409,
+     "cap": "**Helix:** Trap 5: Never swap **CO** (toxic haemoglobin blocker) with **CO₂** (greenhouse gas driving global warming — NOT acid rain or ozone hole)!",
+     "who": "helix"
+    },
+    {
+     "id": "t6",
+     "start": 685.709,
+     "end": 699.981,
+     "cap": "**Beaker:** Trap 6: **SO₂** = fuel sulfur impurities; **NOₓ** = **air N₂ + O₂** in hot engines — and **catalytic converters** still emit greenhouse **CO₂**!",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 700.881,
+   "end": 835.323,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 702.681,
+     "end": 708.292,
+     "cap": "**Neel:** Five quick-fire Lab S2 questions! Shout each answer out loud before the timer ends.",
+     "who": "neel"
+    },
+    {
+     "id": "q1",
+     "start": 708.592,
+     "end": 715.909,
+     "cap": "**Beaker:** Q1: Find the formula of **decane** (**10 carbons**) — and why do longer alkanes have **higher boiling points**?",
+     "who": "beaker"
+    },
+    {
+     "id": "a1",
+     "start": 720.209,
+     "end": 728.529,
+     "cap": "**Beaker:** **C₁₀H₂₂** (**2(10) + 2 = 22**)! Stronger **intermolecular forces** between longer molecules need more thermal energy to overcome!",
+     "who": "beaker"
+    },
+    {
+     "id": "q2",
+     "start": 728.829,
+     "end": 734.76,
+     "cap": "**Ms Wong:** Q2: Name the fraction used for **jet aircraft fuel**, and the sticky residue at the **hot bottom** for roads!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a2",
+     "start": 739.06,
+     "end": 745.631,
+     "cap": "**Ms Wong:** **Kerosene** (paraffin) for jet fuel, and **bitumen** (> C₃₅) at the bottom for surfacing roads!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "q3",
+     "start": 745.931,
+     "end": 754.613,
+     "cap": "**Spark:** Q3: Cracking **C₁₄H₃₀ → C₈H₁₈ + X**! Find alkene **X**, and its exact result with **orange bromine water**!",
+     "who": "spark"
+    },
+    {
+     "id": "a3",
+     "start": 758.913,
+     "end": 763.969,
+     "cap": "**Spark:** **C₆H₁₂** (**hexene**: 14 − 8 = 6 C, 30 − 18 = 12 H)! Turns orange bromine water **colourless** (never clear)!",
+     "who": "spark"
+    },
+    {
+     "id": "q4",
+     "start": 764.269,
+     "end": 773.784,
+     "cap": "**Beaker:** Q4: Balance complete combustion of propane: **C₃H₈ + ?O₂ → 3CO₂ + 4H₂O** — how many **O₂** molecules?",
+     "who": "beaker"
+    },
+    {
+     "id": "a4",
+     "start": 778.084,
+     "end": 784.889,
+     "cap": "**Beaker:** **5 O₂**! Right side has **3(2) + 4(1) = 10** oxygen atoms = **5 molecules of O₂**!",
+     "who": "beaker"
+    },
+    {
+     "id": "q5",
+     "start": 785.189,
+     "end": 793.723,
+     "cap": "**Helix:** Q5: Contrast the sources of **SO₂** and **NOₓ** — and name the invisible gas that blocks **haemoglobin**!",
+     "who": "helix"
+    },
+    {
+     "id": "a5",
+     "start": 798.023,
+     "end": 809.415,
+     "cap": "**Neel:** **SO₂** = fuel sulfur impurities; **NOₓ** = **air N₂ + O₂** in hot engines; haemoglobin blocker = **carbon monoxide (CO)**!",
+     "who": "neel"
+    },
+    {
+     "id": "outro",
+     "start": 809.715,
+     "end": 816.541,
+     "cap": "**Ms Wong:** Brilliant chemistry! Head to **Practise** now to lock in alkanes, distillation, cracking, combustion, and atmospheric pollution.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "sting1",
+     "start": 816.841,
+     "end": 826.847,
+     "cap": "**Neel:** Redeemed Jurong Island model, Ms Wong! **HOT 350 °C** bottom to **COOL 25 °C** top, blue Bunsen flame, and ethene turning bromine water **colourless**!",
+     "who": "neel"
+    },
+    {
+     "id": "sting2",
+     "start": 827.147,
+     "end": 834.123,
+     "cap": "**Beaker:** Wait — did Neel really write **ONLY** on his hydrocarbon poster?! Stamp it, Lab S2 — **refinery mastered**!",
+     "who": "beaker"
+    }
+   ]
+  }
+ ],
+ "total": 835.323
+}

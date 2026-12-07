@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The 120% Efficiency Machine",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.109,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.685,
+     "cap": "Lab S2. Year 9 Science, Singapore. Ten minutes before the Physics practical, and Neel unveils his Eco-Gadget blueprint.",
+     "who": "narr"
+    },
+    {
+     "id": "neel1",
+     "start": 8.985,
+     "end": 19.268,
+     "cap": "**Neel:** Check it out! My scooter hits **120% efficiency**, stores **light and electricity**, keeps soup hot in a **matt black** flask, and uses **renewable nuclear** power!",
+     "who": "neel"
+    },
+    {
+     "id": "spark1",
+     "start": 19.568,
+     "end": 25.499,
+     "cap": "**Spark:** ONE HUNDRED AND TWENTY PER CENT?! That creates energy from nothing — breaking the **Law of Conservation of Energy**!",
+     "who": "spark"
+    },
+    {
+     "id": "helix1",
+     "start": 25.799,
+     "end": 33.543,
+     "cap": "**Helix:** Worse — **light** and **electricity** are transfer **pathways**, NEVER **stores**! And wasted energy is **dissipated**, never destroyed!",
+     "who": "helix"
+    },
+    {
+     "id": "beaker1",
+     "start": 33.843,
+     "end": 40.968,
+     "cap": "**Beaker:** Plus a **matt black** flask radiates heat away **faster**, and **nuclear** uranium is finite — so it's **non-renewable**!",
+     "who": "beaker"
+    },
+    {
+     "id": "wong1",
+     "start": 41.268,
+     "end": 50.719,
+     "cap": "**Ms Wong:** Deep breath. Energy is physics' universal currency: shift it, spread it out, or time it, yet the total never changes. Let's audit every single joule of energy!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "title",
+     "start": 51.019,
+     "end": 56.309,
+     "cap": "**BEAKER BREAKERS** — Episode 7: The 120% Efficiency Machine.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "stores",
+   "title": "Energy stores, pathways & conservation",
+   "short": "Stores & Pathways",
+   "card": true,
+   "start": 58.109,
+   "end": 176.063,
+   "lines": [
+    {
+     "id": "sling",
+     "start": 59.909,
+     "end": 67.077,
+     "cap": "**Ms Wong:** Fire a slingshot pebble straight up; it lands in sand and stops. Nothing stretches or moves now — did the energy vanish? No!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "eight",
+     "start": 67.377,
+     "end": 80.647,
+     "cap": "**Helix:** Energy lives in **8 stores** — **Kids Get Extra Treats Causing Nasty Messy Explosions**: **Kinetic**, **Gravitational potential**, **Elastic potential**, **Thermal**, **Chemical**, **Nuclear**, **Magnetic**, and **Electrostatic**!",
+     "who": "helix"
+    },
+    {
+     "id": "four",
+     "start": 80.947,
+     "end": 93.576,
+     "cap": "**Spark:** Energy shifts via **4 pathways** — **M-E-H-R** (**Make Every House Run**): **Mechanical working**, **Electrical working**, **Heating**, and **Radiation** (light or sound waves). NEVER list light, sound, or electricity as stores!",
+     "who": "spark"
+    },
+    {
+     "id": "units",
+     "start": 93.876,
+     "end": 108.511,
+     "cap": "**Beaker:** **Box-and-Arrow Check**: put states (speed, height, fuel) in **boxes** (**stores**) and actions (forces, current, heating, waves) on **arrows** (**pathways**). Measure energy in **joules (J)**: **1 kJ = 1000 J**, **1 MJ = 1 000 000 J**.",
+     "who": "beaker"
+    },
+    {
+     "id": "law",
+     "start": 108.811,
+     "end": 119.285,
+     "cap": "**Ms Wong:** **Law of Conservation of Energy**: energy cannot be created or destroyed — only transferred usefully, stored, or **dissipated** into the **thermal store of the surroundings**. Never write lost!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "winch",
+     "start": 119.585,
+     "end": 134.071,
+     "cap": "**Spark:** Electric winch! **200 J** leaves the battery's **chemical store** electrically, lifts a crate to **140 J** useful **GPE**, and dissipates **60 J** thermally. **140 + 60 = 200 J**!",
+     "who": "spark"
+    },
+    {
+     "id": "toycar",
+     "start": 134.371,
+     "end": 148.088,
+     "cap": "**Neel:** Toy car example: **200 J** chemical gives **75 J** kinetic via electrical then mechanical working. Dissipated = **200 − 75 = 125 J** to the surroundings!",
+     "who": "neel"
+    },
+    {
+     "id": "ball",
+     "start": 148.388,
+     "end": 165.497,
+     "cap": "**Beaker:** Closed system, zero air resistance! A **2.0 kg** ball starts with **180 J** GPE. When GPE drops to **65 J**, kinetic energy holds **180 − 65 = 115 J**!",
+     "who": "beaker"
+    },
+    {
+     "id": "pendulum",
+     "start": 165.797,
+     "end": 175.163,
+     "cap": "**Helix:** Both that slingshot pebble and a slowing pendulum still conserve every joule: friction and air resistance just warm the sand, pivot, and air!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "sankey",
+   "title": "Sankey diagrams & efficiency",
+   "short": "Sankey & Efficiency",
+   "card": true,
+   "start": 176.063,
+   "end": 304.021,
+   "lines": [
+    {
+     "id": "bulbs",
+     "start": 177.863,
+     "end": 191.623,
+     "cap": "**Ms Wong:** Two bulbs each emit **6 J** of light per second. An old filament bulb needs **60 J** (wasting **54 J**, **10%** useful). An **LED** needs just **10 J** (wasting **4 J**, **60%** useful) — six times more efficient!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "sankey",
+     "start": 191.923,
+     "end": 205.96,
+     "cap": "**Spark:** A **Sankey diagram** shows conservation to scale! **Arrow width** is proportional to energy or power — **length** doesn't matter! Input enters left, useful goes straight right, wasted curves down: **70 J + 30 J = 100 J**!",
+     "who": "spark"
+    },
+    {
+     "id": "formula",
+     "start": 206.26,
+     "end": 220.724,
+     "cap": "**Beaker:** **Efficiency = Useful output ÷ Total input** (times **100%** for a percentage). Works with **energy (J)** OR **power (W)** because power is energy per second, so time **t** cancels out!",
+     "who": "beaker"
+    },
+    {
+     "id": "guard",
+     "start": 221.024,
+     "end": 234.443,
+     "cap": "**Spark:** Two iron guardrails: efficiency has **NO units** (decimal **0 to 1**, or **0% to 100%**) and can **NEVER exceed 1 (100%)**! Match units first, and subtract wasted from total if given waste!",
+     "who": "spark"
+    },
+    {
+     "id": "motor",
+     "start": 234.743,
+     "end": 249.975,
+     "cap": "**Neel:** Motor example! Input **800 J**, useful output **600 J**. Wasted = **800 − 600 = 200 J**. Efficiency = **600 ÷ 800 = 0.75**, or **75%**!",
+     "who": "neel"
+    },
+    {
+     "id": "wind",
+     "start": 250.275,
+     "end": 267.533,
+     "cap": "**Beaker:** Rearranging! A **35%** (**0.35**) efficient wind turbine outputs **420 kJ** usefully. **Total = 420 ÷ 0.35 = 1200 kJ** — larger than 420 kJ, sanity check passed!",
+     "who": "beaker"
+    },
+    {
+     "id": "heater",
+     "start": 267.833,
+     "end": 280.143,
+     "cap": "**Helix:** Plot twist: an electric heater takes **2000 J** and gives **1980 J** thermal plus **20 J** light — **99%** efficient, because here thermal IS the useful output!",
+     "who": "helix"
+    },
+    {
+     "id": "boost",
+     "start": 280.443,
+     "end": 292.347,
+     "cap": "**Ms Wong:** Four ways engineers boost efficiency: **lubrication** (oil cuts friction), **streamlining** (cuts drag), **thermal insulation**, and **tightening loose parts or ball bearings**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "mrt",
+     "start": 292.647,
+     "end": 303.121,
+     "cap": "**Spark:** In Singapore's **MRT trains** and EVs, **regenerative braking** runs the motor backwards as a generator — saving kinetic energy instead of heating brake pads!",
+     "who": "spark"
+    }
+   ]
+  },
+  {
+   "id": "thermal",
+   "title": "Conduction, convection & IR radiation",
+   "short": "Heat Transfer",
+   "card": true,
+   "start": 304.021,
+   "end": 417.685,
+   "lines": [
+    {
+     "id": "touch",
+     "start": 305.821,
+     "end": 319.773,
+     "cap": "**Ms Wong:** In our **22 °C** lab, steel feels icy while wood feels warm at the exact same temperature! Skin senses how fast heat leaves your **37 °C** hand, flowing hotter to colder until **thermal equilibrium**.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "cond",
+     "start": 320.073,
+     "end": 333.065,
+     "cap": "**Spark:** **Conduction** happens mainly in **solids**: vibrating particles bump neighbours. **Metals** conduct fast because **delocalised (free) electrons** zip through the lattice, while insulators like wood, plastic, glass, and trapped air have none.",
+     "who": "spark"
+    },
+    {
+     "id": "conv",
+     "start": 333.365,
+     "end": 347.744,
+     "cap": "**Helix:** **Convection** works in **fluids (liquids and gases) ONLY**! Learn **H-E-D-R-S** (**Hot Elephants Dance Right Skyward**): **H**eated → **E**xpands → **D**ensity drops → warm less-dense fluid **R**ises → cooler denser fluid **S**inks!",
+     "who": "helix"
+    },
+    {
+     "id": "myth",
+     "start": 348.044,
+     "end": 360.844,
+     "cap": "**Spark:** NEVER write heat rises! Molecules don't get lighter — they spread apart so **density decreases**! That's why Singapore puts **air-con high** (cool air sinks) while UK radiators sit **low** (warm air rises)!",
+     "who": "spark"
+    },
+    {
+     "id": "ir",
+     "start": 361.144,
+     "end": 375.416,
+     "cap": "**Beaker:** **Infrared (IR) radiation** is an electromagnetic wave emitted by every object above absolute zero — hotter emits more. Needs **no particles**, so it's the **ONLY** transfer crossing a **vacuum**, like space from the Sun!",
+     "who": "beaker"
+    },
+    {
+     "id": "surfaces",
+     "start": 375.716,
+     "end": 389.924,
+     "cap": "**Beaker:** **Matt (dull) black** is the **best absorber** AND **best emitter** of IR — a hot black kettle cools faster! **Shiny silver or white** is the **best reflector** and poorest emitter, like spacecraft foil and emergency wraps!",
+     "who": "beaker"
+    },
+    {
+     "id": "flask",
+     "start": 390.224,
+     "end": 401.317,
+     "cap": "**Ms Wong:** **Vacuum flask** checklist: **vacuum** between glass walls stops **conduction and convection**; **silvered inner walls** reflect **infrared**; **plastic stopper** stops convection, evaporation, and conduction!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "house",
+     "start": 401.617,
+     "end": 416.785,
+     "cap": "**Neel:** House wall loses **2400 W**. **Cavity foam** traps air, cutting loss by **65%**: saved = **0.65 × 2400 = 1560 W**; new loss = **840 W**! Double glazing and pale roofs cool Singapore too!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "workpower",
+   "title": "Work done, power & store equations",
+   "short": "Work & Power",
+   "card": true,
+   "start": 417.685,
+   "end": 529.385,
+   "lines": [
+    {
+     "id": "stairs",
+     "start": 419.485,
+     "end": 435.592,
+     "cap": "**Ms Wong:** Two identical **60 kg** students climb a **5 m** staircase: Priya sprints in **4 s**, Liam walks in **12 s**. Identical **3000 J** of **work**, yet Priya develops **3× the power** — **750 W** vs **250 W**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "work",
+     "start": 435.892,
+     "end": 448.287,
+     "cap": "**Spark:** **Work done** equals force times distance along the force: **W = F × d** (**joules = newtons × metres**). Holding a heavy bag completely still? Distance **d = 0**, so **zero** mechanical work!",
+     "who": "spark"
+    },
+    {
+     "id": "power",
+     "start": 448.587,
+     "end": 464.395,
+     "cap": "**Beaker:** **Power** is the **rate of energy transfer**: **P = E ÷ t** (or **W ÷ t**), in **watts (W)**, where **1 W = 1 J/s** and **1 kW = 1000 W**. Half the time means double the power!",
+     "who": "beaker"
+    },
+    {
+     "id": "trolley",
+     "start": 464.695,
+     "end": 479.223,
+     "cap": "**Neel:** Two-step lab trolley! Steady force **45 N** over **8.0 m** in **6.0 s**. First, **W = 45 × 8.0 = 360 J**. Next, **P = 360 ÷ 6.0 = 60 W**!",
+     "who": "neel"
+    },
+    {
+     "id": "units",
+     "start": 479.523,
+     "end": 492.195,
+     "cap": "**Spark:** Run an **SI Unit Audit** first! Convert **minutes → seconds (× 60)**, **cm → m (÷ 100)**, and **kW → W (× 1000)** before calculating!",
+     "who": "spark"
+    },
+    {
+     "id": "kettle",
+     "start": 492.495,
+     "end": 511.033,
+     "cap": "**Beaker:** A **2.4 kW** kettle runs for **1.5 minutes**. Convert: **2400 W** and **1.5 × 60 = 90 s**. Then **E = P × t = 2400 × 90 = 216 000 J**, or **216 kJ**!",
+     "who": "beaker"
+    },
+    {
+     "id": "gpeke",
+     "start": 511.333,
+     "end": 528.485,
+     "cap": "**Helix:** Look-ahead store equations: **GPE** **Eₚ = m × g × h** (**g ≈ 9.8** or **10 N/kg**), and **Kinetic Energy** **Eₖ = ½ × m × v²** — doubling speed **quadruples** kinetic energy!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "resources",
+   "title": "Renewable & non-renewable resources",
+   "short": "Energy Resources",
+   "card": true,
+   "start": 529.385,
+   "end": 633.597,
+   "lines": [
+    {
+     "id": "split",
+     "start": 531.185,
+     "end": 543.943,
+     "cap": "**Ms Wong:** **Non-renewable** resources are finite: **coal, oil, natural gas** (fossil fuels) and **nuclear (uranium)**. **Renewable** resources replenish naturally: **solar, wind, hydroelectric, tidal, wave, geothermal, and biomass**.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "fossil",
+     "start": 544.243,
+     "end": 556.509,
+     "cap": "**Beaker:** **Fossil fuels** are reliable with high energy density and quick gas start-up, BUT they are finite and emit **CO₂** (global warming) plus gases causing **acid rain**.",
+     "who": "beaker"
+    },
+    {
+     "id": "nuclear",
+     "start": 556.809,
+     "end": 569.823,
+     "cap": "**Spark:** Smash Neel's myth! **Nuclear** gives huge reliable power with **zero CO₂**, YET it is **NON-RENEWABLE** (finite uranium, radioactive waste, high decommissioning cost). Carbon-free does NOT mean renewable!",
+     "who": "spark"
+    },
+    {
+     "id": "solarwind",
+     "start": 570.123,
+     "end": 584.693,
+     "cap": "**Helix:** **Solar (PV)** is silent, scalable, and zero-CO₂, yet intermittent at night or in cloud. **Wind** has low running cost and zero CO₂, yet drops when calm with visual or noise concerns.",
+     "who": "helix"
+    },
+    {
+     "id": "hydrogeo",
+     "start": 584.993,
+     "end": 602.188,
+     "cap": "**Beaker:** **Hydroelectric** starts fast and reliably, yet floods valleys. **Geothermal** runs 24/7 only in volcanic areas. **Biomass** uses organic waste (roughly carbon-neutral if replanted), yet needs large land and causes local air pollution.",
+     "who": "beaker"
+    },
+    {
+     "id": "singapore",
+     "start": 602.488,
+     "end": 620.216,
+     "cap": "**Ms Wong:** Singapore gets ~**95%** of its electricity from natural gas and lacks hills, volcanoes, or steady wind — so **Tengeh Reservoir's 60 MW floating solar farm** (**45 ha, 122 000 water-cooled panels**), clean imports, and **pumped storage hydro** fit best!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "eval",
+     "start": 620.516,
+     "end": 632.697,
+     "cap": "**Neel:** Use the **Two-Axis Evaluation**: always mention BOTH an **environmental factor** (CO₂, habitat, waste) AND a **practical factor** (reliability, cost, location)!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 633.597,
+   "end": 708.989,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 635.397,
+     "end": 641.093,
+     "cap": "**Ms Wong:** Final bell in Lab S2 — three memory hooks and six Year 9 Physics traps that save easy marks.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "hooks",
+     "start": 641.393,
+     "end": 653.532,
+     "cap": "**Neel:** **Kids Get Extra Treats Causing Nasty Messy Explosions** (8 stores)! **M-E-H-R** (4 pathways)! And **H-E-D-R-S** (**Hot Elephants Dance Right Skyward**, convection)!",
+     "who": "neel"
+    },
+    {
+     "id": "t1",
+     "start": 653.832,
+     "end": 663.091,
+     "cap": "**Helix:** Trap 1: **light, sound, and electricity** are **pathways**, NEVER stores — and wasted energy is **dissipated** thermally, never lost or destroyed!",
+     "who": "helix"
+    },
+    {
+     "id": "t2",
+     "start": 663.391,
+     "end": 673.695,
+     "cap": "**Spark:** Trap 2: divide **useful** (not wasted!) by **total** for efficiency, never exceed **1 (100%)**, and never mix **0.65** with **65%**!",
+     "who": "spark"
+    },
+    {
+     "id": "t3",
+     "start": 673.995,
+     "end": 681.013,
+     "cap": "**Ms Wong:** Trap 3: NEVER write heat rises! Heated fluid **expands**, becomes **less dense**, and **rises**, while cooler denser fluid **sinks**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "t4",
+     "start": 681.313,
+     "end": 690.423,
+     "cap": "**Beaker:** Trap 4: **matt black** is the best **emitter** AND absorber of IR — and a **vacuum** stops conduction and convection, NOT **infrared radiation**!",
+     "who": "beaker"
+    },
+    {
+     "id": "t5",
+     "start": 690.723,
+     "end": 701.283,
+     "cap": "**Neel:** Trap 5: convert **minutes → seconds (× 60)**, **cm → m (÷ 100)**, and **kW → W (× 1000)** in **W = F × d** and **P = E ÷ t**!",
+     "who": "neel"
+    },
+    {
+     "id": "t6",
+     "start": 701.583,
+     "end": 708.089,
+     "cap": "**Spark:** Trap 6: **nuclear** emits **zero CO₂**, YET it is **non-renewable** because uranium ore is finite!",
+     "who": "spark"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 708.989,
+   "end": 840.785,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 710.789,
+     "end": 715.952,
+     "cap": "**Neel:** Five quick-fire Lab S2 questions! Shout each answer before the timer runs out.",
+     "who": "neel"
+    },
+    {
+     "id": "q1",
+     "start": 716.252,
+     "end": 727.367,
+     "cap": "**Helix:** A charger supplies **450 J** and stores **360 J** chemically. How many joules are dissipated — and name TWO transfer pathways!",
+     "who": "helix"
+    },
+    {
+     "id": "a1",
+     "start": 731.667,
+     "end": 737.448,
+     "cap": "**Helix:** **90 J** dissipated (**450 − 360**)! Any two of **mechanical, electrical, heating, or radiation**!",
+     "who": "helix"
+    },
+    {
+     "id": "q2",
+     "start": 737.748,
+     "end": 748.777,
+     "cap": "**Spark:** An LED takes in **12 W** and outputs **9.6 W** of useful light. Calculate its percentage efficiency — and what represents energy on a **Sankey diagram**?",
+     "who": "spark"
+    },
+    {
+     "id": "a2",
+     "start": 753.077,
+     "end": 756.213,
+     "cap": "**Spark:** **80%** (**9.6 ÷ 12 × 100%**), and **arrow width (thickness)** — never length!",
+     "who": "spark"
+    },
+    {
+     "id": "q3",
+     "start": 756.513,
+     "end": 765.239,
+     "cap": "**Beaker:** Which thermal transfer crosses a **vacuum** — and why does **steel** feel colder than **wood** at the same **22 °C**?",
+     "who": "beaker"
+    },
+    {
+     "id": "a3",
+     "start": 769.539,
+     "end": 775.64,
+     "cap": "**Beaker:** **Infrared radiation**! And steel's **free electrons** conduct heat away from your hand much faster!",
+     "who": "beaker"
+    },
+    {
+     "id": "q4",
+     "start": 775.94,
+     "end": 782.084,
+     "cap": "**Ms Wong:** A **600 W** microwave runs for **2 minutes**. How many joules of energy does it transfer?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a4",
+     "start": 786.384,
+     "end": 795.152,
+     "cap": "**Ms Wong:** **72 000 J** (**72 kJ**)! Convert **2 min = 120 s**, then **600 × 120 = 72 000 J**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "q5",
+     "start": 795.452,
+     "end": 803.431,
+     "cap": "**Neel:** Is **nuclear** power renewable or non-renewable — and does it emit **CO₂** while generating electricity?",
+     "who": "neel"
+    },
+    {
+     "id": "a5",
+     "start": 807.731,
+     "end": 813.597,
+     "cap": "**Neel:** **Non-renewable** (finite uranium), and **zero CO₂** during operation!",
+     "who": "neel"
+    },
+    {
+     "id": "outro",
+     "start": 813.897,
+     "end": 820.98,
+     "cap": "**Neel:** How many did you nail? Head to **Practise** now to lock in energy stores, Sankey diagrams, heat transfer, work, and power!",
+     "who": "neel"
+    },
+    {
+     "id": "sting1",
+     "start": 821.28,
+     "end": 832.8,
+     "cap": "**Neel:** Redeemed eco gadget blueprint! **80% LED** under 100%, **shiny silver** vacuum flask, **SI units** audited, and **Tengeh floating solar**!",
+     "who": "neel"
+    },
+    {
+     "id": "sting2",
+     "start": 833.1,
+     "end": 839.585,
+     "cap": "**Spark:** Wait — he even fixed heat rises to warm less-dense air rises?! Stamp it, everyone — **Conservation Approved**!",
+     "who": "spark"
+    }
+   ]
+  }
+ ],
+ "total": 840.785
+}

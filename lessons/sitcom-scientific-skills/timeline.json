@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Four-Variable Fiasco",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.529,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.765,
+     "cap": "Lab S2, Year 9 Science Lab. Monday morning. Three practical disasters have already struck.",
+     "who": "narr"
+    },
+    {
+     "id": "neel1",
+     "start": 7.065,
+     "end": 18.927,
+     "cap": "**Neel:** Hot water dissolves sugar faster! I stirred icing sugar in **100 cm³** at **60 °C**, versus a sugar cube in **250 cm³** at **20 °C**, unstirred!",
+     "who": "neel"
+    },
+    {
+     "id": "beaker1",
+     "start": 19.227,
+     "end": 27.035,
+     "cap": "**Beaker:** Stop! You changed **four** things at once — temperature, surface area, volume, and stirring! Zero proof why it finished first!",
+     "who": "beaker"
+    },
+    {
+     "id": "neel2",
+     "start": 27.335,
+     "end": 39.708,
+     "cap": "**Neel:** Fine! My marble-chip times are **34.2, 34.6, 51.8, and 34.4 s**. Mean is **38.75 s**, with **s** in every box!",
+     "who": "neel"
+    },
+    {
+     "id": "helix1",
+     "start": 40.008,
+     "end": 47.24,
+     "cap": "**Helix:** **51.8 s** is a giant outlier! Circle it, exclude it, and put units ONLY in the column header!",
+     "who": "helix"
+    },
+    {
+     "id": "spark1",
+     "start": 47.54,
+     "end": 58.591,
+     "cap": "**Spark:** Worse! Neel weighed a **50.0 g** mass on a balance stuck at **+2.5 g**, got **52.5, 52.4, 52.6 g**, and thinks **20 repeats** will fix it!",
+     "who": "spark"
+    },
+    {
+     "id": "wong1",
+     "start": 58.891,
+     "end": 65.653,
+     "cap": "**Ms Wong:** Deep breath! Biology, Chemistry, and Physics all share one universal toolkit to turn messy labs into solid evidence.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "title",
+     "start": 65.953,
+     "end": 69.729,
+     "cap": "**BEAKER BREAKERS** — Episode 1: The Four-Variable Fiasco.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "variables",
+   "title": "Variables, hypotheses & fair tests",
+   "short": "Fair tests",
+   "card": true,
+   "start": 71.529,
+   "end": 191.657,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 73.329,
+     "end": 85.745,
+     "cap": "**Ms Wong:** **Variables** are factors that can change. Change ONLY ONE **independent variable** across **5+ equal intervals** (e.g. **20 to 60 °C**), and measure one **dependent variable** with a named instrument and unit.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "controls",
+     "start": 86.045,
+     "end": 98.248,
+     "cap": "**Beaker:** Keep all other factors constant as **control variables** so the fair test is **valid** (truly tests your question). Never write vague 'amount' — state **volume** (**100 cm³**), **mass** (**5.0 g**), or **concentration**!",
+     "who": "beaker"
+    },
+    {
+     "id": "sugarfix",
+     "start": 98.548,
+     "end": 111.412,
+     "cap": "**Neel:** Sugar fix! Change ONLY water temperature (**20, 40, 60 °C**), time dissolving in **seconds** with a stopwatch, and lock **100 cm³** water, **5.0 g** sugar, and **no stirring**!",
+     "who": "neel"
+    },
+    {
+     "id": "baseline",
+     "start": 111.712,
+     "end": 125.429,
+     "cap": "**Helix:** A **control experiment** — like boiled enzyme, plain water, or a drug-trial **placebo** — shows the baseline without treatment. In outdoor field studies where soil varies, biologists take large random samples!",
+     "who": "helix"
+    },
+    {
+     "id": "magnesium",
+     "start": 125.729,
+     "end": 148.663,
+     "cap": "**Beaker:** **HCl + magnesium**: IV = acid **concentration** (**0.5–2.0 mol/dm³**); DV = **H₂ volume in 60 s** (cm³, gas syringe); CVs = **25 cm³** acid, **3.0 cm** ribbon, **25 °C** — just like constant wire thickness in a resistance test!",
+     "who": "beaker"
+    },
+    {
+     "id": "hypo",
+     "start": 148.963,
+     "end": 160.461,
+     "cap": "**Ms Wong:** Write a **testable hypothesis** linking IV to DV with science: 'As water temperature rises, **5.0 g** of sugar dissolves faster, because particles have more kinetic energy and collide more frequently.'",
+     "who": "ms_wong"
+    },
+    {
+     "id": "corms",
+     "start": 160.761,
+     "end": 175.375,
+     "cap": "**Spark:** Plan a **repeatable method** using **CORMS**: **C**hange (5+ values), **O**bject/Organism, **R**epeats (**3+**), **M**easure (instrument + unit), **S**ame (exact CVs + named kit like a **100 cm³ measuring cylinder**).",
+     "who": "spark"
+    },
+    {
+     "id": "risk",
+     "start": 175.675,
+     "end": 190.757,
+     "cap": "**Ms Wong:** **Risk assessment** (**Hazard → Risk → Precaution**): heating **50 cm³** of **1.0 mol/dm³ sulfuric acid** with copper oxide — hot acid (irritant) → eye/skin splashes → **safety goggles**, warm gently, stand up!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "diagrams",
+   "title": "2D diagrams, tables & data maths",
+   "short": "Tables & maths",
+   "card": true,
+   "start": 191.657,
+   "end": 314.068,
+   "lines": [
+    {
+     "id": "diag2d",
+     "start": 193.457,
+     "end": 209.009,
+     "cap": "**Beaker:** Draw apparatus as a **2D cross-section** with sharp pencil + ruler — NO 3D or shading! Keep necks **open**, use straight uncrossed horizontal labels (**no arrowheads**), and an upward **HEAT** arrow.",
+     "who": "beaker"
+    },
+    {
+     "id": "table",
+     "start": 209.309,
+     "end": 226.013,
+     "cap": "**Ms Wong:** In a **results table**, put **IV left** and **DV right** (3 repeats + mean). Write **units ONLY in column headings** (**Temp / °C**, **Time / s**) and keep **consistent decimal places** — write **12.0**, never **12**, beside **14.5**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "anomaly",
+     "start": 226.313,
+     "end": 240.692,
+     "cap": "**Helix:** An **anomalous result (outlier)** sits far from the tight **concordant** repeats. Circle and **exclude** it! You need **3+ trials** — with only two readings (**14.2 s** and **19.8 s**), you can't tell which is wrong!",
+     "who": "helix"
+    },
+    {
+     "id": "marble",
+     "start": 240.992,
+     "end": 253.216,
+     "cap": "**Neel:** Fixing my marble-chip row: drop circled **51.8 s**, divide by **3** (not 4!): **(34.2 + 34.6 + 34.4) ÷ 3 = 103.2 ÷ 3 = 34.4 s** (1 d.p., not 38.75)!",
+     "who": "neel"
+    },
+    {
+     "id": "tableex",
+     "start": 253.516,
+     "end": 264.801,
+     "cap": "**Ms Wong:** At **40 °C** (**24.2, 39.5, 24.6 s**): exclude **39.5 s**, divide the two remaining repeats by **2** (not 3!): **(24.2 + 24.6) ÷ 2 = 24.4 s**.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "gaswork",
+     "start": 265.101,
+     "end": 279.949,
+     "cap": "**Beaker:** Gas in **30 s**: **28.4, 28.8, 19.5, 28.6 cm³**. Exclude **19.5 cm³**! Sum the three concordant readings (**85.8**) ÷ **3** = **28.6 cm³**!",
+     "who": "beaker"
+    },
+    {
+     "id": "range",
+     "start": 280.249,
+     "end": 293.476,
+     "cap": "**Spark:** **Range** = max − min concordant: **28.8 − 28.4 = 0.4 cm³**. **Uncertainty** = **± range ÷ 2 = ± 0.2 cm³** → **28.6 ± 0.2 cm³** (mean sits between min and max!).",
+     "who": "spark"
+    },
+    {
+     "id": "pct",
+     "start": 293.776,
+     "end": 313.168,
+     "cap": "**Helix:** **% change = ((final − initial) ÷ initial) × 100%** — always divide by **initial**! Potato **4.00 → 4.60 g**: **+0.60 ÷ 4.00 = +15%**. Leaf **5.0 → 4.2 g**: **0.8 ÷ 5.0 = 16%** decrease!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "title": "Graphs, gradients & PEE conclusions",
+   "short": "Graphs & PEE",
+   "card": true,
+   "start": 314.068,
+   "end": 432.66,
+   "lines": [
+    {
+     "id": "type",
+     "start": 315.868,
+     "end": 330.204,
+     "cap": "**Ms Wong:** Match graph type to the **IV**! **Categoric IV** (named groups: copper, iron, zinc; blood groups A, B, AB, O) → **bar chart with gaps**. **Continuous IV** (number scale: temp, time, force) → **scatter/line graph**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "drymix",
+     "start": 330.504,
+     "end": 338.995,
+     "cap": "**Spark:** Never swap axes — use **DRY MIX**! **D**ependent (**R**esponding) on the **Y**-axis; **M**anipulated (**I**ndependent) on the **X**-axis!",
+     "who": "spark"
+    },
+    {
+     "id": "slapuk",
+     "start": 339.295,
+     "end": 351.647,
+     "cap": "**Neel:** Check every graph with **SLAPUK**: **S**cale (linear steps 1, 2, 5, 10 — never 3 or 7 — covering **>50%** of the grid), **L**ine of best fit, **A**xes, **P**oints (pencil **×**), **U**nits, and **K**ey!",
+     "who": "neel"
+    },
+    {
+     "id": "whyfit",
+     "start": 351.947,
+     "end": 367.264,
+     "cap": "**Helix:** NEVER join points dot-to-dot — zig-zags copy random noise! Draw ONE ruled straight line or smooth curve with equal scatter above and below, ignoring anomalies — like cooling water curving smoothly flat at **22 °C**!",
+     "who": "helix"
+    },
+    {
+     "id": "prop",
+     "start": 367.564,
+     "end": 380.855,
+     "cap": "**Spark:** **Directly proportional** means **straight line AND through the origin (0, 0)** — doubling X doubles Y so **y ÷ x** is constant! A straight line missing **(0, 0)** is **linear**, NOT directly proportional!",
+     "who": "spark"
+    },
+    {
+     "id": "grad",
+     "start": 381.155,
+     "end": 401.315,
+     "cap": "**Ms Wong:** **Gradient = Δy ÷ Δx** from two wide points ON the line! Spring **(1.0, 6.0)→(5.0, 30.0)**: **24.0 ÷ 4.0 = 6.0 mm/N** (directly proportional!). Gas **(10, 25)→(50, 125)**: **2.5 cm³/s**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "interp",
+     "start": 401.615,
+     "end": 413.583,
+     "cap": "**Beaker:** Estimating **inside** your measured range is **interpolation** (reliable). Extending **beyond** your measured data is **extrapolation** (risky — the pattern might change!).",
+     "who": "beaker"
+    },
+    {
+     "id": "pee",
+     "start": 413.883,
+     "end": 431.76,
+     "cap": "**Helix:** **PEE** for metals in acid (bar chart): **Point** — reactive metals give a bigger rise; **Evidence** — Mg **18 °C**, twice Zn’s **9 °C**, Cu **0 °C**; **Explain** — more chemical → thermal energy; Cu below hydrogen!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "accuracy",
+   "title": "Accuracy, precision & repeatability",
+   "short": "Accuracy",
+   "card": true,
+   "start": 432.66,
+   "end": 515.879,
+   "lines": [
+    {
+     "id": "vocab",
+     "start": 434.46,
+     "end": 443.249,
+     "cap": "**Ms Wong:** Lock in exact science words! **Accurate** = close to the **true value**. **Precise** = repeat readings sit **closely clustered** around their mean (small range).",
+     "who": "ms_wong"
+    },
+    {
+     "id": "bulls",
+     "start": 443.549,
+     "end": 459.016,
+     "cap": "**Spark:** Four bullseyes (centre = true): tight on centre = **accurate & precise**; tight off-centre = **precise, NOT accurate**; wide around centre = **accurate mean, low precision**; wide off-centre = **neither**!",
+     "who": "spark"
+    },
+    {
+     "id": "brass",
+     "start": 459.316,
+     "end": 475.849,
+     "cap": "**Neel:** My **50.0 g** brass mass gave **52.5, 52.4, 52.6 g** — range **0.2 g** (**high precision**), yet mean **52.5 g** is **+2.5 g** off (**low accuracy**)! **20 more repeats** will NEVER remove that offset!",
+     "who": "neel"
+    },
+    {
+     "id": "pcterr",
+     "start": 476.149,
+     "end": 492.853,
+     "cap": "**Beaker:** **Percentage error = (|measured − true| ÷ true) × 100%**: for **52.5 g** versus **50.0 g**, **(|52.5 − 50.0| ÷ 50.0) × 100% = 5.0%** error!",
+     "who": "beaker"
+    },
+    {
+     "id": "rep",
+     "start": 493.153,
+     "end": 503.735,
+     "cap": "**Helix:** **Re-p-eatable** = the **same person**, method, and kit gets similar results. **Re-prod-ucible** = a **different person**, kit, or method **prod**uces the same finding!",
+     "who": "helix"
+    },
+    {
+     "id": "nea",
+     "start": 504.035,
+     "end": 514.979,
+     "cap": "**Ms Wong:** Singapore's **NEA** weather and **PSI** stations cross-check automated sensors across sites for **reproducibility** before public alerts go out — far stronger confidence than one site alone!",
+     "who": "ms_wong"
+    }
+   ]
+  },
+  {
+   "id": "errors",
+   "title": "Errors, resolution & upgrades",
+   "short": "Errors & fixes",
+   "card": true,
+   "start": 515.879,
+   "end": 623.717,
+   "lines": [
+    {
+     "id": "compare",
+     "start": 517.679,
+     "end": 529.348,
+     "cap": "**Ms Wong:** A **systematic error** shifts every reading in **one direction** (like a **zero error** or angled **parallax error**). It cuts **accuracy**, and repeats NEVER fix it — press **TARE**, recalibrate, or subtract the offset!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "random",
+     "start": 529.648,
+     "end": 543.067,
+     "cap": "**Spark:** A **random error** scatters readings **above and below** the true value (reaction time, eye-judging cloudy endpoints, flame draughts). It cuts **precision** and **CAN** be reduced by **more repeats + a mean** or sensors!",
+     "who": "spark"
+    },
+    {
+     "id": "zero1",
+     "start": 543.367,
+     "end": 559.772,
+     "cap": "**Beaker:** **True value = Measured − Zero error**! Newton meter reads **+0.4 N** empty and **6.2 N** with a stone → **6.2 − 0.4 = 5.8 N** — just like F1 wind tunnels zeroing pressure sensors!",
+     "who": "beaker"
+    },
+    {
+     "id": "zero2",
+     "start": 560.072,
+     "end": 573.917,
+     "cap": "**Neel:** Watch negative zero errors! Empty balance reads **−0.3 g**, loaded **42.5 g**. Subtracting a negative ADDS: **42.5 − (−0.3) = 42.5 + 0.3 = 42.8 g**!",
+     "who": "neel"
+    },
+    {
+     "id": "res",
+     "start": 574.217,
+     "end": 589.94,
+     "cap": "**Spark:** **Resolution** = smallest change an instrument detects (one smallest division). **50 cm³** cylinder marked every **10 cm³** into **10** divisions → **10 ÷ 10 = 1 cm³**! Digital (**0.1 °C**) beats alcohol (**1 °C**); ruler = **1 mm**!",
+     "who": "spark"
+    },
+    {
+     "id": "pendulum",
+     "start": 590.24,
+     "end": 604.661,
+     "cap": "**Ms Wong:** Trap: a stopwatch reads to **0.01 s**, yet human reaction time adds **±0.2 s** random error! Time **10 swings** and divide by 10 to cut reaction error tenfold — or use Olympic-style **light gates**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "upgrades",
+     "start": 604.961,
+     "end": 622.817,
+     "cap": "**Helix:** NEVER write 'be more careful'! Name the exact kit upgrade: **gas syringe** (higher resolution), **digital probe/data logger** (no parallax), **water bath** (steady temp), or **light gate/colorimeter**!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 623.717,
+   "end": 691.451,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 625.517,
+     "end": 629.464,
+     "cap": "**Ms Wong:** Before the bell — three memory hooks and six Year 9 exam traps to dodge.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "hooks",
+     "start": 629.764,
+     "end": 637.785,
+     "cap": "**Neel:** **CORMS** (method) · **DRY MIX** (DV on y, IV on x) · **SLAPUK** (perfect science graphs)!",
+     "who": "neel"
+    },
+    {
+     "id": "t1",
+     "start": 638.085,
+     "end": 644.016,
+     "cap": "**Beaker:** Trap 1: NEVER write 'amount of acid' — state **volume** (**25 cm³**), **mass** (**2.0 g**), or **concentration** (**1.0 mol/dm³**)!",
+     "who": "beaker"
+    },
+    {
+     "id": "t2",
+     "start": 644.316,
+     "end": 651.825,
+     "cap": "**Helix:** Trap 2: units go **ONLY in table headers** (**Time / s**), circle and **exclude anomalies**, and divide by the **remaining concordant** count!",
+     "who": "helix"
+    },
+    {
+     "id": "t3",
+     "start": 652.125,
+     "end": 662.728,
+     "cap": "**Spark:** Trap 3: **IV on x, DV on y**, linear scale **>50%**, smooth **best-fit line/curve** (no dot-to-dot!), and check **(0, 0)** for **directly proportional**!",
+     "who": "spark"
+    },
+    {
+     "id": "t4",
+     "start": 663.028,
+     "end": 669.62,
+     "cap": "**Ms Wong:** Trap 4: in a **PEE conclusion**, never just write 'it went up' — quote **two+ numbers with units** and explain the science!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "t5",
+     "start": 669.92,
+     "end": 679.477,
+     "cap": "**Neel:** Trap 5: don't swap **precise** (tight repeats) with **accurate** (near true value), or **repeatable** (same person) with **reproducible** (different person/kit)!",
+     "who": "neel"
+    },
+    {
+     "id": "t6",
+     "start": 679.777,
+     "end": 690.551,
+     "cap": "**Beaker:** Trap 6: repeats NEVER fix **zero/systematic errors** (**Measured − Zero error**, watch signs!) — and swap 'be more careful' for a **water bath** or **light gate**!",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 691.451,
+   "end": 814.927,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 693.251,
+     "end": 698.797,
+     "cap": "**Neel:** Five quick-fire practical questions! Say each answer out loud before the timer finishes.",
+     "who": "neel"
+    },
+    {
+     "id": "q1",
+     "start": 699.097,
+     "end": 708.804,
+     "cap": "**Helix:** Q1: Trials **16.4, 23.9, 16.0, 16.2 s**. Drop the anomaly — what's the mean?",
+     "who": "helix"
+    },
+    {
+     "id": "a1",
+     "start": 713.104,
+     "end": 718.992,
+     "cap": "**Helix:** Drop **23.9 s**! **(16.4 + 16.0 + 16.2) ÷ 3 = 48.6 ÷ 3 = 16.2 s**!",
+     "who": "helix"
+    },
+    {
+     "id": "q2",
+     "start": 719.292,
+     "end": 726.204,
+     "cap": "**Ms Wong:** Q2: Four metals (**Mg, Zn, Fe, Cu**) vs temperature rise. Bar chart or line graph — why?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a2",
+     "start": 730.504,
+     "end": 734.707,
+     "cap": "**Ms Wong:** **Bar chart with gaps** — metal type is a **categoric** independent variable!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "q3",
+     "start": 735.007,
+     "end": 741.663,
+     "cap": "**Spark:** Q3: Straight best-fit line of gas volume vs time passes through **(10, 25)** and **(50, 125)**. Gradient?",
+     "who": "spark"
+    },
+    {
+     "id": "a3",
+     "start": 745.963,
+     "end": 751.061,
+     "cap": "**Spark:** **2.5 cm³/s**! **(125 − 25) ÷ (50 − 10) = 100 ÷ 40 = 2.5 cm³/s**!",
+     "who": "spark"
+    },
+    {
+     "id": "q4",
+     "start": 751.361,
+     "end": 759.873,
+     "cap": "**Beaker:** Q4: Empty balance reads **−0.3 g**, and **42.5 g** with a block. True mass and error type?",
+     "who": "beaker"
+    },
+    {
+     "id": "a4",
+     "start": 764.173,
+     "end": 771.768,
+     "cap": "**Beaker:** **42.8 g** (**42.5 − (−0.3)**) — a **systematic zero error**!",
+     "who": "beaker"
+    },
+    {
+     "id": "q5",
+     "start": 772.068,
+     "end": 781.924,
+     "cap": "**Ms Wong:** Q5: Readings **52.5, 52.4, 52.6 g** for a **50.0 g** mass. Accurate, precise, or both — will 20 repeats fix it?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a5",
+     "start": 786.224,
+     "end": 791.472,
+     "cap": "**Neel:** **High precision, low accuracy** — and **NO**, repeats never fix a systematic zero error!",
+     "who": "neel"
+    },
+    {
+     "id": "outro",
+     "start": 791.772,
+     "end": 796.273,
+     "cap": "**Ms Wong:** Brilliant lab work! Now head to **Practise** for the Quick check and practical-skills drills.",
+     "who": "ms_wong"
+    },
+    {
+     "id": "sting1",
+     "start": 796.573,
+     "end": 806.941,
+     "cap": "**Neel:** Fixed my sugar fair test, Ms Wong! Same **100 cm³** water, **5.0 g** sugar, no stirring — one beaker in the fridge, one on a Bunsen burner!",
+     "who": "neel"
+    },
+    {
+     "id": "sting2",
+     "start": 807.241,
+     "end": 813.727,
+     "cap": "**Ms Wong:** Lovely fair test, Neel — except you forgot your **safety goggles** AND the balance still reads **+2.5 g**!",
+     "who": "ms_wong"
+    }
+   ]
+  }
+ ],
+ "total": 814.927
+}

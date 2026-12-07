@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Fuse That Never Blew",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.227,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.003,
+     "cap": "Lab S2. Year 9 Science, Singapore. Five minutes before practical, and Neel unveils his Mega-Wiring Blueprint.",
+     "who": "narr"
+    },
+    {
+     "id": "neel1",
+     "start": 8.303,
+     "end": 19.588,
+     "cap": "**Neel:** Behold! Current gets **used up** in series, parallel resistors **increase** total resistance, a **13 A fuse** in the **neutral** wire is extra safe, and friction rubs **protons** onto rods!",
+     "who": "neel"
+    },
+    {
+     "id": "spark1",
+     "start": 19.888,
+     "end": 28.613,
+     "cap": "**Spark:** FOUR SHORT CIRCUITS AT ONCE?! Current stays **identical** in series, and adding a parallel branch opens an extra pathway — **decreasing** total resistance!",
+     "who": "spark"
+    },
+    {
+     "id": "helix1",
+     "start": 28.913,
+     "end": 37.575,
+     "cap": "**Helix:** Worse — a **13 A fuse** in the **neutral** wire leaves a **1 A** lamp live at **230 V** and lets the flex overheat before it ever melts!",
+     "who": "helix"
+    },
+    {
+     "id": "beaker1",
+     "start": 37.875,
+     "end": 47.283,
+     "cap": "**Beaker:** And **protons NEVER move** in friction! Locked inside atomic nuclei — static electricity transfers **ONLY negatively charged electrons**!",
+     "who": "beaker"
+    },
+    {
+     "id": "wong1",
+     "start": 47.583,
+     "end": 56.521,
+     "cap": "**Ms Wong:** Unplug that poster! Today we master **charge and symbols**, **series vs parallel**, **Ohm's Law and sensors**, **power and 3-pin plugs**, and **static electricity**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "title",
+     "start": 56.821,
+     "end": 60.427,
+     "cap": "**BEAKER BREAKERS** — Episode 9: The Fuse That Never Blew.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "title": "Charge, current, PD & circuit symbols",
+   "short": "Charge & Symbols",
+   "card": true,
+   "start": 62.227,
+   "end": 185.96,
+   "lines": [
+    {
+     "id": "wires",
+     "start": 64.027,
+     "end": 77.979,
+     "cap": "**Ms Wong:** Wire X moves **120 C** in **1 minute** (**60 s**); Wire Y moves **100 C** in **25 s**. Which has larger current? Wire Y — **4 A** vs **2 A**, because current is **how fast** charge passes each second!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "current",
+     "start": 78.279,
+     "end": 91.377,
+     "cap": "**Spark:** In metal wires, negative **delocalised electrons** drift past positive metal ions. **Current (I)** is the **rate of flow of charge**, in **amps (A)** (**1 A = 1 C/s**): **Q = I × t**!",
+     "who": "spark"
+    },
+    {
+     "id": "fan",
+     "start": 91.677,
+     "end": 106.781,
+     "cap": "**Neel:** Desk fan! **2.5 A** for **4 minutes**. Convert to seconds first: **4 × 60 = 240 s** (and **mA ÷ 1000** for amps). Then **Q = 2.5 × 240 = 600 C**!",
+     "who": "neel"
+    },
+    {
+     "id": "charger",
+     "start": 107.081,
+     "end": 124.084,
+     "cap": "**Neel:** Phone charger! **450 C** in **2.5 minutes** (**150 s**). Rearrange to **I = Q ÷ t = 450 ÷ 150 = 3 A**! Use **FIFA**: Formula, Insert SI units, Fine-tune, Answer!",
+     "who": "neel"
+    },
+    {
+     "id": "pd",
+     "start": 124.384,
+     "end": 138.208,
+     "cap": "**Ms Wong:** **Potential difference (voltage, V)** is **energy transferred per coulomb of charge**, in **volts (1 V = 1 J/C)**, giving **E = Q × V**! Picture cyclists: current counts cyclists per second; voltage is energy dropped per cyclist!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "meters",
+     "start": 138.508,
+     "end": 152.076,
+     "cap": "**Spark:** Wire an **ammeter in series** (very low resistance so all current passes) and a **voltmeter in parallel** across a component (very high resistance so it steals virtually no current — put it in series and current drops near zero!).",
+     "who": "spark"
+    },
+    {
+     "id": "flow",
+     "start": 152.376,
+     "end": 164.195,
+     "cap": "**Beaker:** Direction check! **Conventional current** points from **positive (+) to negative (−)**, yet inside metal wires, negative **electrons** actually drift the opposite way — **negative (−) to positive (+)**!",
+     "who": "beaker"
+    },
+    {
+     "id": "symbols",
+     "start": 164.495,
+     "end": 185.06,
+     "cap": "**Helix:** Know all **9 symbols**: cell (+ long thin, − short thick), fixed resistor, variable resistor (diagonal arrow), fuse (wire straight through), lamp, diode (triangle to bar), thermistor (hockey stick), **LDR** (arrows **IN**) vs **LED** (arrows **OUT**).",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "circuits",
+   "title": "Series vs parallel circuits",
+   "short": "Series & Parallel",
+   "card": true,
+   "start": 185.96,
+   "end": 288.401,
+   "lines": [
+    {
+     "id": "home",
+     "start": 187.76,
+     "end": 199.323,
+     "cap": "**Ms Wong:** Your bedroom ceiling light, desk lamp, and air-conditioner share **230 V** mains. Switch off the desk lamp and the AC still runs at full power — because sockets sit on independent **parallel** branches!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "rules",
+     "start": 199.623,
+     "end": 211.719,
+     "cap": "**Spark:** **Series** (1 loop): **current is identical everywhere** (**I₁ = I₂ = I₃**, never used up!), **PD splits** (**V_total = V₁ + V₂**), and **resistance adds** (**R_total = R₁ + R₂**). One blown bulb breaks the whole loop!",
+     "who": "spark"
+    },
+    {
+     "id": "parallelrules",
+     "start": 212.019,
+     "end": 222.813,
+     "cap": "**Spark:** **Parallel** (branches): **PD is identical** across every branch (**V_total = V₁ = V₂**), **current splits** (**I_total = I₁ + I₂**, smaller R takes larger I), and other branches keep working if one blows!",
+     "who": "spark"
+    },
+    {
+     "id": "whylower",
+     "start": 223.113,
+     "end": 240.948,
+     "cap": "**Beaker:** Why does adding a series resistor **raise** R, while a parallel resistor **lowers** R? Series forces electrons through **both** obstacles; parallel opens an **extra pathway** — bigger total current for the same V makes **R_total smaller than the smallest branch**!",
+     "who": "beaker"
+    },
+    {
+     "id": "seriesex",
+     "start": 241.248,
+     "end": 256.352,
+     "cap": "**Neel:** Series example! **12 V** with **4 Ω** and **2 Ω**: **R_total = 4 + 2 = 6 Ω**. Current **I = 12 ÷ 6 = 2 A** everywhere. Voltages: **2 × 4 = 8 V** and **2 × 2 = 4 V** — check: **8 + 4 = 12 V**!",
+     "who": "neel"
+    },
+    {
+     "id": "parallelex",
+     "start": 256.652,
+     "end": 271.841,
+     "cap": "**Neel:** Parallel example! **4 Ω** and **6 Ω** across **12 V** — never add them! Each gets **12 V**: **I₁ = 12 ÷ 4 = 3 A**, **I₂ = 12 ÷ 6 = 2 A**, so **I_total = 5 A** and **R_total = 12 ÷ 5 = 2.4 Ω** (< 4 Ω)!",
+     "who": "neel"
+    },
+    {
+     "id": "toll",
+     "start": 272.141,
+     "end": 287.501,
+     "cap": "**Helix:** Picture a **toll plaza**: series is two toll gates on one lane; parallel adds lanes, cutting the bottleneck! Shortcut: two identical resistors **R** in parallel carry double the current, so combined resistance is **R ÷ 2**!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "ohmslaw",
+   "title": "Ohm's law, I–V curves & sensors",
+   "short": "Ohm's Law & I–V",
+   "card": true,
+   "start": 288.401,
+   "end": 406.759,
+   "lines": [
+    {
+     "id": "ohm",
+     "start": 290.201,
+     "end": 303.855,
+     "cap": "**Ms Wong:** **Resistance (R)** opposes current, measured in **ohms (Ω)**. **Ohm's Law** gives **V = I × R**: current through an **ohmic conductor** (fixed resistor) is **directly proportional** to PD — **provided temperature stays constant**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "ohmwork",
+     "start": 304.155,
+     "end": 316.955,
+     "cap": "**Neel:** Ohm's Law check! A resistor has **6 V** across it and carries **0.4 A**. Rearrange to **R = V ÷ I**: **6 ÷ 0.4 = 15 Ω**!",
+     "who": "neel"
+    },
+    {
+     "id": "ivres",
+     "start": 317.255,
+     "end": 334.044,
+     "cap": "**Helix:** On an **I–V graph** (I vertical, V horizontal), an ohmic resistor draws a **straight line through (0, 0)**. Since gradient **= I ÷ V = 1 ÷ R**, a **steeper line means LOWER resistance** — always compute **R = V ÷ I** from coordinates!",
+     "who": "helix"
+    },
+    {
+     "id": "filament",
+     "start": 334.344,
+     "end": 347.699,
+     "cap": "**Spark:** Double voltage on a glowing **filament lamp** and current rises by LESS than double — a flattening **S-curve**! Higher current **heats** the filament → metal ions **vibrate faster** → **more collisions** with electrons → **R increases**!",
+     "who": "spark"
+    },
+    {
+     "id": "diode",
+     "start": 347.999,
+     "end": 360.969,
+     "cap": "**Spark:** Third curve: a **diode** (one-way valve)! In reverse bias (negative **V**), huge resistance keeps current **zero**. In forward bias, above **~0.7 V**, resistance drops sharply and current shoots up!",
+     "who": "spark"
+    },
+    {
+     "id": "sensors",
+     "start": 361.269,
+     "end": 377.76,
+     "cap": "**Beaker:** **Semiconductor** sensors do the OPPOSITE: light or heat frees **more charge carriers**, so resistance **plummets**! Remember **L-U-R-D** (**L**ight **U**p → **R**esistance **D**own, **LDR**) and **T-U-R-D** (**T**emperature **U**p → **R**esistance **D**own, NTC **thermistor**)!",
+     "who": "beaker"
+    },
+    {
+     "id": "ldrex",
+     "start": 378.06,
+     "end": 393.527,
+     "cap": "**Neel:** LDR on **12 V**! Bright sunlight (**200 Ω**): **I = 12 ÷ 200 = 0.06 A** (**60 mA**). Darkness (**4000 Ω**, 20× bigger): **I = 12 ÷ 4000 = 0.003 A** (**3 mA**) — twenty times smaller!",
+     "who": "neel"
+    },
+    {
+     "id": "real",
+     "start": 393.827,
+     "end": 405.859,
+     "cap": "**Helix:** Across Singapore, **LDRs** switch on automatic streetlights and MRT tunnel lights at dusk, while **NTC thermistors** tell classroom air-conditioners when to turn off the compressor!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "title": "Electrical power, energy & 3-pin plugs",
+   "short": "Power & Safety",
+   "card": true,
+   "start": 406.759,
+   "end": 513.275,
+   "lines": [
+    {
+     "id": "hairdryer",
+     "start": 408.559,
+     "end": 423.193,
+     "cap": "**Ms Wong:** Fuse puzzle! A **230 V** Singapore hairdryer is rated **1840 W**. Drawer fuses: **3 A, 5 A, 13 A**. Find normal current: **I = 1840 ÷ 230 = 8 A**! Pick the next rating ABOVE: **13 A**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "powereq",
+     "start": 423.493,
+     "end": 436.997,
+     "cap": "**Spark:** **Electrical power (P)** is energy transferred per second, in **watts (1 W = 1 J/s)**: **P = I × V** and **E = P × t** (or **I × V × t**). Multiplying coulombs per second (**I**) by joules per coulomb (**V**) leaves **joules per second**!",
+     "who": "spark"
+    },
+    {
+     "id": "kettle",
+     "start": 437.297,
+     "end": 453.212,
+     "cap": "**Neel:** Kettle! **2300 W** on **230 V** for **2 minutes**. Current **= 2300 ÷ 230 = 10 A** → **13 A fuse**! Convert **2 min = 120 s**: **E = 2300 × 120 = 276 000 J = 276 kJ**!",
+     "who": "neel"
+    },
+    {
+     "id": "usbc",
+     "start": 453.512,
+     "end": 465.907,
+     "cap": "**Helix:** **USB-C fast charging** boosts voltage four times from **5 V to 20 V**, delivering **60 W** at just **3 A** instead of **12 A** — keeping laptop cables thin and cool!",
+     "who": "helix"
+    },
+    {
+     "id": "plug",
+     "start": 466.207,
+     "end": 483.188,
+     "cap": "**Ms Wong:** Open a UK/Singapore **BS 1363 3-pin plug** (**230 V AC, 50 Hz**): **bLue Left** (Neutral, **0 V**), **bRown Right** (Live, **230 V** + **fuse**), **sTriped Top** (Green/Yellow Earth, **0 V**)! Brass pins conduct; plastic insulates!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "earth",
+     "start": 483.488,
+     "end": 497.653,
+     "cap": "**Spark:** Wire **fuses** and **switches** ONLY in the **live wire**! If a loose live wire touches a **metal case**, huge fault current rushes down the low-resistance **earth wire**, melting the fuse — or tripping a faster, resettable **circuit breaker**!",
+     "who": "spark"
+    },
+    {
+     "id": "double",
+     "start": 497.953,
+     "end": 512.375,
+     "cap": "**Beaker:** Plastic-cased chargers have **double insulation** (double-square symbol), so they need **no earth wire**! And NEVER fit a **13 A fuse** on a **1 A** lamp — a **10 A** fault overheats the thin flex before it ever melts!",
+     "who": "beaker"
+    }
+   ]
+  },
+  {
+   "id": "static",
+   "title": "Static electricity & charging by friction",
+   "short": "Static Electricity",
+   "card": true,
+   "start": 513.275,
+   "end": 575.287,
+   "lines": [
+    {
+     "id": "friction",
+     "start": 515.075,
+     "end": 526.531,
+     "cap": "**Beaker:** Rub two **insulators** together and friction transfers ONLY **negative electrons** from one surface to the other. **Protons NEVER move** — they stay locked inside atomic nuclei!",
+     "who": "beaker"
+    },
+    {
+     "id": "polythene",
+     "start": 526.831,
+     "end": 537.519,
+     "cap": "**Ms Wong:** Take a **polythene rod** and rub it with a **dry cloth**: electrons move from cloth onto rod. Polythene **gains electrons** (**negative, −**); the cloth **loses electrons** (**positive, +**)!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "perspex",
+     "start": 537.819,
+     "end": 549.723,
+     "cap": "**Neel:** Rub a **perspex (acrylic) rod** with a **dry woollen cloth**: **electrons move OFF the perspex** onto the cloth, leaving the rod **positive (+)** and cloth equally **negative (−)** — NEVER say 'gained protons'!",
+     "who": "neel"
+    },
+    {
+     "id": "forces",
+     "start": 550.023,
+     "end": 560.775,
+     "cap": "**Spark:** Electrostatic force rules: **like charges repel** (+ repels +, − repels −), and **unlike (opposite) charges attract** (+ attracts −)!",
+     "who": "spark"
+    },
+    {
+     "id": "changi",
+     "start": 561.075,
+     "end": 574.387,
+     "cap": "**Helix:** At **Changi Airport**, aviation fuel rushing through hoses builds static charge by friction — ground crew clip a copper **earthing cable** between tanker and plane so electrons drain safely without sparking!",
+     "who": "helix"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 575.287,
+   "end": 652.983,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 577.087,
+     "end": 583.401,
+     "cap": "**Ms Wong:** Final bell in Lab S2 — three memory hooks and six Year 9 Electricity exam traps that save easy marks!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "hooks",
+     "start": 583.701,
+     "end": 594.709,
+     "cap": "**Neel:** **Q = It** ('Quit'), **V = IR** ('Vir'), **P = IV** ('Piv')! **L-U-R-D** and **T-U-R-D**! And **bLue Left, bRown Right, sTriped Top**!",
+     "who": "neel"
+    },
+    {
+     "id": "t1",
+     "start": 595.009,
+     "end": 603.863,
+     "cap": "**Spark:** Trap 1: convert units FIRST — **minutes × 60** to seconds, **mA ÷ 1000** to amps, **kW × 1000** to watts!",
+     "who": "spark"
+    },
+    {
+     "id": "t2",
+     "start": 604.163,
+     "end": 616.237,
+     "cap": "**Helix:** Trap 2: current is NEVER 'used up' in series — and in parallel, NEVER add **R₁ + R₂**! Find branch currents first; parallel **R_total** is smaller than the smallest branch!",
+     "who": "helix"
+    },
+    {
+     "id": "t3",
+     "start": 616.537,
+     "end": 627.375,
+     "cap": "**Spark:** Trap 3: on an **I–V graph**, steeper means **LOWER** R (**gradient = 1 ÷ R**)! Hot filament **R rises** (vibrating ions); hot thermistor **R falls**!",
+     "who": "spark"
+    },
+    {
+     "id": "t4",
+     "start": 627.675,
+     "end": 633.776,
+     "cap": "**Ms Wong:** Trap 4: ALWAYS wire an **ammeter in series** and a **voltmeter in parallel** — with no gaps at circuit corners!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "t5",
+     "start": 634.076,
+     "end": 643.953,
+     "cap": "**Beaker:** Trap 5: ALWAYS put the **fuse** and **switch** in the **brown live wire** — rated just **above** normal current (13 A is NOT safer for a 1 A lamp)!",
+     "who": "beaker"
+    },
+    {
+     "id": "t6",
+     "start": 644.253,
+     "end": 652.083,
+     "cap": "**Neel:** Trap 6: NEVER write 'protons move' in static electricity — positive charge means the object **lost negative electrons**!",
+     "who": "neel"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 652.983,
+   "end": 784.928,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 654.783,
+     "end": 660.735,
+     "cap": "**Neel:** Five quick-fire Lab S2 Electricity questions! Shout each answer before the timer runs out.",
+     "who": "neel"
+    },
+    {
+     "id": "q1",
+     "start": 661.035,
+     "end": 668.629,
+     "cap": "**Spark:** A steady current of **1.5 A** flows through a lamp for **3 minutes**. Calculate the charge transferred in coulombs!",
+     "who": "spark"
+    },
+    {
+     "id": "a1",
+     "start": 672.929,
+     "end": 680.844,
+     "cap": "**Spark:** **270 C**! **3 × 60 = 180 s**, then **Q = 1.5 × 180 = 270 C**!",
+     "who": "spark"
+    },
+    {
+     "id": "q2",
+     "start": 681.144,
+     "end": 687.437,
+     "cap": "**Ms Wong:** A **15 V** battery is in series with **3 Ω** and **7 Ω** resistors. What current flows?",
+     "who": "ms_wong"
+    },
+    {
+     "id": "a2",
+     "start": 691.737,
+     "end": 699.268,
+     "cap": "**Ms Wong:** **1.5 A** everywhere! **R_total = 3 + 7 = 10 Ω**, so **I = 15 ÷ 10 = 1.5 A**!",
+     "who": "ms_wong"
+    },
+    {
+     "id": "q3",
+     "start": 699.568,
+     "end": 711.216,
+     "cap": "**Helix:** At 60 °C, an NTC thermistor has **100 Ω** across **10 V**. Find the current — and how does R change as temperature rises?",
+     "who": "helix"
+    },
+    {
+     "id": "a3",
+     "start": 715.516,
+     "end": 721.553,
+     "cap": "**Helix:** **0.1 A** (**10 ÷ 100**)! And resistance **decreases** as temperature rises (**T-U-R-D**)!",
+     "who": "helix"
+    },
+    {
+     "id": "q4",
+     "start": 721.853,
+     "end": 730.259,
+     "cap": "**Beaker:** A **230 V** hairdryer draws **5 A**. Calculate its power — and name the colour and side of the **live** wire!",
+     "who": "beaker"
+    },
+    {
+     "id": "a4",
+     "start": 734.559,
+     "end": 739.529,
+     "cap": "**Beaker:** **1150 W** (**5 × 230**)! And the live wire is **brown on the right**, with the **fuse**!",
+     "who": "beaker"
+    },
+    {
+     "id": "q5",
+     "start": 739.829,
+     "end": 747.04,
+     "cap": "**Neel:** Rubbing a perspex rod with a woollen cloth makes the rod **positive**. Which particles moved, and which way?",
+     "who": "neel"
+    },
+    {
+     "id": "a5",
+     "start": 751.34,
+     "end": 756.14,
+     "cap": "**Neel:** Negative **electrons** moved **off the perspex onto the cloth** — protons NEVER move!",
+     "who": "neel"
+    },
+    {
+     "id": "outro",
+     "start": 756.44,
+     "end": 763.117,
+     "cap": "**Neel:** How many did you ace? Head to **Practise** now to lock in circuits, Ohm's Law, power, plugs, and static electricity!",
+     "who": "neel"
+    },
+    {
+     "id": "sting1",
+     "start": 763.417,
+     "end": 775.833,
+     "cap": "**Neel:** Redeemed Wiring Certificate! Put the ammeter in series, parallel lowers R, **L-U-R-D** and **T-U-R-D**, **bLue Left, bRown Right, sTriped Top**, and ONLY electrons move!",
+     "who": "neel"
+    },
+    {
+     "id": "sting2",
+     "start": 776.133,
+     "end": 783.728,
+     "cap": "**Spark:** Wait — he even converted minutes to seconds AND wired the fuse into the brown live wire?! Stamp it, Lab S2 — **Circuit Certified**!",
+     "who": "spark"
+    }
+   ]
+  }
+ ],
+ "total": 784.928
+}
