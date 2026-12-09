@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Four-Variable Fiasco",
     "dek": "Neel changes four variables at once, averages in a wild outlier, and forgets to press tare — until Lab S2 masters fair tests, 2D diagrams, best-fit graphs, and error analysis — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "hr7cL4rJV8Y"
   },
   "dna-and-evolution": {
     "href": "/lessons/sitcom-dna-and-evolution.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Moth That Chose To Turn Black",
     "dek": "Neel claims moths decided to turn black, Helix untangles DNA base pairs and Punnett squares, Beaker checks Chargaff percentages, and Lab S2 traces natural selection, fossils, and biodiversity — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "FyUwPyf3HDU"
   },
   "botany": {
     "href": "/lessons/sitcom-botany.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Leaf It to Lab S2",
     "dek": "Neel feeds a hibiscus soil, lights a Bunsen beside ethanol, and hurls a quadrat over his shoulder — until Lab S2 masters leaf layers, photosynthesis, plant transport, flowers, and fieldwork — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "h7WVjJKQOhw"
   },
   "periodic-table": {
     "href": "/lessons/sitcom-periodic-table.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Potassium Panic",
     "dek": "Neel parks helium in Group 2, squashes potassium into 2, 8, 9, and begs bromine to displace chlorine — until Lab S2 cracks electron shells, Mendeleev's gaps, alkali metals, halogens, and noble gases — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "ECNoRMSrHpA"
   },
   "making-and-purifying": {
     "href": "/lessons/sitcom-making-and-purifying.html",
