@@ -54,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Copper Crystal Caper",
     "dek": "Neel drops copper wire into sulfuric acid, labels orange juice pure, draws a pen chromatography line, and waves a glowing splint at hydrogen — until Lab S2 masters making salts, purity, distillation, chromatography, and gas tests — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "hHQCJuMLKb4"
   },
   "oil-and-pollution": {
     "href": "/lessons/sitcom-oil-and-pollution.html",
@@ -62,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Refinery Ruckus",
     "dek": "Neel pours raw crude oil into a toy car, labels ethanol a hydrocarbon, flips a fractionating tower upside down, and calls bromine water clear — until Lab S2 masters alkanes, fractional distillation, cracking, combustion, and atmospheric pollution — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "PeQSbhI-otg"
   },
   "energy-and-efficiency": {
     "href": "/lessons/sitcom-energy-and-efficiency.html",
@@ -70,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The 120% Efficiency Machine",
     "dek": "Neel unveils a gadget claiming 120% efficiency, Spark enforces energy conservation and Sankey diagrams, Beaker busts the matt-black flask myth, and Ms Wong drills heat transfer, work, power, and energy resources — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "sS3HHyV0zc8"
   },
   "further-forces": {
     "href": "/lessons/sitcom-further-forces.html",
@@ -78,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Parachute That Flew Upward",
     "dek": "Neel claims parachutes blast skydivers skyward, Spark enforces Newton's laws and terminal velocity, Helix decodes motion graphs, Beaker masters solid, liquid and gas pressure, and Ms Wong balances moments and Hooke's Law — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "WkY6q4DsITU"
   },
   "further-electricity": {
     "href": "/lessons/sitcom-further-electricity.html",
@@ -86,6 +90,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Fuse That Never Blew",
     "dek": "Neel unveils a chaotic Lab S2 wiring board, Spark masters current, series and parallel rules, Helix decodes Ohm's Law and smart sensors, Beaker guards atomic nuclei in static electricity, and Ms Wong wires a safe 3-pin plug — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "lYs_fpuNs80"
   }
 };
