@@ -380,7 +380,7 @@ export const practice: TopicPractice = {
             "A bulldozer weighs 36 000 N and rests on wide steel tracks with a total contact area of {{2.4 \"m\"^2}}. Calculate the pressure exerted on the mud in pascals (Pa).",
           answer: { type: "number", value: 15000, display: "15000 Pa" },
           solution: [
-            "{{P = F / A = 36 000 / 2.4 = 15 000}} Pa (15 kPa).",
+            "{{P = F / A = (36 000) / 2.4 = 15 000}} Pa (15 kPa).",
           ],
           hints: [
             "Use {{P = F / A}}.",
@@ -567,7 +567,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "resultant-forces-newton",
           question:
-            "A 65 kg skydiver (take {{g = 10 \"N/kg\"}}) opens their parachute and immediately experiences an upward air resistance of 1170 N. Calculate the magnitude of their upward deceleration (in m/s²).",
+            "A 65 kg skydiver (take {{g = 10 \"N/kg\"}}) opens their parachute and immediately experiences an upward air resistance of 1170 N. Calculate the magnitude of their deceleration (in m/s²).",
           answer: { type: "number", value: 8, display: "8" },
           traps: [
             {
@@ -724,8 +724,8 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "Car weight: {{F = 1600 * 10 = 16 000}} N.",
-            "Total area of 4 tyres: {{4 * 200 = 800 \"cm\"^2 = 800 / 10 000 = 0.08 \"m\"^2}}.",
-            "Pressure: {{P = 16 000 / 0.08 = 200 000}} Pa (200 kPa).",
+            "Total area of 4 tyres: {{4 * 200 = 800 \"cm\"^2 = 800 / (10 000) = 0.08 \"m\"^2}}.",
+            "Pressure: {{P = (16 000) / 0.08 = 200 000}} Pa (200 kPa).",
           ],
           hints: [
             "Find total weight ({{1600 * 10}}) and total area of ALL 4 tyres ({{4 * 200}} cm²).",
@@ -775,7 +775,7 @@ export const practice: TopicPractice = {
               keywords: ["higher", "greater", "sea level", "more air"],
             },
             {
-              point: "Outside collisions exceed inside collisions, producing a net / unbalanced inward force.",
+              point: "The outside air pushes in harder than the trapped air pushes out (outside collisions outweigh inside ones), giving a net / unbalanced inward force.",
               keywords: ["inward force", "unbalanced", "net force", "more frequent"],
             },
           ],
@@ -862,7 +862,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 2,
           explanation:
-            "Your lower spine acts as a pivot. Pulling the toolbox closer shrinks the perpendicular distance {{d}}, directly reducing its downward turning moment ({{M = F * d}}) that your back muscles must balance.",
+            "Your lower spine acts as a pivot. Pulling the toolbox closer shrinks the perpendicular distance {{d}}, directly reducing its turning moment ({{M = F * d}}) that your back muscles must balance.",
           hints: [
             "Treat your lower back/spine as the pivot and apply {{M = F * d}}.",
             "Compare the perpendicular distance {{d}} when holding the toolbox near your chest versus at arm's length.",

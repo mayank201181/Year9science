@@ -182,14 +182,17 @@ type ComponentKind = "ohmic" | "lamp" | "diode";
 function currentFor(kind: ComponentKind, v: number, ohmicR: number): number {
   if (kind === "ohmic") return v / ohmicR;
   if (kind === "lamp") return (v * 1.9) / (2.5 + Math.abs(v));
-  // Semiconductor diode: essentially zero below +0.7 V, steep conduction above
+  // Silicon diode: essentially zero up to +0.7 V, then almost vertical (about 3 A by +1 V)
   if (v <= 0.7) return 0;
-  return 0.095 * Math.pow(v - 0.7, 2.05);
+  return 2.9 * Math.pow((v - 0.7) / 0.3, 1.5);
 }
 
 function IVCharacteristicExplorer() {
   const [kind, setKind] = useState<ComponentKind>("ohmic");
-  const [vVal, setVVal] = useState(3);
+  const [vSet, setVVal] = useState(3);
+  // A conducting silicon diode never has much more than about 1 V across it, so its slider stops at +1 V.
+  const vMax = kind === "diode" ? 1 : 6;
+  const vVal = Math.min(vSet, vMax);
   const [ohmicR, setOhmicR] = useState(4);
 
   const plane = makePlane({ width: 420, height: 250, xMin: -6, xMax: 6, yMin: -3, yMax: 3, pad: 28 });
@@ -224,7 +227,7 @@ function IVCharacteristicExplorer() {
       tryThis={[
         "Choose Fixed Resistor and slide R from 2 Ω to 12 Ω — notice that a STEEPER straight line means LOWER resistance!",
         "Switch to Filament Lamp and slide V from 1 V up to 6 V: watch instantaneous resistance R = V ÷ I climb as the filament heats up.",
-        "Switch to Diode and compare V = −4 V (reverse bias) with V = +4 V (forward bias).",
+        "Switch to Diode and compare V = −4 V (reverse bias) with V = +0.9 V (forward bias). At what voltage does the current start to flow?",
       ]}
       caption={
         kind === "ohmic" ? (
@@ -243,7 +246,7 @@ function IVCharacteristicExplorer() {
           <span>
             A <strong>diode</strong> acts like a one-way valve: for negative voltages (reverse bias) resistance is
             immense so current stays at <strong>0 A</strong>. Above +0.7 V (forward bias), resistance plummets and
-            current surges steeply (<strong>{iVal.toFixed(2)} A</strong> at {vVal.toFixed(1)} V).
+            current surges steeply. Reading now: <strong>{iVal.toFixed(2)} A</strong> at {vVal.toFixed(1)} V.
           </span>
         )
       }
@@ -261,7 +264,7 @@ function IVCharacteristicExplorer() {
         />
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          <Slider label="Applied PD (V)" value={vVal} min={-6} max={6} step={0.5} onChange={setVVal} format={(v) => `${v > 0 ? "+" : ""}${v.toFixed(1)} V`} />
+          <Slider label="Applied PD (V)" value={vVal} min={-6} max={vMax} step={0.1} onChange={setVVal} format={(v) => `${v > 0 ? "+" : ""}${v.toFixed(1)} V`} />
           {kind === "ohmic" ? (
             <Slider label="Fixed Resistance (R)" value={ohmicR} min={2} max={12} step={1} onChange={setOhmicR} format={(v) => `${v} Ω`} />
           ) : (
@@ -336,7 +339,7 @@ export const widgets: WidgetDef[] = [
   {
     id: "iv-characteristic-explorer",
     title: "I–V Characteristic Curve & Resistance Explorer",
-    blurb: "Sweep potential difference from −6 V to +6 V on a resistor, filament lamp, and diode to see Ohm’s Law in action.",
+    blurb: "Change the potential difference across a resistor, filament lamp, and diode, in both directions, to see which of them obeys Ohm’s Law.",
     Component: IVCharacteristicExplorer,
   },
 ];

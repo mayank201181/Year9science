@@ -355,7 +355,7 @@ export const morePapers: Paper[] = [
         guideRef: "resultant-forces-newton",
         marks: 4,
         question:
-          "Two identical-sized steel spheres — one hollow (**mass 0.50 kg**) and one solid (**mass 2.0 kg**) — are dropped together from a 50 m tall tower (take {{g = 10 \"N/kg\"}}). (a) Calculate each sphere's weight. (b) Explain why both have the exact same initial acceleration at {{t = 0}}. (c) Explain why the solid sphere reaches a **higher terminal velocity** in air than the hollow sphere.",
+          "Two identical-sized steel spheres — one hollow (**mass 0.50 kg**) and one solid (**mass 2.0 kg**) — are dropped together from a 50 m tall tower (take {{g = 10 \"N/kg\"}}). (a) Calculate each sphere's weight. (b) Explain why both have the exact same initial acceleration at {{t = 0}}. (c) If they could fall much further, explain why the solid sphere would reach a **higher terminal velocity** in air than the hollow sphere.",
         hints: [
           "At {{t = 0}}, speed is zero so air resistance is zero — substitute {{W = m * g}} into {{a = F / m}}.",
           "Think about how fast each sphere must fall before upward air resistance grows large enough to balance its downward weight.",
@@ -396,7 +396,7 @@ export const morePapers: Paper[] = [
           "Both air drag AND the tyre brakes push backward together to produce that total resultant force.",
         ],
         modelAnswer:
-          "(a) Acceleration a = (12 − 42) ÷ 2.5 = −30 ÷ 2.5 = −12 m/s², giving a deceleration of 12 m/s². (b) Total backward resultant force F = m × a = 1400 × 12 = 16 800 N. (c) Because aerodynamic drag and the tyre brakes both act backward in the same direction, F_res = F_drag + F_brakes, so the tyre braking force = 16 800 − 1800 = 15 000 N.",
+          "(a) Acceleration a = (12 − 42) ÷ 2.5 = −30 ÷ 2.5 = −12 m/s², giving a deceleration of 12 m/s². (b) Total backward resultant force F = m × a = 1400 × 12 = 16 800 N. (c) Because aerodynamic drag and the tyre brakes both act backward in the same direction, {{F_\"res\" = F_\"drag\" + F_\"brakes\"}}, so the tyre braking force = 16 800 − 1800 = 15 000 N.",
         markScheme: [
           {
             point: "Deceleration calculated as (12 − 42) ÷ 2.5 = −12 m/s² (magnitude 12 m/s²).",
@@ -501,7 +501,7 @@ export const morePapers: Paper[] = [
           "Remember {{1 \"m\"^2 = 10 000 \"cm\"^2}}, so {{1 \"N/cm\"^2 = 10 000 \"Pa\"}}.",
         ],
         modelAnswer:
-          "(a) Weight W = m × g = 12 × 10 = 120 N. (b) Maximum pressure acts on the smallest face area: 10 × 5.0 = 50 cm², so P_max = 120 ÷ 50 = 2.4 N/cm². (c) Since 1 m² = 10 000 cm², multiply N/cm² by 10 000: P_max = 2.4 × 10 000 = 24 000 Pa. (d) Minimum pressure acts on the largest face area: 20 × 10 = 200 cm² = 0.020 m², so P_min = 120 ÷ 0.020 = 6000 Pa.",
+          "(a) Weight W = m × g = 12 × 10 = 120 N. (b) Maximum pressure acts on the smallest face area: 10 × 5.0 = 50 cm², so {{P_\"max\"}} = 120 ÷ 50 = 2.4 N/cm². (c) Since 1 m² = 10 000 cm², multiply N/cm² by 10 000: {{P_\"max\"}} = 2.4 × 10 000 = 24 000 Pa. (d) Minimum pressure acts on the largest face area: 20 × 10 = 200 cm² = 0.020 m², so {{P_\"min\"}} = 120 ÷ 0.020 = 6000 Pa.",
         markScheme: [
           {
             point: "Weight calculated correctly: W = 12 × 10 = 120 N.",
@@ -638,7 +638,7 @@ export const morePapers: Paper[] = [
           "Think about ruler alignment, parallax error, or pointers when measuring extension.",
         ],
         modelAnswer:
-          "(a) In parallel, each spring shares half the load (5.0 N), so each extends by e = 5.0 ÷ 50 = 0.10 m (10 cm). The effective parallel spring constant is k_eff = 10 ÷ 0.10 = 100 N/m. (b) In series, both springs carry the full 10 N tension, so each extends by 10 ÷ 50 = 0.20 m, giving a total combined extension of 0.20 + 0.20 = 0.40 m (40 cm) and an effective series spring constant of k_eff = 10 ÷ 0.40 = 25 N/m. (c) To maximise accuracy, read the vertical metre rule strictly at eye level using a horizontal pointer attached to the bottom of the spring to eliminate parallax error (and clamp the ruler strictly vertical using a set square).",
+          "(a) In parallel, each spring shares half the load (5.0 N), so each extends by e = 5.0 ÷ 50 = 0.10 m (10 cm). The effective parallel spring constant is {{k_\"eff\"}} = 10 ÷ 0.10 = 100 N/m. (b) In series, both springs carry the full 10 N tension, so each extends by 10 ÷ 50 = 0.20 m, giving a total combined extension of 0.20 + 0.20 = 0.40 m (40 cm) and an effective series spring constant of {{k_\"eff\"}} = 10 ÷ 0.40 = 25 N/m. (c) To maximise accuracy, read the vertical metre rule strictly at eye level using a horizontal pointer attached to the bottom of the spring to eliminate parallax error (and clamp the ruler strictly vertical using a set square).",
         markScheme: [
           {
             point: "Parallel: load splits to 5.0 N per spring, giving extension = 0.10 m (10 cm).",
@@ -678,7 +678,7 @@ export const morePapers: Paper[] = [
           "Connect the factor by which force shrinks to the factor by which distance moved increases.",
         ],
         modelAnswer:
-          "(a) Load moment of the stump = 900 × 0.30 = 270 Nm. By the Principle of Moments, effort force × 1.80 = 270 Nm, giving F = 270 ÷ 1.80 = 150 N. (b) Work output lifting the stump = 900 × 0.05 = 45 J. Setting work input equal to work output gives 150 × d_hand = 45 J, so the gardener's hands must push downward by d_hand = 45 ÷ 150 = 0.30 m (6 times farther than the stump rises). (c) A lever is a force multiplier because a small 150 N effort overcomes a 6× larger 900 N load, but it never multiplies energy because the effort must move 6× farther, keeping total work (F × d) conserved.",
+          "(a) Load moment of the stump = 900 × 0.30 = 270 Nm. By the Principle of Moments, effort force × 1.80 = 270 Nm, giving F = 270 ÷ 1.80 = 150 N. (b) Work output lifting the stump = 900 × 0.05 = 45 J. Setting work input equal to work output gives 150 × {{d_\"hand\"}} = 45 J, so the gardener's hands must push downward by {{d_\"hand\"}} = 45 ÷ 150 = 0.30 m (6 times farther than the stump rises). (c) A lever is a force multiplier because a small 150 N effort overcomes a 6× larger 900 N load, but it never multiplies energy because the effort must move 6× farther, keeping total work (F × d) conserved.",
         markScheme: [
           {
             point: "Calculate stump load moment = 900 × 0.30 = 270 Nm.",

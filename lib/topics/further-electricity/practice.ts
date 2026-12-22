@@ -704,7 +704,7 @@ export const practice: TopicPractice = {
             "Connect an ammeter in series and a voltmeter in parallel across the component, using a variable resistor (or variable power supply) to change the potential difference in steps and record pairs of V and I. Reverse the battery terminals to measure negative readings (switching off between readings so temperature stays constant). Plot I against V: a straight line passing through the origin confirms Ohm's Law.",
           markScheme: [
             { point: "Uses an ammeter in series and voltmeter in parallel, adjusting PD with a variable resistor or variable power supply.", keywords: ["ammeter", "voltmeter", "variable resistor", "variable power"] },
-            { point: "Reverses supply terminals for negative values OR keeps temperature constant by switching off between readings.", keywords: ["reverse", "negative", "constant temperature", "switch off", "switching off"] },
+            { point: "Describes careful data collection, any ONE of: records V and I at several settings, reverses the supply for negative values, or switches off between readings to keep the temperature constant.", keywords: ["record","several","range of","reverse","negative","constant temperature","switch off","switching off"] },
             { point: "States that a straight line through the origin on the I–V graph confirms direct proportionality / Ohm's Law.", keywords: ["straight line", "origin", "directly proportional"] },
           ],
         },
@@ -781,9 +781,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Friction transfers negatively charged electrons off the acetate strip onto the wool, leaving the strip with a net positive charge (protons do not move). When held near the tissue, the positive strip pulls electrons inside the paper slightly closer, inducing a negative charge on the near surface. Because unlike charges attract, the tissue leaps up to the strip.",
           markScheme: [
-            { point: "States that electrons transfer off the acetate strip onto the wool.", keywords: ["electrons", "electron"] },
-            { point: "Explains that losing negative electrons leaves a net positive charge (protons stay fixed).", keywords: ["losing", "lost", "off the", "leaves"] },
-            { point: "Explains induced opposite charge on the near surface of the paper and that unlike/opposite charges attract.", keywords: ["induc", "unlike charges attract", "opposite charges attract", "attracts", "attract"] },
+            { point: "Explains that electrons move off the acetate strip onto the wool, which leaves the strip positive (protons do not move).", keywords: ["electrons", "electron"] },
+            { point: "Explains that the positive strip pulls electrons in the tissue towards it, so the near side of the tissue becomes negative (an induced charge).", keywords: ["induc","near surface","near side","electrons inside"] },
+            { point: "States that unlike (opposite) charges attract, so the tissue is pulled to the strip.", keywords: ["unlike charges attract","opposite charges attract","attracts","attract"] },
           ],
         },
         {
@@ -802,7 +802,7 @@ export const practice: TopicPractice = {
             "As darkness falls and light intensity drops, the resistance of the LDR increases sharply. This raises total series resistance so the circuit current falls, which reduces the potential difference across the fixed resistor. Consequently, the LDR claims a much larger share of the 12 V supply, pushing its voltage above 8 V and triggering the relay.",
           markScheme: [
             { point: "States that lower light intensity causes the LDR's resistance to increase.", keywords: ["resistance increases", "resistance rises", "higher resistance", "increases sharply"] },
-            { point: "Explains that total resistance rises so current falls / PD across the fixed resistor drops.", keywords: ["current falls", "current decreases", "less current", "fixed resistor"] },
+            { point: "Explains that total resistance rises so current falls / PD across the fixed resistor drops (or that the LDR is now a bigger fraction of the total resistance).", keywords: ["current falls","current decreases","less current","fixed resistor","fraction of the total","proportion of the total"] },
             { point: "Concludes that the LDR takes a larger share of the 12 V supply, exceeding the 8 V switch-on threshold.", keywords: ["larger share", "bigger share", "above 8", "exceed", "triggers", "triggering"] },
           ],
         },
@@ -975,19 +975,19 @@ export const practice: TopicPractice = {
       guideRef: "series-parallel-circuits",
       marks: 4,
       strategy: "Compare extreme circuit layouts quantitatively using R_total, I_total, and P = IV",
-      question: "Three identical 12 Ω resistors are connected across a 12 V battery, first all in series and then all in parallel. Calculate the total power transferred from the battery in each layout and explain why the parallel layout drains the battery far faster.",
+      question: "Three identical 12 Ω resistors are connected across a 12 V battery, first all in series and then all in parallel. Calculate the total power transferred from the battery in each layout, compare the two powers, and explain why the parallel layout drains the battery far faster.",
       hints: [
         "Series layout: add the three resistances, find the current, then calculate {{P = I * V}}.",
         "Parallel layout: find the current in each 12 Ω branch across 12 V, sum all three currents, then calculate {{P = I_total * V}}.",
         "Compare the ratio of the two powers and explain physically in terms of pathways and voltage per resistor.",
       ],
       modelAnswer:
-        "In series, total resistance is 12 + 12 + 12 = 36 Ω, so current is 12 / 36 = 0.33 A and total power is P = 12 × (1/3) = 4 W. In parallel, each 12 Ω branch gets the full 12 V and carries 1 A, so total current is 3 A (equivalent resistance 4 Ω) and total power is P = 3 × 12 = 36 W. The parallel circuit transfers 9 times as much power (36 W vs 4 W). It drains the battery much faster because opening three separate pathways at full 12 V draws nine times as much charge per second from the cell's chemical energy store.",
+        "In series, total resistance is 12 + 12 + 12 = 36 Ω, so current is 12 / 36 = 0.33 A and total power is P = 12 × (1/3) = 4 W. In parallel, each 12 Ω branch gets the full 12 V and carries 1 A, so total current is 3 A (equivalent resistance 4 Ω) and total power is P = 3 × 12 = 36 W. The parallel circuit transfers 9 times as much power (36 W vs 4 W). It drains the battery much faster because three separate pathways at full 12 V let nine times as much charge flow each second, so energy leaves the battery's chemical store nine times as fast.",
       markScheme: [
         { point: "Calculates series resistance (36 Ω), current (1/3 A or 0.33 A), and power = 4 W.", keywords: ["36", "4 w", "4 watts", "0.33"] },
         { point: "Calculates parallel branch current (1 A), total current (3 A), and power = 36 W.", keywords: ["3 a", "36 w", "36 watts"] },
         { point: "Explicitly compares the powers (parallel is 9 times greater / 36 W vs 4 W).", keywords: ["9 times", "nine times", "much greater", "higher power"] },
-        { point: "Explains physically that every branch gets full 12 V / extra pathways draw far more current from the battery's chemical store.", keywords: ["pathway", "pathways", "full 12", "chemical", "more charge"] },
+        { point: "Explains physically that every branch gets full 12 V / extra pathways let far more current flow, so energy leaves the battery's chemical store faster.", keywords: ["pathway", "pathways", "full 12", "chemical", "more charge"] },
       ],
     },
     {

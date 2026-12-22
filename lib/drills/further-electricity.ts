@@ -28,7 +28,7 @@ export const drills: Drill[] = [
     level: 1,
     guideRef: "charge-current-pd",
     generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
-      const devices = ["lamp", "desk fan", "heating coil", "torch", "motor", "radio", "speaker", "LED strip"];
+      const devices = ["lamp", "desk fan", "heating coil", "torch", "motor", "radio", "speaker", "strip light"];
       const device = rng.pick(devices);
 
       if (tier === 1) {
@@ -409,7 +409,7 @@ export const drills: Drill[] = [
     level: 3,
     guideRef: "electrical-power-safety-static",
     generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
-      const appliances = ["kettle", "hairdryer", "toaster", "heater", "blender", "steam iron", "microwave", "air fryer"];
+      const appliances = ["kettle", "hairdryer", "toaster", "heater", "blender", "steam iron", "microwave", "rice cooker"];
       const app = rng.pick(appliances);
 
       if (tier === 1) {

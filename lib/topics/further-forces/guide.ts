@@ -44,61 +44,63 @@ Trace a skydiver stepping out of an aircraft:
 3. **First terminal velocity:** Air resistance grows until it **equals weight** (balanced forces, {{F_"res" = 0}}). Acceleration becomes **zero**, and she falls at a high **constant terminal velocity**.
 4. **Parachute opens:** Surface area jumps dramatically, so upward air resistance suddenly becomes **much larger than weight**. Resultant force points **upward**, causing rapid **deceleration** (she is still moving downward, just slowing down!).
 5. **New lower terminal velocity:** As she slows, air resistance drops until it again equals weight — balanced forces once more, giving a safe, slow landing speed.`,
-      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-stage force diagram of a falling skydiver reaching terminal velocity, opening the parachute, and reaching a lower terminal velocity">
+      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-stage force diagram of a falling skydiver, with arrow lengths to scale: weight only, terminal velocity with drag equal to weight, parachute open with drag twice the weight, and a lower terminal velocity with drag equal to weight again">
   <rect width="560" height="250" rx="12" fill="var(--surface)" />
   <text x="280" y="22" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Skydiver Force Balance &amp; Terminal Velocity (Weight = 700 N)</text>
+  <!-- Arrow scale: 700 N = 32 units, 1400 N = 64 units, in every stage -->
   <!-- Stage 1 -->
   <rect x="14" y="36" width="124" height="200" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="76" y="54" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--ink)">1. Jump Out</text>
-  <circle cx="76" cy="112" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
+  <text x="76" y="116" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Drag = 0 N</text>
+  <circle cx="76" cy="139" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
   <!-- Down arrow 700 N -->
-  <line x1="76" y1="126" x2="76" y2="178" stroke="var(--bad)" stroke-width="3.5" />
-  <polygon points="70,174 76,186 82,174" fill="var(--bad)" />
+  <line x1="76" y1="153" x2="76" y2="175" stroke="var(--bad)" stroke-width="3.5" />
+  <polygon points="70,173 76,185 82,173" fill="var(--bad)" />
   <text x="76" y="198" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">W = 700 N</text>
-  <text x="76" y="88" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Drag = 0 N</text>
-  <text x="76" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">F_res = 700 N ↓</text>
+  <text x="76" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Resultant = 700 N ↓</text>
   <text x="76" y="229" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Max acceleration</text>
   <!-- Stage 2 -->
   <rect x="149" y="36" width="124" height="200" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="211" y="54" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--good)">2. Terminal v₁</text>
   <!-- Up arrow 700 N -->
-  <line x1="211" y1="98" x2="211" y2="66" stroke="var(--good)" stroke-width="3.5" />
-  <polygon points="205,70 211,58 217,70" fill="var(--good)" />
-  <circle cx="211" cy="112" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
+  <line x1="211" y1="125" x2="211" y2="103" stroke="var(--good)" stroke-width="3.5" />
+  <polygon points="205,105 211,93 217,105" fill="var(--good)" />
+  <circle cx="211" cy="139" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
   <!-- Down arrow 700 N -->
-  <line x1="211" y1="126" x2="211" y2="178" stroke="var(--bad)" stroke-width="3.5" />
-  <polygon points="205,174 211,186 217,174" fill="var(--bad)" />
-  <text x="247" y="84" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">700 N</text>
+  <line x1="211" y1="153" x2="211" y2="175" stroke="var(--bad)" stroke-width="3.5" />
+  <polygon points="205,173 211,185 217,173" fill="var(--bad)" />
+  <text x="211" y="86" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">Drag = 700 N</text>
   <text x="211" y="198" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">W = 700 N</text>
-  <text x="211" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--good)">F_res = 0 N</text>
+  <text x="211" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--good)">Resultant = 0 N</text>
   <text x="211" y="229" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">High constant v</text>
   <!-- Stage 3 -->
   <rect x="284" y="36" width="124" height="200" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="346" y="54" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--brand)">3. Chute Opens</text>
-  <!-- Huge up arrow 1400 N -->
-  <line x1="346" y1="112" x2="346" y2="66" stroke="var(--brand)" stroke-width="4.5" />
-  <polygon points="339,71 346,57 353,71" fill="var(--brand)" />
-  <circle cx="346" cy="126" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
+  <!-- Up arrow 1400 N: twice as long as 700 N -->
+  <line x1="346" y1="125" x2="346" y2="71" stroke="var(--brand)" stroke-width="3.5" />
+  <polygon points="340,73 346,61 352,73" fill="var(--brand)" />
+  <circle cx="346" cy="139" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
   <!-- Down arrow 700 N -->
-  <line x1="346" y1="140" x2="346" y2="180" stroke="var(--bad)" stroke-width="3.5" />
-  <polygon points="340,176 346,188 352,176" fill="var(--bad)" />
-  <text x="383" y="84" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--brand)">1400 N</text>
+  <line x1="346" y1="153" x2="346" y2="175" stroke="var(--bad)" stroke-width="3.5" />
+  <polygon points="340,173 346,185 352,173" fill="var(--bad)" />
+  <text x="377" y="92" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--brand)">Drag =</text>
+  <text x="377" y="104" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--brand)">1400 N</text>
   <text x="346" y="198" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">W = 700 N</text>
-  <text x="346" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--brand)">F_res = 700 N ↑</text>
-  <text x="346" y="229" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Decelerates ↓</text>
+  <text x="346" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--brand)">Resultant = 700 N ↑</text>
+  <text x="346" y="229" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Still falling, but slowing</text>
   <!-- Stage 4 -->
   <rect x="419" y="36" width="127" height="200" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="482" y="54" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--good)">4. Terminal v₂</text>
   <!-- Up arrow 700 N -->
-  <line x1="482" y1="98" x2="482" y2="66" stroke="var(--good)" stroke-width="3.5" />
-  <polygon points="476,70 482,58 488,70" fill="var(--good)" />
-  <circle cx="482" cy="112" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
+  <line x1="482" y1="125" x2="482" y2="103" stroke="var(--good)" stroke-width="3.5" />
+  <polygon points="476,105 482,93 488,105" fill="var(--good)" />
+  <circle cx="482" cy="139" r="14" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
   <!-- Down arrow 700 N -->
-  <line x1="482" y1="126" x2="482" y2="178" stroke="var(--bad)" stroke-width="3.5" />
-  <polygon points="476,174 482,186 488,174" fill="var(--bad)" />
-  <text x="518" y="84" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">700 N</text>
+  <line x1="482" y1="153" x2="482" y2="175" stroke="var(--bad)" stroke-width="3.5" />
+  <polygon points="476,173 482,185 488,173" fill="var(--bad)" />
+  <text x="482" y="86" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">Drag = 700 N</text>
   <text x="482" y="198" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">W = 700 N</text>
-  <text x="482" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--good)">F_res = 0 N</text>
+  <text x="482" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="var(--good)">Resultant = 0 N</text>
   <text x="482" y="229" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Slow safe landing</text>
 </svg>`,
       diagramCaption: "Weight stays 700 N throughout the entire jump! Only air resistance changes with speed and parachute area — and Stage 3 decelerates downward rather than flying upward.",
@@ -132,9 +134,9 @@ Trace a skydiver stepping out of an aircraft:
           answer: "Earth weight = 720 N; Moon mass = 72 kg, Moon weight = 115.2 N",
           yourTurn: {
             question:
-              "A Mars rover has a mass of 45 kg. Calculate its weight in newtons on Mars, where {{g = 3.8 \"N/kg\"}}.",
-            answer: { type: "number", value: 171, display: "171 N" },
-            solution: "Weight = m × g = 45 × 3.8 = 171 N.",
+              "A Mars rover has a mass of 45 kg. Calculate its weight in newtons on Mars, where {{g = 3.7 \"N/kg\"}}.",
+            answer: { type: "number", value: 166.5, display: "166.5 N" },
+            solution: "Weight = m × g = 45 × 3.7 = 166.5 N.",
           },
         },
       ],
@@ -150,7 +152,7 @@ Trace a skydiver stepping out of an aircraft:
       strategies: [
         "**Free-Body Sketch First:** Draw every force as a labelled arrow before doing arithmetic — opposite arrows subtract, same-direction arrows add.",
         "**Constant Velocity Alert:** Whenever a question says 'constant speed in a straight line' or 'terminal velocity', immediately write {{F_\"res\" = 0}} (forward force = backward force).",
-        "**Check Mass vs Weight:** If a question gives **kg**, multiply by {{g}} to get newtons; if it already gives **N**, do NOT multiply by {{g}} again!",
+        "**Check Mass vs Weight:** If you need a weight and the question gives **kg**, multiply by {{g}} to get newtons; if it already gives **N**, do NOT multiply by {{g}} again! In {{F = m * a}}, keep the mass in kg.",
       ],
       thinkDeeper:
         "If you drop a hammer and a feather together inside a giant vacuum chamber on Earth (or on the airless Moon, as Apollo 15 astronaut David Scott famously did!), both hit the ground at the exact same instant even though the hammer has far greater weight. Use {{W = m * g}} and {{a = F / m}} to prove algebraically why mass cancels out in free fall without air resistance!",
@@ -199,11 +201,11 @@ Split the shape beneath the velocity–time line into neat geometric shapes:
   <line x1="48" y1="186" x2="48" y2="66" stroke="var(--ink)" stroke-width="2" />
   <text x="150" y="204" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink-2)">Time (s)</text>
   <text x="30" y="128" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink-2)" transform="rotate(-90 30 128)">Distance (m)</text>
-  <!-- Curve: constant speed (48,186)->(120,126), stationary (120,126)->(178,126), steeper constant speed (178,126)->(240,74) -->
-  <polyline points="48,186 120,126 178,126 240,74" fill="none" stroke="var(--brand)" stroke-width="3" />
-  <text x="72" y="142" font-size="9.5" font-weight="700" fill="var(--brand)">Steady</text>
-  <text x="149" y="117" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--bad)">Stationary</text>
-  <text x="220" y="115" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">Faster!</text>
+  <!-- Constant speed (48,186)->(120,150), stationary (120,150)->(178,150), then about 2.5 times steeper, so faster (178,150)->(240,74) -->
+  <polyline points="48,186 120,150 178,150 240,74" fill="none" stroke="var(--brand)" stroke-width="3" />
+  <text x="54" y="153" font-size="9.5" font-weight="700" fill="var(--brand)">Steady</text>
+  <text x="149" y="141" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--bad)">Stationary</text>
+  <text x="233" y="122" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">Faster!</text>
   <rect x="26" y="212" width="236" height="20" rx="5" fill="var(--surface)" stroke="var(--line)" />
   <text x="144" y="226" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--ink)">Gradient = Speed (m/s)</text>
 
@@ -297,7 +299,7 @@ Split the shape beneath the velocity–time line into neat geometric shapes:
         problem:
           "A 600 N person sinks knee-deep into soft snow in hiking boots, yet walks easily across the exact same snow wearing wide snowshoes. Did the snowshoes reduce the person's weight?",
         idea:
-          "No — the weight is slightly *larger* with snowshoes on! Snowshoes spread the exact same downward force over a **much larger contact area**, dramatically reducing the **pressure** ({{P = F / A}}) below the snow's crushing point.",
+          "No — the person's weight has not changed, and the snowshoes even add a little. They spread almost the same downward force over a **much larger contact area**, dramatically reducing the **pressure** ({{P = F / A}}) below the snow's crushing point.",
       },
       body: `### Pressure in Solids
 **Pressure** is the force acting per unit surface area (at right angles to the surface):
@@ -311,33 +313,37 @@ Split the shape beneath the velocity–time line into neat geometric shapes:
 **Crucial Unit Conversion:** {{1 "m"^2 = 100 "cm" * 100 "cm" = 10 000 "cm"^2}}! Dividing cm² by 100 instead of 10 000 is a classic exam trap.
 
 - **High pressure (small area):** sharp knives, pins, nails, ice skates, studs on football boots concentrate force onto a tiny area so they cut or grip easily.
-- **Low pressure (large area):** snowshoes, wide bulldozer caterpillar tracks, camel feet and thick rucksack straps spread force over a large area to prevent sinking or bruising.
+- **Low pressure (large area):** snowshoes, wide bulldozer caterpillar tracks, camel feet and wide rucksack straps spread force over a large area to prevent sinking or bruising.
 
 ### Pressure in Liquids
 Unlike a rigid solid (which pushes mainly downward), a **liquid** exerts pressure **equally in all directions** at any given depth because liquid particles are free to move and collide with every wall. Liquid pressure depends on **two** factors:
-1. **Depth:** Pressure **increases with depth** because there is a greater weight of liquid pressing down from above. (That is why hydroelectric **dam walls are built much thicker at the bottom**, and why the lowest hole in a spouting water bottle shoots farthest!)
+1. **Depth:** Pressure **increases with depth** because there is a greater weight of liquid pressing down from above. (That is why hydroelectric **dam walls are built much thicker at the bottom**, and why water squirts out fastest from the lowest hole in a bottle!)
 2. **Density of the liquid:** Denser liquids (like seawater or mercury compared with fresh water) exert greater pressure at the same depth.
-*(In upper secondary you will use {{P = rho * g * h}} — notice container shape and width do NOT affect pressure at a given depth!)*
+(In upper secondary you will use {{P = rho * g * h}} — notice container shape and width do NOT affect pressure at a given depth!)
 
 ### Pressure in Gases & Atmospheric Pressure
 - **Gas pressure** is caused by fast-moving gas particles **colliding** with the inner walls of their container, exerting tiny forces across the wall area.
 - **Higher temperature** (at fixed volume) → particles move faster → collide **more frequently and harder** → higher pressure.
 - **Smaller volume / pumping more gas in** (at fixed temperature) → more particles per unit volume → **more frequent collisions** → higher pressure.
 - **Atmospheric pressure** is caused by the weight of the air column above us (about **101 000 Pa** or **101 kPa** at sea level). As **altitude increases**, there is less air above and air density drops, so **atmospheric pressure decreases** (making ears pop on flights!).`,
-      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three-panel diagram showing solid pressure P equals F over A comparing heel vs snowshoe, liquid pressure increasing with depth in a spouting tank, and gas particles colliding with container walls">
+      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three-panel diagram: the same force on a small and a large area, water leaving three holes in a tank with the deepest jet fastest, and gas particles colliding with container walls">
   <rect width="560" height="250" rx="12" fill="var(--surface)" />
   <text x="280" y="21" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Pressure Across States of Matter: Solids, Liquids &amp; Gases</text>
   <!-- Panel 1: Solids P = F / A -->
   <rect x="14" y="34" width="170" height="204" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="99" y="53" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">1. Solids (P = F ÷ A)</text>
-  <!-- Narrow block -->
-  <rect x="50" y="76" width="22" height="58" rx="3" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="2" />
-  <line x1="61" y1="60" x2="61" y2="74" stroke="var(--bad)" stroke-width="2.5" />
+  <!-- Narrow block; both force arrows are 22 units long because the force is the same -->
+  <rect x="50" y="88" width="22" height="46" rx="3" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="2" />
+  <line x1="61" y1="64" x2="61" y2="79" stroke="var(--bad)" stroke-width="2.5" />
+  <polygon points="56,77 61,86 66,77" fill="var(--bad)" />
+  <text x="76" y="77" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">F</text>
   <text x="61" y="150" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--bad)">Small A</text>
   <text x="61" y="162" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bad)">HIGH P</text>
   <!-- Wide block -->
   <rect x="104" y="108" width="66" height="26" rx="3" fill="var(--brand-soft)" stroke="var(--good)" stroke-width="2" />
-  <line x1="137" y1="88" x2="137" y2="106" stroke="var(--good)" stroke-width="2.5" />
+  <line x1="137" y1="84" x2="137" y2="99" stroke="var(--good)" stroke-width="2.5" />
+  <polygon points="132,97 137,106 142,97" fill="var(--good)" />
+  <text x="152" y="97" text-anchor="middle" font-size="10" font-weight="800" fill="var(--good)">F</text>
   <text x="137" y="150" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--good)">Large A</text>
   <text x="137" y="162" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">LOW P</text>
   <line x1="26" y1="134" x2="174" y2="134" stroke="var(--ink)" stroke-width="2" />
@@ -348,37 +354,49 @@ Unlike a rigid solid (which pushes mainly downward), a **liquid** exerts pressur
   <!-- Panel 2: Liquids depth -->
   <rect x="195" y="34" width="170" height="204" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="280" y="53" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">2. Liquids (Depth)</text>
-  <!-- Water tank -->
-  <rect x="212" y="72" width="54" height="106" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2" />
-  <!-- 3 water jets from right wall -->
-  <path d="M 266 96 Q 286 98 292 178" fill="none" stroke="var(--brand)" stroke-width="2.2" />
-  <path d="M 266 128 Q 304 130 318 178" fill="none" stroke="var(--brand)" stroke-width="2.5" />
-  <path d="M 266 160 Q 332 162 348 178" fill="none" stroke="var(--bad)" stroke-width="3" />
-  <text x="315" y="92" font-size="9" font-weight="700" fill="var(--ink-2)">Low P</text>
-  <text x="330" y="148" font-size="9.5" font-weight="800" fill="var(--bad)">Highest P!</text>
-  <line x1="205" y1="178" x2="355" y2="178" stroke="var(--ink)" stroke-width="1.8" />
-  <text x="280" y="198" text-anchor="middle" font-size="10" fill="var(--ink)">Greater depth ⇒ more weight</text>
-  <text x="280" y="212" text-anchor="middle" font-size="10" fill="var(--ink)">above ⇒ acts in all directions.</text>
+  <!-- Water tank, surface at y=66 -->
+  <rect x="207" y="66" width="40" height="106" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2" />
+  <!-- 3 water jets, all drawn for the same short time after leaving: same drop, distance out proportional to speed (√depth) -->
+  <path d="M 247 90 Q 265.4 90 283.7 104" fill="none" stroke="var(--brand)" stroke-width="2.2" />
+  <polygon points="279.7,106.0 288.5,107.6 284.6,99.6" fill="var(--brand)" />
+  <path d="M 247 120 Q 274.6 120 302.1 134" fill="none" stroke="var(--brand)" stroke-width="2.5" />
+  <polygon points="298.5,136.7 307.5,136.7 302.1,129.5" fill="var(--brand)" />
+  <path d="M 247 150 Q 281.4 150 315.7 164" fill="none" stroke="var(--bad)" stroke-width="3" />
+  <polygon points="312.4,166.9 321.3,166.3 315.4,159.5" fill="var(--bad)" />
+  <text x="294" y="92" font-size="9.5" font-weight="700" fill="var(--ink-2)">Low P:</text>
+  <text x="294" y="103" font-size="9.5" fill="var(--ink-2)">slow jet</text>
+  <text x="324" y="151" font-size="9.5" font-weight="800" fill="var(--bad)">High P:</text>
+  <text x="324" y="162" font-size="9.5" fill="var(--bad)">fast jet</text>
+  <line x1="203" y1="172" x2="357" y2="172" stroke="var(--ink)" stroke-width="1.8" />
+  <text x="280" y="190" text-anchor="middle" font-size="10" fill="var(--ink)">Greater depth ⇒ more weight</text>
+  <text x="280" y="204" text-anchor="middle" font-size="10" fill="var(--ink)">of liquid above ⇒ higher P.</text>
+  <text x="280" y="222" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink-2)">P acts in all directions</text>
 
   <!-- Panel 3: Gas collisions -->
   <rect x="376" y="34" width="170" height="204" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="461" y="53" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">3. Gases (Collisions)</text>
   <!-- Sealed box -->
-  <rect x="404" y="74" width="114" height="96" rx="6" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+  <rect x="404" y="68" width="114" height="96" rx="6" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
   <!-- Fast gas particles with motion arrows hitting walls -->
-  <circle cx="426" cy="96" r="5" fill="var(--brand)" />
-  <line x1="421" y1="96" x2="407" y2="96" stroke="var(--bad)" stroke-width="1.8" />
-  <circle cx="494" cy="102" r="5" fill="var(--brand)" />
-  <line x1="499" y1="102" x2="514" y2="102" stroke="var(--bad)" stroke-width="1.8" />
-  <circle cx="456" cy="126" r="5" fill="var(--brand)" />
-  <line x1="456" y1="121" x2="472" y2="108" stroke="var(--ink-2)" stroke-width="1.6" />
-  <circle cx="436" cy="152" r="5" fill="var(--brand)" />
-  <line x1="436" y1="157" x2="436" y2="167" stroke="var(--bad)" stroke-width="1.8" />
-  <circle cx="486" cy="146" r="5" fill="var(--brand)" />
-  <line x1="491" y1="146" x2="514" y2="146" stroke="var(--bad)" stroke-width="1.8" />
-  <text x="461" y="190" text-anchor="middle" font-size="10" fill="var(--ink)">Particles hit container walls.</text>
-  <text x="461" y="204" text-anchor="middle" font-size="10" fill="var(--ink)">Hotter / smaller V ⇒ more</text>
-  <text x="461" y="218" text-anchor="middle" font-size="10" font-weight="700" fill="var(--bad)">frequent &amp; harder hits!</text>
+  <circle cx="429" cy="90" r="5" fill="var(--brand)" />
+  <line x1="424" y1="90" x2="412" y2="90" stroke="var(--bad)" stroke-width="1.8" />
+  <polygon points="413,86.5 406,90 413,93.5" fill="var(--bad)" />
+  <circle cx="490" cy="96" r="5" fill="var(--brand)" />
+  <line x1="495" y1="96" x2="510" y2="96" stroke="var(--bad)" stroke-width="1.8" />
+  <polygon points="509,92.5 516,96 509,99.5" fill="var(--bad)" />
+  <circle cx="456" cy="120" r="5" fill="var(--brand)" />
+  <line x1="460" y1="117" x2="471" y2="108.6" stroke="var(--ink-2)" stroke-width="1.6" />
+  <polygon points="467.8,106.4 475.4,105.2 472.2,112.2" fill="var(--ink-2)" />
+  <circle cx="436" cy="142" r="5" fill="var(--brand)" />
+  <line x1="436" y1="147" x2="436" y2="156" stroke="var(--bad)" stroke-width="1.8" />
+  <polygon points="432.5,155 436,162 439.5,155" fill="var(--bad)" />
+  <circle cx="486" cy="140" r="5" fill="var(--brand)" />
+  <line x1="491" y1="140" x2="510" y2="140" stroke="var(--bad)" stroke-width="1.8" />
+  <polygon points="509,136.5 516,140 509,143.5" fill="var(--bad)" />
+  <text x="461" y="182" text-anchor="middle" font-size="10" fill="var(--ink)">Particles hit container walls.</text>
+  <text x="461" y="197" text-anchor="middle" font-size="10" font-weight="700" fill="var(--bad)">Hotter ⇒ harder, more often</text>
+  <text x="461" y="212" text-anchor="middle" font-size="10" font-weight="700" fill="var(--bad)">Smaller volume ⇒ more often</text>
+  <text x="461" y="226" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">(at the same temperature)</text>
 </svg>`,
       diagramCaption: "Solid pressure depends on contact area (P = F/A); liquid pressure grows with depth and density; gas pressure comes from particle collisions with container walls.",
       workedExamples: [
@@ -406,7 +424,7 @@ Unlike a rigid solid (which pushes mainly downward), a **liquid** exerts pressur
           steps: [
             "Find contact area in cm²: {{A = 15 * 8 = 120 \"cm\"^2}}.",
             "(a) Pressure in N/cm²: {{P = 36 / 120 = 0.30}} N/cm².",
-            "(b) Convert area to m² by dividing by 10 000: {{A = 120 / 10 000 = 0.012 \"m\"^2}}.",
+            "(b) Convert area to m² by dividing by 10 000: {{A = 120 / (10 000) = 0.012 \"m\"^2}}.",
             "Pressure in Pa: {{P = 36 / 0.012 = 3000}} Pa (notice {{1 \"N/cm\"^2 = 10 000 \"Pa\"}}!).",
           ],
           answer: "(a) 0.30 N/cm²; (b) 3000 Pa",
@@ -422,7 +440,7 @@ Unlike a rigid solid (which pushes mainly downward), a **liquid** exerts pressur
         "**Pressure** {{P = F / A}} — measured in **pascals (Pa = N/m²)** or **N/cm²**.",
         "Remember {{1 \"m\"^2 = 10 000 \"cm\"^2}} (never divide cm² by 100!).",
         "**Liquid pressure** acts in all directions and increases with **depth** and **liquid density**.",
-        "**Gas pressure** results from particles **colliding with container walls**; heating or compressing increases collision frequency/force and raises pressure.",
+        "**Gas pressure** results from particles **colliding with container walls**; heating makes the hits harder and more frequent, while compressing at constant temperature only makes them more frequent. Both raise the pressure.",
         "**Atmospheric pressure** decreases with **altitude** because there is less weight of air above.",
       ],
       whyItWorks:
@@ -478,38 +496,41 @@ When you hang weights from a helical spring, it stretches by an **extension** {{
 - {{e}} = **extension** in **m** (or cm) — NEVER use the total stretched length!
 
 ### Elastic vs Plastic (Inelastic) Deformation
-- **Elastic deformation:** The spring obeys Hooke's Law (straight line through the origin on a force–extension graph) and **returns to its exact original length** when the force is removed.
-- **Past the limit of proportionality / elastic limit:** The graph curves (force and extension are no longer proportional), and the spring undergoes **plastic (inelastic) deformation** — it stays **permanently stretched** even after the load is taken off.`,
-      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two-panel diagram showing a balanced seesaw illustrating Principle of Moments and a Force-Extension graph illustrating Hooke's Law and the limit of proportionality">
+- **Elastic deformation:** The spring **returns to its exact original length** when the force is removed. Up to the limit of proportionality it also obeys Hooke's Law (a straight line through the origin on a force–extension graph). The two ideas are different: a rubber band is elastic, but its graph is a curve.
+- **Past the limit of proportionality,** the graph curves: force and extension are no longer proportional. Stretch the spring further, past its **elastic limit**, and it undergoes **plastic (inelastic) deformation** — it stays **permanently stretched** even after the load is taken off.`,
+      diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two-panel diagram showing a seesaw balanced on its central pivot illustrating Principle of Moments and a Force-Extension graph illustrating Hooke's Law and the limit of proportionality">
   <rect width="560" height="250" rx="12" fill="var(--surface)" />
   <text x="280" y="21" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Balanced Moments (M = F × d) &amp; Hooke's Law (F = k × e)</text>
   <!-- Left panel: Principle of Moments -->
   <rect x="14" y="34" width="260" height="204" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="144" y="53" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">Principle of Moments (Balanced)</text>
-  <!-- Pivot triangle at x=160, y=132 -->
-  <polygon points="160,132 144,162 176,162" fill="var(--ink-2)" />
-  <!-- Beam from x=36 to x=254 -->
-  <rect x="36" y="124" width="218" height="8" rx="3" fill="var(--ink)" />
-  <!-- Left force 400 N at x=52 (d = 1.8 m -> 108px) -->
-  <rect x="38" y="96" width="28" height="28" rx="4" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
-  <text x="52" y="114" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--ink)">400N</text>
-  <line x1="52" y1="132" x2="52" y2="156" stroke="var(--brand)" stroke-width="2.2" />
-  <polygon points="48,153 52,161 56,153" fill="var(--brand)" />
-  <!-- Right force 600 N at x=232 (d = 1.2 m -> 72px) -->
-  <rect x="218" y="92" width="32" height="32" rx="4" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="2" />
-  <text x="234" y="112" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--ink)">600N</text>
-  <line x1="234" y1="132" x2="234" y2="156" stroke="var(--bad)" stroke-width="2.2" />
-  <polygon points="230,153 234,161 238,153" fill="var(--bad)" />
-  <!-- Distance labels -->
-  <line x1="52" y1="82" x2="160" y2="82" stroke="var(--brand)" stroke-width="1.5" />
-  <text x="106" y="77" text-anchor="middle" font-size="10" font-weight="800" fill="var(--brand)">1.8 m (ACW)</text>
-  <line x1="160" y1="82" x2="234" y2="82" stroke="var(--bad)" stroke-width="1.5" />
-  <text x="197" y="77" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">1.2 m (CW)</text>
+  <!-- Pivot triangle at x=144, the centre of the beam; scale 60 units per metre -->
+  <polygon points="144,132 128,162 160,162" fill="var(--ink-2)" />
+  <!-- Beam from x=20 to x=268 -->
+  <rect x="20" y="124" width="248" height="8" rx="3" fill="var(--ink)" />
+  <!-- Left force 400 N at x=36 (d = 1.8 m = 108 units); weight arrow 24 units -->
+  <rect x="20" y="96" width="32" height="28" rx="4" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="2" />
+  <text x="36" y="114" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--ink)">400N</text>
+  <line x1="36" y1="132" x2="36" y2="149" stroke="var(--brand)" stroke-width="2.2" />
+  <polygon points="32,148 36,156 40,148" fill="var(--brand)" />
+  <!-- Right force 600 N at x=216 (d = 1.2 m = 72 units); weight arrow 36 units -->
+  <rect x="198" y="90" width="36" height="34" rx="4" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="2" />
+  <text x="216" y="111" text-anchor="middle" font-size="9.5" font-weight="800" fill="var(--ink)">600N</text>
+  <line x1="216" y1="132" x2="216" y2="161" stroke="var(--bad)" stroke-width="2.2" />
+  <polygon points="212,160 216,168 220,160" fill="var(--bad)" />
+  <!-- Distance labels, measured from the pivot -->
+  <line x1="36" y1="80" x2="144" y2="80" stroke="var(--brand)" stroke-width="1.5" />
+  <line x1="36" y1="76" x2="36" y2="84" stroke="var(--brand)" stroke-width="1.5" />
+  <text x="90" y="74" text-anchor="middle" font-size="10" font-weight="800" fill="var(--brand)">1.8 m (ACW)</text>
+  <line x1="144" y1="80" x2="216" y2="80" stroke="var(--bad)" stroke-width="1.5" />
+  <line x1="216" y1="76" x2="216" y2="84" stroke="var(--bad)" stroke-width="1.5" />
+  <text x="180" y="74" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">1.2 m (CW)</text>
+  <line x1="144" y1="76" x2="144" y2="122" stroke="var(--ink-2)" stroke-width="1.2" stroke-dasharray="3,2" />
   <!-- Balance check box -->
   <rect x="26" y="176" width="236" height="50" rx="6" fill="var(--surface)" stroke="var(--line)" />
-  <text x="144" y="194" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--brand)">ACW: 400 × 1.8 = 720 Nm</text>
-  <text x="144" y="210" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--bad)">CW: 600 × 1.2 = 720 Nm</text>
-  <text x="144" y="222" text-anchor="middle" font-size="9" font-weight="700" fill="var(--good)">Equal ⇒ Rotational Equilibrium!</text>
+  <text x="144" y="191" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--brand)">ACW: 400 × 1.8 = 720 Nm</text>
+  <text x="144" y="206" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--bad)">CW: 600 × 1.2 = 720 Nm</text>
+  <text x="144" y="220" text-anchor="middle" font-size="9" font-weight="700" fill="var(--good)">Equal ⇒ Rotational Equilibrium!</text>
 
   <!-- Right panel: Hooke's Law graph -->
   <rect x="286" y="34" width="260" height="204" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
@@ -521,8 +542,8 @@ When you hang weights from a helical spring, it stretches by an **extension** {{
   <text x="304" y="126" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink-2)" transform="rotate(-90 304 126)">Force F (N)</text>
   <!-- Straight proportional section from (322,186) to (442,102) -->
   <line x1="322" y1="186" x2="442" y2="102" stroke="var(--good)" stroke-width="3" />
-  <!-- Curved plastic section past limit -->
-  <path d="M 442 102 Q 486 78 520 76" fill="none" stroke="var(--bad)" stroke-width="3" stroke-dasharray="5,3" />
+  <!-- Curved section past the limit: starts at the same gradient, then flattens -->
+  <path d="M 442 102 Q 476 78 520 76" fill="none" stroke="var(--bad)" stroke-width="3" stroke-dasharray="5,3" />
   <!-- Limit of proportionality dot -->
   <circle cx="442" cy="102" r="5" fill="var(--bad)" />
   <text x="444" y="122" font-size="9.5" font-weight="800" fill="var(--bad)">Limit of</text>
@@ -669,7 +690,7 @@ When you hang weights from a helical spring, it stretches by an **extension** {{
     ],
     realWorld: [
       {
-        title: "Marina Barrage & Hydroelectric Dam Walls",
+        title: "Hydroelectric Dam Walls",
         emoji: "🌊",
         detail: "Dam walls are engineered far thicker at the base than at the crest because liquid pressure increases linearly with water depth and pushes horizontally against the wall.",
       },
@@ -691,7 +712,7 @@ When you hang weights from a helical spring, it stretches by an **extension** {{
       {
         title: "Car Suspension Coil Springs",
         emoji: "🚗",
-        detail: "Suspension springs are engineered with high spring constants ({{k}}) and wide elastic limits so they absorb pothole bumps elastically without suffering permanent plastic deformation.",
+        detail: "Suspension springs are engineered with high spring constants ({{k}}) and high elastic limits so they absorb pothole bumps elastically without suffering permanent plastic deformation.",
       },
     ],
     videos: [

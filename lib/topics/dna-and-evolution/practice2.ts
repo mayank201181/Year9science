@@ -187,7 +187,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "variation-inheritance",
         marks: 5,
-        question: "In rabbits, black fur (`B`) is dominant over white fur (`b`). A breeder buys a black rabbit of unknown genotype (`BB` or `Bb`). Describe a breeding **test cross** to identify its genotype, explain **both** possible offspring outcomes, and explain why having just **one** black baby cannot prove the parent is `BB`.",
+        question: "In rabbits, black fur (`B`) is dominant over white fur (`b`). A breeder buys a black rabbit of unknown genotype (`BB` or `Bb`). Describe a breeding **test cross** to identify its genotype, explain **both** possible offspring outcomes and what each one shows about the black parent, and explain why having just **one** black baby cannot prove the parent is `BB`.",
         hints: [
           "Ask what known genotype you must cross the unknown black rabbit with so any hidden recessive `b` allele can be revealed.",
           "Work out the Punnett squares for BOTH `BB × bb` and `Bb × bb`.",
@@ -277,12 +277,12 @@ export const morePapers: Paper[] = [
         marks: 4,
         question: "Explain how **peppered moth (*Biston betularia*)** populations shifted in Britain (a) during the 19th-century Industrial Revolution and (b) after the Clean Air Act of 1956, stating what this reversal demonstrates about evolution.",
         hints: [
-          "Mention how coal soot changed birch tree bark (killing pale lichen) and how predatory birds acted as the selection pressure.",
+          "Mention how coal pollution changed birch tree bark (killing pale lichen and coating it in soot) and how predatory birds acted as the selection pressure.",
           "Explain why clean air reversed the camouflage advantage and what that proves about whether evolution has a fixed goal.",
         ],
-        modelAnswer: "During the Industrial Revolution, coal smoke and soot killed pale lichen and blackened birch trunks. Predatory birds easily spotted and ate pale moths while pre-existing dark mutants were camouflaged, survived, reproduced, and passed on dark-wing alleles, raising dark-moth frequency. After the Clean Air Act reduced pollution and pale lichen regrew on cleaner bark, selection reversed: pale moths regained the camouflage advantage and rebounded across populations. This reversal proves natural selection has no conscious goal or fixed direction — it simply favours whichever existing alleles best suit the current environment.",
+        modelAnswer: "During the Industrial Revolution, polluting gases in coal smoke killed pale lichen and soot blackened birch trunks. Predatory birds easily spotted and ate pale moths while pre-existing dark mutants were camouflaged, survived, reproduced, and passed on dark-wing alleles, raising dark-moth frequency. After the Clean Air Act reduced pollution and pale lichen regrew on cleaner bark, selection reversed: pale moths regained the camouflage advantage and rebounded across populations. This reversal proves natural selection has no conscious goal or fixed direction — it simply favours whichever existing alleles best suit the current environment.",
         markScheme: [
-          { point: "Industrial soot killed pale lichen and darkened bark, so birds ate pale moths while camouflaged dark mutants survived and bred", keywords: ["soot", "lichen", "camouflaged", "birds"] },
+          { point: "Pollution darkened the bark with soot (and killed pale lichen), so birds ate pale moths while camouflaged dark mutants survived and bred", keywords: ["soot", "lichen", "camouflaged", "birds"] },
           { point: "Dark-wing alleles were passed to offspring and increased in frequency", keywords: ["dark-wing alleles", "frequency", "passed on"] },
           { point: "After clean air restored pale lichen, selection reversed so pale moths survived better and rebounded", keywords: ["reversed", "rebounded", "regrew", "regained"] },
           { point: "Demonstrates evolution has no fixed direction/goal and tracks the current environment", keywords: ["no conscious goal", "no fixed direction", "current environment"] },
@@ -381,7 +381,7 @@ export const morePapers: Paper[] = [
           "Find surviving counts: pale = 180 × 0.25 = 45; dark = 60 × 0.75 = 45; total survivors = 90.",
           "Compare the dark share before predation (25%) with the dark share among breeding survivors (50%).",
         ],
-        modelAnswer: "(a) Total starting snails = 180 + 60 = 240, so dark snails initially made up (60 ÷ 240) × 100% = 25%. (b) After predation, 25% of pale snails survive (180 × 0.25 = 45) and 75% of dark snails survive (60 × 0.75 = 45), giving 90 total survivors. Therefore, dark snails make up (45 ÷ 90) × 100% = 50% of all survivors. (c) Because camouflaged dark snails suffered lower predation on black slate, they survived at a far higher rate, doubling the proportion of dark-shell alleles entering the next breeding generation.",
+        modelAnswer: "(a) Total starting snails = 180 + 60 = 240, so dark snails initially made up (60 ÷ 240) × 100% = 25%. (b) After predation, 25% of pale snails survive (180 × 0.25 = 45) and 75% of dark snails survive (60 × 0.75 = 45), giving 90 total survivors. Therefore, dark snails make up (45 ÷ 90) × 100% = 50% of all survivors. (c) Because camouflaged dark snails suffered lower predation on black slate, they survived at a far higher rate, so the share of dark snails in the breeding population doubled and more dark-shell alleles were passed on.",
         markScheme: [
           { point: "Calculates starting dark percentage: (60 ÷ 240) × 100% = 25%", keywords: ["25%", "240"] },
           { point: "Calculates surviving counts correctly: 45 pale and 45 dark (90 total survivors)", keywords: ["45", "90"] },

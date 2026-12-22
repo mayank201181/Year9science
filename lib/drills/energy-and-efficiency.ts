@@ -5,23 +5,23 @@ function clean(n: number): number {
 }
 
 const DEVICES = [
-  { name: "an electric winch", startStore: "chemical store of its battery", usefulStore: "gravitational potential store of the load" },
-  { name: "a battery-powered toy car", startStore: "chemical store of its cells", usefulStore: "kinetic store of the car" },
-  { name: "an LED torch", startStore: "chemical store of its battery", usefulStore: "useful light radiation" },
-  { name: "a model drone", startStore: "chemical store of its battery", usefulStore: "gravitational potential and kinetic stores" },
-  { name: "an electric food mixer", startStore: "electrical input", usefulStore: "kinetic store of the blades" },
-  { name: "a catapult", startStore: "elastic potential store of its rubber band", usefulStore: "kinetic store of the projectile" },
-  { name: "a cordless drill", startStore: "chemical store of its battery", usefulStore: "kinetic store of the drill bit" },
-  { name: "a wind-up toy", startStore: "elastic potential store of its spring", usefulStore: "kinetic store of the toy" },
+  { name: "an electric winch", startStore: "chemical store of its battery", usefulStore: "in the gravitational potential store of the load" },
+  { name: "a battery-powered toy car", startStore: "chemical store of its cells", usefulStore: "in the kinetic store of the car" },
+  { name: "an LED torch", startStore: "chemical store of its battery", usefulStore: "as useful light radiation" },
+  { name: "a model drone", startStore: "chemical store of its battery", usefulStore: "in its gravitational potential and kinetic stores" },
+  { name: "an electric food mixer", startStore: "electrical input", usefulStore: "in the kinetic store of the blades" },
+  { name: "a catapult", startStore: "elastic potential store of its rubber band", usefulStore: "in the kinetic store of the projectile" },
+  { name: "a cordless drill", startStore: "chemical store of its battery", usefulStore: "in the kinetic store of the drill bit" },
+  { name: "a wind-up toy", startStore: "elastic potential store of its spring", usefulStore: "in the kinetic store of the toy" },
 ] as const;
 
 const INSULATION_UPGRADES = [
-  { name: "cavity wall foam", stops: "convection and conduction across the wall gap" },
-  { name: "thick fibreglass loft insulation", stops: "conduction and convection through the roof" },
-  { name: "double-glazed windows", stops: "conduction and convection across the panes" },
-  { name: "shiny aluminium foil behind a radiator", stops: "infrared radiation loss through the exterior wall" },
-  { name: "an insulated lid on a hot tank", stops: "convection and evaporation from the surface" },
-  { name: "silvered vacuum-flask walls", stops: "infrared radiation, conduction and convection" },
+  { name: "cavity wall foam", loser: "The outside walls of a house lose", stops: "convection and conduction across the wall gap" },
+  { name: "thick fibreglass loft insulation", loser: "The roof of a house loses", stops: "conduction and convection through the roof" },
+  { name: "double glazing", loser: "The windows of a house lose", stops: "conduction and convection between the panes" },
+  { name: "sheets of shiny aluminium foil", loser: "The walls behind a school's radiators lose", stops: "the infrared radiation absorbed by the walls" },
+  { name: "an insulated lid", loser: "An open tank of hot water loses", stops: "convection and evaporation from the surface" },
+  { name: "a thick foam jacket", loser: "A large hot-water cylinder loses", stops: "conduction and convection from its sides" },
 ] as const;
 
 export const drills: Drill[] = [
@@ -41,7 +41,7 @@ export const drills: Drill[] = [
         const useful = rng.int(3, Math.floor(total / 10) - 3) * 10;
         const wasted = total - useful;
         return {
-          prompt: `${dev.name[0].toUpperCase()}${dev.name.slice(1)} uses ${total} J from the ${dev.startStore}. Exactly ${useful} J ends up as ${dev.usefulStore}. How many joules are dissipated to the thermal store of the surroundings?`,
+          prompt: `${dev.name[0].toUpperCase()}${dev.name.slice(1)} uses ${total} J from the ${dev.startStore}. Exactly ${useful} J ends up ${dev.usefulStore}. How many joules are dissipated to the thermal store of the surroundings?`,
           answer: { type: "number", value: wasted, display: `${wasted} J` },
           traps: [
             {
@@ -85,7 +85,7 @@ export const drills: Drill[] = [
         const sound = rng.int(2, 15) * 10;
         const total = useful + heat + sound;
         return {
-          prompt: `During a test, ${dev.name} transfers ${useful} J usefully, dissipates ${heat} J by heating, and emits ${sound} J as unwanted sound waves. What was the total energy input in joules?`,
+          prompt: `During a test, ${dev.name === "an LED torch" ? "an electric fan" : dev.name} transfers ${useful} J usefully, dissipates ${heat} J by heating, and emits ${sound} J as unwanted sound waves. What was the total energy input in joules?`,
           answer: { type: "number", value: total, display: `${total} J` },
           traps: [
             {
@@ -106,7 +106,7 @@ export const drills: Drill[] = [
       const usefulJ = rng.int(3, Math.floor(totalJ / 100) - 3) * 100;
       const wastedJ = totalJ - usefulJ;
       return {
-        prompt: `${dev.name[0].toUpperCase()}${dev.name.slice(1)} receives ${totalKJ} kJ from the ${dev.startStore}. If ${usefulJ} J ends up as ${dev.usefulStore}, how many **joules** are dissipated to the thermal store of the surroundings?`,
+        prompt: `${dev.name[0].toUpperCase()}${dev.name.slice(1)} receives ${totalKJ} kJ from the ${dev.startStore}. If ${usefulJ} J ends up ${dev.usefulStore}, how many **joules** are dissipated to the thermal store of the surroundings?`,
         answer: { type: "number", value: wastedJ, display: `${wastedJ} J` },
         hint: "Convert kilojoules (kJ) into joules (× 1000) before subtracting.",
         solution: [
@@ -256,7 +256,7 @@ export const drills: Drill[] = [
           feedback: `${saved} W is the thermal power SAVED. Subtract it from ${before} W to find the new rate of heat loss.`,
         }] : undefined;
         return {
-          prompt: `An uninsulated surface loses ${before} W of thermal power. Adding ${upg.name} (${upg.stops}) cuts heat loss by ${red}%. What is the new rate of thermal energy loss in watts?`,
+          prompt: `${upg.loser} ${before} W of thermal power. Adding ${upg.name} (to reduce ${upg.stops}) cuts this heat loss by ${red}%. What is the new rate of thermal energy loss in watts?`,
           answer: { type: "number", value: after, display: `${after} W` },
           traps,
           hint: `If heat loss falls by ${red}%, then ${100 - red}% of the original loss remains.`,
@@ -272,7 +272,7 @@ export const drills: Drill[] = [
         const saved = Math.round((before * red) / 100);
         const after = before - saved;
         return {
-          prompt: `Installing ${upg.name} reduces a building's thermal loss from ${before} W down to ${after} W. Calculate the **percentage reduction** in thermal loss.`,
+          prompt: `${upg.loser} ${before} W of thermal power. Adding ${upg.name} cuts this to ${after} W. Calculate the **percentage reduction** in thermal loss.`,
           answer: { type: "number", value: red, display: `${red}%` },
           traps: after !== saved ? [
             {
@@ -296,7 +296,7 @@ export const drills: Drill[] = [
       const secs = mins * 60;
       const savedKJ = clean((savedW * secs) / 1000);
       return {
-        prompt: `A roof loses ${before} W of thermal power. Adding ${upg.name} reduces this heat loss by ${red3}%. How many **kilojoules (kJ)** of thermal energy are saved during ${mins} minutes?`,
+        prompt: `${upg.loser} ${before} W of thermal power. Adding ${upg.name} reduces this heat loss by ${red3}%. How many **kilojoules (kJ)** of thermal energy are saved during ${mins} minutes?`,
         answer: { type: "number", value: savedKJ, display: `${savedKJ} kJ` },
         traps: [
           {

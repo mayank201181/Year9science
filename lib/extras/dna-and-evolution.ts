@@ -1,11 +1,11 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "If you uncoiled all the DNA inside every cell of your body and laid the strands end-to-end, they would stretch to the Sun and back over 300 times — yet humans share roughly 60% of their genes with a banana!",
+  hook: "If you uncoiled all the DNA inside every cell of your body and laid the strands end-to-end, they would stretch to the Sun and back many times over — yet humans share roughly 60% of their genes with a banana!",
   didYouKnow: [
-    "Every single human cell packs about 2 metres of DNA into a nucleus only 0.006 mm wide — equivalent to stuffing 40 kilometres of ultra-fine thread inside a single tennis ball!",
+    "A typical human body cell packs about 2 metres of DNA into a nucleus only 0.006 mm wide — equivalent to stuffing 40 kilometres of ultra-fine thread inside a single tennis ball!",
     "Alfred Russel Wallace spent months collecting over 700 beetle species right in Singapore's Bukit Timah rainforest during the 1850s — observations that helped him independently discover natural selection alongside Charles Darwin.",
-    "You share ~99.9% of your DNA with every other human on Earth, ~98.8% with chimpanzees, and ~60% with bananas — powerful molecular proof that all living organisms share a common evolutionary ancestor.",
+    "You share ~99.9% of your DNA with every other human on Earth, ~98.8% with chimpanzees, and about 60% of your genes have a similar version in bananas — powerful molecular evidence that all living organisms share a common evolutionary ancestor.",
     "The Svalbard Global Seed Vault inside an Arctic mountain in Norway stays naturally chilled by permafrost and mechanical freezers at −18 °C, storing over 1.2 million backup crop samples to prevent agricultural extinction.",
     "In 1952, Rosalind Franklin used over 60 hours of X-ray exposure to capture 'Photo 51', whose crisp X-shaped diffraction cross directly revealed the geometry and helical pitch of DNA.",
   ],
@@ -16,7 +16,7 @@ export const extras: TopicExtras = {
       materials: [
         "2 ripe strawberries in a zip-lock bag",
         "100 ml water + 1 teaspoon dish soap + 1/2 teaspoon table salt",
-        "Coffee filter / tea strainer, clear glass, and ice-cold rubbing alcohol (with adult supervision)",
+        "Coffee filter / tea strainer, clear glass, and ice-cold rubbing alcohol (adult supervision needed: it is flammable and poisonous, so keep it away from flames and never taste it)",
       ],
       steps: [
         "Mash the strawberries inside the sealed bag for 2 minutes to break open cell walls mechanically.",
@@ -86,7 +86,7 @@ export const extras: TopicExtras = {
 
   <g transform="translate(396,74)">
     <rect x="0" y="0" width="144" height="90" rx="10" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.8"/>
-    <text x="72" y="24" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--brand)">Fertilised Zygote</text>
+    <text x="72" y="24" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--brand)">Zygote (fertilised egg)</text>
     <text x="72" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">23 + 23 = 46</text>
     <text x="72" y="62" text-anchor="middle" font-size="10" fill="var(--ink-2)">23 matching pairs</text>
     <text x="72" y="78" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--good)">50% XX · 50% XY</text>
@@ -145,6 +145,6 @@ export const extras: TopicExtras = {
   ],
   history: {
     title: "Photo 51: How Rosalind Franklin Unlocked the Double Helix (1952)",
-    story: "In May 1952, chemist Rosalind Franklin and her PhD student Raymond Gosling at King's College London carefully controlled the humidity around a single microscopic fibre of DNA and aimed a fine beam of X-rays through it for over 60 hours. The resulting photograph — labelled 'Photo 51' — revealed a razor-sharp black X-shaped pattern. To a trained crystallographer, that X proved DNA was a uniform helix with its sugar-phosphate backbone facing outward and its paired bases tucked inside. When Franklin's colleague Maurice Wilkins showed Photo 51 to James Watson in early 1953, Watson and Francis Crick combined her exact dimensions with Erwin Chargaff's base-ratio rules (A = T, C = G) to assemble the famous double-helix model. Franklin sadly died of cancer in 1958, four years before the 1962 Nobel Prize was awarded to Watson, Crick, and Wilkins — today she is rightly celebrated worldwide as a co-architect of the greatest discovery in modern biology.",
+    story: "In May 1952, chemist Rosalind Franklin and her PhD student Raymond Gosling at King's College London carefully controlled the humidity around a single microscopic fibre of DNA and aimed a fine beam of X-rays through it for over 60 hours. The resulting photograph — labelled 'Photo 51' — revealed a razor-sharp black X-shaped pattern. To a trained crystallographer, that X was powerful evidence that DNA is a helix. Franklin's other measurements showed that the sugar-phosphate backbone must be on the outside. When Franklin's colleague Maurice Wilkins showed Photo 51 to James Watson in early 1953, Watson and Francis Crick combined her exact dimensions with Erwin Chargaff's base-ratio rules (A = T, C = G) to assemble the famous double-helix model. Franklin sadly died of cancer in 1958, four years before the 1962 Nobel Prize was awarded to Watson, Crick, and Wilkins — today she is rightly celebrated worldwide as a co-architect of the greatest discovery in modern biology.",
   },
 };

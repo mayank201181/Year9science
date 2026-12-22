@@ -13,7 +13,7 @@ export const practice: TopicPractice = {
       question: "Name the waterproof outer layer on the top surface of a leaf that reduces water loss by evaporation.",
       answer: {
         type: "text",
-        accept: ["waxy cuticle", "cuticle", "wax cuticle"],
+        accept: ["waxy cuticle","cuticle","wax cuticle","waxy cuticle layer","cuticle layer","waxy layer","wax layer"],
         display: "waxy cuticle",
       },
       hints: [
@@ -50,7 +50,7 @@ export const practice: TopicPractice = {
       question: "In the starch test, orange-brown iodine solution turns what colour when starch is present in a leaf?",
       answer: {
         type: "text",
-        accept: ["blue-black", "blue black", "black-blue", "dark blue-black", "dark blue"],
+        accept: ["blue-black","blue black","black-blue","dark blue-black","dark blue","black","blue and black","bluish black","bluey black","blackish blue"],
         display: "blue-black",
       },
       hints: [
@@ -106,7 +106,7 @@ export const practice: TopicPractice = {
       question: "Name the plant vascular tissue made of dead, hollow, lignified tubes that transports water and mineral ions upwards from roots to leaves.",
       answer: {
         type: "text",
-        accept: ["xylem", "xylem vessels", "xylem tissue", "xylem tubes"],
+        accept: ["xylem","xylem vessels","xylem tissue","xylem tubes","xylem cells"],
         display: "xylem",
       },
       traps: [
@@ -212,7 +212,7 @@ export const practice: TopicPractice = {
           question: "Name the tissue layer in a leaf that contains large air spaces to allow rapid diffusion of carbon dioxide and oxygen.",
           answer: {
             type: "text",
-            accept: ["spongy mesophyll", "spongy layer", "spongy mesophyll layer", "spongy mesophyll tissue"],
+            accept: ["spongy mesophyll","spongy layer","spongy mesophyll layer","spongy mesophyll tissue","spongy","spongy mesophyll cells","spongy cells","spongy tissue"],
             display: "spongy mesophyll",
           },
           traps: [
@@ -256,11 +256,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "A root hair cell has a long projection that gives a large surface area to absorb water and minerals faster. It has a thin cell wall for a short diffusion distance (and many mitochondria for active transport). It contains no chloroplasts because it grows in the dark where photosynthesis cannot occur.",
-          markScheme: [
-            { point: "Long finger-like projection provides a large surface area for faster absorption", keywords: ["surface area", "projection", "extension"] },
-            { point: "Thin cell wall for short diffusion path (or many mitochondria for active transport)", keywords: ["thin", "mitochondria", "active transport", "vacuole"] },
-            { point: "No chloroplasts because soil is dark and no photosynthesis happens there", keywords: ["no chloroplast", "no chloroplasts", "lack chloroplasts", "without chloroplasts", "dark"] },
-          ],
+          markScheme: [{"point":"First adaptation with its reason, normally the long finger-like projection (large surface area for faster absorption)","keywords":["surface area","projection","extension"]},{"point":"Second, different adaptation with its reason: thin cell wall (short distance to cross), many mitochondria (energy for active transport), large vacuole of concentrated sap (water keeps entering by osmosis) or no chloroplasts (no light underground)","keywords":["thin","mitochondria","active transport","vacuole"]},{"point":"Third, different adaptation with its reason: another one from thin cell wall, many mitochondria, large vacuole or no chloroplasts","keywords":["no chloroplast","no chloroplasts","lack chloroplasts","without chloroplasts","dark"]}],
           commonError: "Writing that root hair cells contain chloroplasts or forgetting to state WHY a long hair helps (large surface area).",
         },
         {
@@ -340,7 +336,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "First, boil the leaf in water for one minute to kill cells and break membranes. Second, turn off the Bunsen burner because ethanol is flammable, then heat the leaf in ethanol in a hot water bath to dissolve and remove green chlorophyll. Third, rinse the brittle leaf in warm water to soften it. Finally, add iodine solution, which turns blue-black if starch is present.",
           markScheme: [
-            { point: "Boil leaf in water first to kill cells / break membranes / stop enzymes", keywords: ["boil", "boiling water", "membranes"] },
+            { point: "Boil the leaf in water first (the reason, to kill the cells and break membranes, is not needed for the mark)", keywords: ["boil", "boiling water", "membranes"] },
             { point: "Turn off Bunsen burner / use hot water bath because ethanol is flammable", keywords: ["flammable", "water bath", "turn off", "flame off"] },
             { point: "Ethanol dissolves / removes green chlorophyll so colour change can be seen", keywords: ["chlorophyll", "decolourise", "decolorise", "green pigment"] },
             { point: "Rinse in warm water and add iodine, which turns blue-black for starch", keywords: ["blue-black", "blue black"] },
@@ -749,12 +745,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Insect-pollinated flowers have large, bright petals and nectar to attract insects, whereas wind-pollinated flowers have small, dull petals with no nectar because wind does not need attracting. Insect-pollinated pollen is sticky or spiky to cling to insects, whereas wind-pollinated flowers release vast quantities of light, smooth pollen caught by large feathery stigmas dangling in the breeze.",
-          markScheme: [
-            { point: "Insect flowers have bright petals / scent / nectar to attract insects (wind flowers are small/dull with no nectar)", keywords: ["bright", "nectar", "scent", "attract", "dull"] },
-            { point: "Insect pollen is sticky/spiky to attach to bodies; wind pollen is light/smooth/abundant to float on air", keywords: ["sticky", "spiky", "light", "smooth", "lightweight"] },
-            { point: "Wind flowers have dangling anthers or large feathery stigmas outside to release/catch airborne pollen", keywords: ["feathery", "dangling", "hang", "outside"] },
-            { point: "Clear link between structure and how wind or insects transfer the pollen", keywords: ["catch", "cling", "airborne", "breeze", "brush"] },
-          ],
+          markScheme: [{"point":"First difference stated for both types of flower, e.g. large bright petals, scent or nectar compared with small dull petals and no nectar","keywords":["bright","nectar","scent","dull"]},{"point":"Explains how that first feature suits insects or wind, e.g. colour, scent and nectar attract insects, or wind does not need attracting","keywords":["attract"]},{"point":"Second, different difference stated for both types of flower, e.g. sticky or spiky pollen compared with light smooth pollen, anthers inside compared with dangling outside, or a small sticky stigma compared with a large feathery one","keywords":["sticky","spiky","smooth","lightweight","feathery","dangling","hang","enclosed"]},{"point":"Explains how that second feature suits insects or wind, e.g. sticky pollen clings to insects, light pollen floats on air, or feathery stigmas catch pollen from the air","keywords":["catch","caught","cling","airborne","breeze","brush","float","shake"]}],
           commonError: "Listing structures without explaining HOW each adaptation assists wind or insects.",
         },
         {
@@ -781,7 +772,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "photosynthesis-starch",
-          question: "A leaf produces 48 bubbles of O₂ in 3 minutes at low CO₂ and 72 bubbles in 3 minutes when extra CO₂ is added. What is the percentage increase in photosynthesis rate?",
+          question: "A pondweed shoot produces 48 bubbles of O₂ in 3 minutes at low CO₂ and 72 bubbles in 3 minutes when extra CO₂ is added. What is the percentage increase in photosynthesis rate?",
           answer: { type: "number", value: 50, display: "50%" },
           traps: [
             { spec: { type: "number", value: 24 }, feedback: "24 is the increase in bubbles over 3 minutes — divide the increase by the starting value (48) and multiply by 100." },
@@ -801,7 +792,7 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           guideRef: "reproduction-fieldwork",
-          question: "Describe how Year 9 students should plan and carry out a valid fieldwork investigation to test whether *Mimosa* abundance changes from under a shaded tree canopy out into an open sunny field. [4 marks]",
+          question: "Describe how Year 9 students should plan and carry out a valid fieldwork investigation to test whether *Mimosa* abundance changes from under a shaded tree canopy out into an open sunny field. Include what they should measure at each point and how to make the results reliable. [4 marks]",
           marks: 4,
           hints: [
             "Name the correct systematic sampling technique for a gradient.",
@@ -992,7 +983,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "reproduction-fieldwork",
       strategy: "Work backwards from a target population estimate",
-      question: "A rectangular forest plot is 25 m long and 16 m wide. Ecologists estimate there are exactly 7200 ferns in the plot using twenty 0.5 m × 0.5 m random quadrats. What was the mean number of ferns per quadrat?",
+      question: "A rectangular forest plot is 25 m long and 16 m wide. Ecologists estimate that there are 7200 ferns in the plot using twenty 0.5 m × 0.5 m random quadrats. What was the mean number of ferns per quadrat?",
       answer: { type: "number", value: 4.5, display: "4.5" },
       traps: [
         { spec: { type: "number", value: 18 }, feedback: "18 is the mean number of ferns per 1 m² — each quadrat is only 0.25 m², so divide 18 by 4!" },

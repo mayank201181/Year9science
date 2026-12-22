@@ -106,7 +106,7 @@ export const practice: TopicPractice = {
         "Name the thermal energy transfer mechanism in liquids and gases driven by warmer, less dense fluid rising and cooler, denser fluid sinking.",
       answer: {
         type: "text",
-        accept: ["convection", "convection current", "convection currents"],
+        accept: ["convection","convection current","convection currents","thermal convection","heat convection","natural convection","by convection","convection heat transfer","heat transfer by convection"],
         display: "convection",
       },
       solution: [
@@ -222,7 +222,7 @@ export const practice: TopicPractice = {
           keywords: ["less dense", "density decreases", "lower density"],
         },
         {
-          point: "Cooler, denser water sinks to replace it, creating a convection current throughout the water.",
+          point: "Cooler, denser water sinks to replace it, creating a convection current that heats all the water (accept: an element near the top would only heat the water at the top).",
           keywords: ["convection", "sinks", "sink"],
         },
       ],
@@ -350,7 +350,7 @@ export const practice: TopicPractice = {
             },
           ],
           solution: [
-            "Find the scale: {{640 \"J\" / 8 \"cm\" = 80 \"J per cm\"}}.",
+            "Find the scale: {{640 / 8 = 80}} J per cm.",
             "Useful output (5 cm wide) = {{5 * 80 = 400}} J.",
           ],
           hints: [
@@ -390,7 +390,7 @@ export const practice: TopicPractice = {
             "Name the mobile subatomic particles inside metals that allow metals to conduct thermal energy far faster than wood or plastic.",
           answer: {
             type: "text",
-            accept: ["delocalised electrons", "free electrons", "electrons", "delocalized electrons"],
+            accept: ["delocalised electrons","free electrons","electrons","delocalized electrons","delocalised (free) electrons","free delocalised electrons","mobile electrons","moving electrons","free moving electrons","freely moving electrons","sea of electrons","sea of delocalised electrons","conduction electrons","valence electrons"],
             display: "delocalised electrons",
           },
           solution: [
@@ -440,7 +440,7 @@ export const practice: TopicPractice = {
               keywords: ["silver", "shiny", "reflect"],
             },
             {
-              point: "Plastic lid / stopper reduces conduction and stops warm air entering by convection.",
+              point: "Plastic lid / stopper reduces conduction and/or stops warm air entering by convection.",
               keywords: ["stopper", "lid", "plastic"],
             },
           ],
@@ -642,7 +642,7 @@ export const practice: TopicPractice = {
             "Friction between brake pads and discs does **mechanical work** opposing the car's motion, shifting energy from the car's **kinetic store** into the **thermal store** of the brakes and surrounding air.",
           hints: [
             "Which energy store shrinks when a car slows down?",
-            "Touch bicycle or car brakes after hard braking — which store got larger?",
+            "After hard braking, brakes can be hot enough to burn you (never touch them) — which store got larger?",
           ],
         },
         {
@@ -766,7 +766,7 @@ export const practice: TopicPractice = {
           question:
             "A stainless-steel teaspoon and a bamboo spoon have both rested on a 22 °C kitchen bench all morning. When you pick them up, the steel feels icy cold while the bamboo feels comfortable. Explain why.",
           modelAnswer:
-            "Both spoons are at the same temperature (22 °C room temperature). However, steel is a metal with delocalised free electrons, making it a much better thermal conductor than insulating bamboo. Therefore steel conducts thermal energy away from your warmer 37 °C hand much more rapidly, which your skin senses as cold.",
+            "Both spoons are at the same temperature (22 °C room temperature). However, steel is a metal with delocalised free electrons, making it a much better thermal conductor than insulating bamboo. Therefore steel conducts thermal energy away from your warmer hand much more rapidly, which your skin senses as cold.",
           markScheme: [
             {
               point: "Both spoons are actually at the same temperature.",

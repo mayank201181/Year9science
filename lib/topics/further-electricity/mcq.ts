@@ -361,7 +361,7 @@ export const mcqPapers: Paper[] = [
           "Look for the unit linking energy (joules) and time (seconds).",
         ],
         explanation:
-          "Electrical power is the rate of energy transfer, so {{1 W = 1 J/s}} (one joule transferred per second). One coulomb per second defines 1 amp (current), and one joule per coulomb defines 1 volt (potential difference).",
+          "Electrical power is the rate of energy transfer, so 1 W = 1 J/s (one joule transferred per second). One coulomb per second defines 1 amp (current), and one joule per coulomb defines 1 volt (potential difference).",
       },
     ],
   },
@@ -577,7 +577,7 @@ export const mcqPapers: Paper[] = [
           "Select the standard fuse rating just ABOVE the normal current so it does not blow during normal use.",
         ],
         explanation:
-          "Normal current is {{I = 920 / 230 = 4}} A. A 3 A fuse would melt immediately in normal use, while 13 A is unnecessarily high; the correct rating just above 4 A is 5 A.",
+          "Normal current is {{I = 920 / 230 = 4}} A. A 3 A fuse is rated below this, so it could melt in normal use, while 13 A is unnecessarily high; the correct rating just above 4 A is 5 A.",
       },
       {
         id: "further-electricity-m2-q13",
@@ -714,7 +714,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "Recall the mains potential difference used in all UK and Singapore 3-pin plug calculations.",
-          "Mains alternating current in the UK and Singapore reverses direction 50 complete cycles every second.",
+          "Mains alternating current in the UK and Singapore goes through 50 complete cycles every second.",
         ],
         explanation:
           "Both the UK and Singapore use a 230 V AC mains supply at a frequency of 50 Hz. Values like 110 V and 60 Hz belong to North American supplies, not UK/Singapore mains.",
@@ -742,7 +742,7 @@ export const mcqPapers: Paper[] = [
           "Substitute your current in amps into {{Q = I * t}}.",
         ],
         explanation:
-          "First convert {{250 mA = 0.25}} A. Then {{Q = I * t = 0.25 * 80 = 20}} C. Multiplying without converting mA gives 20000 C.",
+          "First convert: 250 mA = 0.25 A. Then {{Q = I * t = 0.25 * 80 = 20}} C. Multiplying without converting mA gives 20000 C.",
       },
       {
         id: "further-electricity-m3-q02",
@@ -907,7 +907,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "resistance-ohms-law",
-        question: "A thermistor connected in series with a 9 V cell and an ammeter is lowered from warm water into an ice bath. What happens to the thermistor's resistance and the ammeter reading?",
+        question: "A thermistor connected in series with a 9 V battery and an ammeter is lowered from warm water into an ice bath. What happens to the thermistor's resistance and the ammeter reading?",
         options: [
           "Resistance decreases and the ammeter reading increases",
           "Resistance decreases and the ammeter reading decreases",
@@ -920,7 +920,7 @@ export const mcqPapers: Paper[] = [
           "Higher resistance at constant supply voltage means smaller current.",
         ],
         explanation:
-          "Cooling an NTC thermistor increases its resistance steeply. With a fixed 9 V cell, higher resistance means a smaller current ({{I = V / R}}), so the ammeter reading decreases.",
+          "Cooling an NTC thermistor increases its resistance steeply. With a fixed 9 V battery, higher resistance means a smaller current ({{I = V / R}}), so the ammeter reading decreases.",
       },
       {
         id: "further-electricity-m3-q12",
@@ -1140,7 +1140,7 @@ export const mcqPapers: Paper[] = [
           "Rearrange to {{V = E / Q}} and read the units of numerator and denominator.",
         ],
         explanation:
-          "Potential difference is energy transferred per unit charge ({{1 V = 1 J/C}}). One coulomb per second defines 1 amp (current), and one joule per second defines 1 watt (power)—two common mix-ups.",
+          "Potential difference is energy transferred per unit charge (1 V = 1 J/C). One coulomb per second defines 1 amp (current), and one joule per second defines 1 watt (power)—two common mix-ups.",
       },
       {
         id: "further-electricity-m4-q03",
@@ -1232,7 +1232,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "series-parallel-circuits",
-        question: "A lamp and a variable resistor are connected in series to a 9 V cell. The slider is moved so the variable resistor's resistance increases. What happens to the circuit current and the lamp's brightness?",
+        question: "A lamp and a variable resistor are connected in series to a 9 V battery. The slider is moved so the variable resistor's resistance increases. What happens to the circuit current and the lamp's brightness?",
         options: [
           "Circuit current increases and the lamp glows more brightly",
           "Circuit current stays unchanged and the lamp becomes dimmer",
@@ -1242,7 +1242,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Raising the variable resistor's value increases the total resistance of the series loop.",
-          "With fixed cell voltage (9 V), higher total resistance means smaller current everywhere in the loop.",
+          "With fixed battery voltage (9 V), higher total resistance means smaller current everywhere in the loop.",
         ],
         explanation:
           "Increasing the variable resistor raises total series resistance, so circuit current drops everywhere ({{I = V / R_total}}). Less current flows through the lamp (and it takes a smaller share of 9 V), so the lamp becomes dimmer. Thinking current stays unchanged forgets Ohm's Law.",
@@ -1335,7 +1335,7 @@ export const mcqPapers: Paper[] = [
           "Substitute current in amps and resistance in ohms into {{V = I * R}}.",
         ],
         explanation:
-          "Convert {{160 mA = 0.16}} A first. Then {{V = I * R = 0.16 * 50 = 8}} V. Forgetting to convert milliamps to amps produces the unrealistic trap answer 8000 V.",
+          "Convert first: 160 mA = 0.16 A. Then {{V = I * R = 0.16 * 50 = 8}} V. Forgetting to convert milliamps to amps produces the unrealistic trap answer 8000 V.",
       },
       {
         id: "further-electricity-m4-q14",
@@ -1425,7 +1425,7 @@ export const mcqPapers: Paper[] = [
           "Rearrange {{P = I * V}} to {{I = P / V}} and divide by 230 V.",
         ],
         explanation:
-          "Convert power first: {{1.15 kW = 1150}} W. Then {{I = P / V = 1150 / 230 = 5}} A. Dividing 1.15 by 230 without converting kilowatts to watts yields the common exam trap 0.005 A.",
+          "Convert power first: 1.15 kW = 1150 W. Then {{I = P / V = 1150 / 230 = 5}} A. Dividing 1.15 by 230 without converting kilowatts to watts yields the common exam trap 0.005 A.",
       },
       {
         id: "further-electricity-m4-q19",
@@ -1688,7 +1688,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "resistance-ohms-law",
-        question: "A smartphone auto-brightness sensor wires an LDR in series with a fixed resistor across a 5 V supply. When you step outside into bright sunlight, what happens to circuit current and the potential difference across the FIXED resistor?",
+        question: "A light-meter circuit has an LDR in series with a fixed resistor across a 5 V supply. When you carry it outside into bright sunlight, what happens to circuit current and the potential difference across the FIXED resistor?",
         options: [
           "Circuit current decreases and PD across the fixed resistor decreases",
           "Circuit current increases and PD across the fixed resistor increases",
@@ -1746,7 +1746,7 @@ export const mcqPapers: Paper[] = [
           "Convert your time from seconds into minutes (÷ 60).",
         ],
         explanation:
-          "Convert {{144 kJ = 144000}} J. Time in seconds is {{t = 144000 / 1200 = 120}} s = 2 minutes. Answering 120 minutes forgets the seconds-to-minutes conversion, while 0.12 forgets to convert kJ to J and also skips the seconds-to-minutes step.",
+          "Convert first: 144 kJ = 144 000 J. Time in seconds is {{t = 144000 / 1200 = 120}} s = 2 minutes. Answering 120 minutes forgets the seconds-to-minutes conversion, while 0.12 forgets to convert kJ to J and also skips the seconds-to-minutes step.",
       },
       {
         id: "further-electricity-m5-q17",
@@ -1786,7 +1786,7 @@ export const mcqPapers: Paper[] = [
           "Select the standard plug fuse from 3 A, 5 A, or 13 A that sits just ABOVE that current.",
         ],
         explanation:
-          "Converting power gives {{1.61 kW = 1610}} W, so normal current is {{I = 1610 / 230 = 7}} A. A 5 A fuse would melt immediately in normal use, so a 13 A fuse is required. Forgetting to convert kilowatts to watts produces the common trap 0.007 A.",
+          "Converting power gives 1.61 kW = 1610 W, so normal current is {{I = 1610 / 230 = 7}} A. A 5 A fuse is rated below this and could melt in normal use, so a 13 A fuse is required. Forgetting to convert kilowatts to watts produces the common trap 0.007 A.",
       },
       {
         id: "further-electricity-m5-q19",
@@ -1956,7 +1956,7 @@ export const mcqPapers: Paper[] = [
           "Compare one lamp ({{R}}) versus two parallel lamps ({{R / 2}}) in series with the 3 Ω resistor.",
         ],
         explanation:
-          "Removing a parallel branch closes one pathway, so the parallel section's resistance doubles (from {{R / 2}} to {{R}}). Total circuit resistance increases and current through the 3 Ω resistor decreases (the remaining lamp stays lit). Thinking removing a lamp reduces resistance reverses the parallel rule.",
+          "Removing a parallel branch takes away one pathway, so the parallel section's resistance doubles (from {{R / 2}} to {{R}}). Total circuit resistance increases and current through the 3 Ω resistor decreases (the remaining lamp stays lit). Thinking removing a lamp reduces resistance reverses the parallel rule.",
       },
       {
         id: "further-electricity-m6-q08",

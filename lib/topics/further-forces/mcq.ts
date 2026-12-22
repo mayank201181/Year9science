@@ -336,7 +336,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "moments-hookes-law",
-        question: "A steel coil spring undergoes **elastic deformation** when a 4.0 N slotted mass is hung from it. What happens immediately after the mass is removed?",
+        question: "A steel coil spring undergoes **elastic deformation** when a 4.0 N weight is hung from it. What happens immediately after the weight is removed?",
         options: [
           "It remains permanently stretched at its new longer length",
           "It shrinks permanently shorter than its original unstretched length",
@@ -510,7 +510,7 @@ export const mcqPapers: Paper[] = [
         options: ["16 000 Pa", "400 000 Pa", "200 000 Pa", "100 000 Pa"],
         answerIndex: 3,
         explanation:
-          "Total contact area of 4 feet = {{4 * 0.10 = 0.40 \"m\"^2}}. Pressure = {{40 000 / 0.40 = 100 000}} Pa (100 kPa). Choosing 400 000 Pa forgets to multiply by 4 feet!",
+          "Total contact area of 4 feet = {{4 * 0.10 = 0.40 \"m\"^2}}. Pressure = {{(40 000) / 0.40 = 100 000}} Pa (100 kPa). Choosing 400 000 Pa forgets to multiply by 4 feet!",
         hints: [
           "Count how many feet touch the ground: multiply {{0.10 \"m\"^2}} by 4 first!",
           "Divide 40 000 N by the total contact area.",
@@ -521,7 +521,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "pressure-solids-fluids",
-        question: "Why does leaving a sealed rigid aerosol can inside a hot parked car cause the gas pressure inside the can to rise dangerously?",
+        question: "Why does leaving a sealed rigid aerosol can (with only gas left inside) in a hot parked car cause the gas pressure inside the can to rise dangerously?",
         options: [
           "Gas particles move faster and collide more frequently and harder with the walls",
           "Heating creates extra gas molecules inside the sealed metal container",
@@ -553,7 +553,7 @@ export const mcqPapers: Paper[] = [
           "Atmospheric pressure comes from the weight of the air column overhead. At higher altitude there is **less air above** and lower air density, so fewer collisions occur per second and atmospheric pressure **decreases**.",
         hints: [
           "What causes atmospheric pressure in the first place?",
-          "Is there more air above you at sea level or on a 8848 m mountain summit?",
+          "Is there more air above you at sea level or on an 8849 m mountain summit?",
         ],
       },
       {
@@ -1257,7 +1257,7 @@ export const mcqPapers: Paper[] = [
         options: ["4.5 m²", "0.045 m²", "0.45 m²", "0.0045 m²"],
         answerIndex: 1,
         explanation:
-          "Because {{1 \"m\"^2 = 100 \"cm\" * 100 \"cm\" = 10 000 \"cm\"^2}}, divide by 10 000: {{450 / 10 000 = 0.045 \"m\"^2}}. Choosing 4.5 m² falls into the classic exam trap of dividing cm² by 100 instead of 10 000!",
+          "Because {{1 \"m\"^2 = 100 \"cm\" * 100 \"cm\" = 10 000 \"cm\"^2}}, divide by 10 000: {{450 / (10 000) = 0.045 \"m\"^2}}. Choosing 4.5 m² falls into the classic exam trap of dividing cm² by 100 instead of 10 000!",
         hints: [
           "Remember {{1 \"m\"^2 = 10 000 \"cm\"^2}} — shift the decimal point 4 places to the left.",
         ],
@@ -1271,7 +1271,7 @@ export const mcqPapers: Paper[] = [
         options: ["2.5 m²", "0.25 m²", "0.40 m²", "4.0 m²"],
         answerIndex: 2,
         explanation:
-          "Rearranging {{P = F / A}} for area gives {{A = F / P = 24 000 / 60 000 = 0.40 \"m\"^2}}. Picking 2.5 m² divides pressure by force upside down instead of dividing force by pressure!",
+          "Rearranging {{P = F / A}} for area gives {{A = F / P = (24 000) / (60 000) = 0.40 \"m\"^2}}. Picking 2.5 m² divides pressure by force upside down instead of dividing force by pressure!",
         hints: [
           "Rearrange {{P = F / A}} to make area {{A}} the subject.",
           "Divide 24 000 N by 60 000 Pa.",
@@ -1342,7 +1342,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "moments-hookes-law",
-        question: "Why is a door handle always fixed near the outer edge of a door, as far from the **hinges** as possible?",
+        question: "Why is a door handle usually fixed near the outer edge of a door, as far from the **hinges** as possible?",
         options: [
           "It shortens the perpendicular distance so a smaller turning moment is needed",
           "A larger distance from the hinges produces the needed moment with less force",
@@ -1615,7 +1615,7 @@ export const mcqPapers: Paper[] = [
         options: ["120 000 Pa", "480 000 Pa", "1200 Pa", "12 Pa"],
         answerIndex: 0,
         explanation:
-          "Total contact area of 4 legs = {{4 * 25 = 100 \"cm\"^2 = 100 / 10 000 = 0.01 \"m\"^2}}. Pressure = {{1200 / 0.01 = 120 000}} Pa. Picking 480 000 Pa forgets to multiply by 4 legs, while 1200 Pa divides 100 cm² by 100 instead of 10 000!",
+          "Total contact area of 4 legs = {{4 * 25 = 100 \"cm\"^2 = 100 / (10 000) = 0.01 \"m\"^2}}. Pressure = {{1200 / 0.01 = 120 000}} Pa. Picking 480 000 Pa forgets to multiply by 4 legs, while 1200 Pa divides 100 cm² by 100 instead of 10 000!",
         hints: [
           "Multiply {{25 \"cm\"^2}} by all 4 legs first to find total contact area.",
           "Convert cm² to m² by dividing by 10 000, then calculate {{P = F / A}}.",
@@ -1650,9 +1650,9 @@ export const mcqPapers: Paper[] = [
         options: ["1200 N", "60 N", "300 N", "1 080 000 N"],
         answerIndex: 2,
         explanation:
-          "Fluid pressure needed at the large piston = {{18 000 / 900 = 20 \"N/cm\"^2}}. Because incompressible oil transmits pressure equally, input force = {{P * A_1 = 20 * 15 = 300}} N. Dividing 18 000 directly by 15 gives 1200 N, skipping the large piston area completely!",
+          "Fluid pressure needed at the large piston = {{(18 000) / 900 = 20 \"N/cm\"^2}}. Because incompressible oil transmits pressure equally, input force = {{P * A_1 = 20 * 15 = 300}} N. Dividing 18 000 directly by 15 gives 1200 N, skipping the large piston area completely!",
         hints: [
-          "Calculate the oil pressure at the output piston first: {{P = 18 000 / 900}} N/cm².",
+          "Calculate the oil pressure at the output piston first: {{P = (18 000) / 900}} N/cm².",
           "Multiply that exact pressure by the small piston's area ({{15 \"cm\"^2}}).",
         ],
       },
@@ -1700,7 +1700,7 @@ export const mcqPapers: Paper[] = [
         options: ["3.2 m", "51.2 m", "12.5 m", "5.0 m"],
         answerIndex: 3,
         explanation:
-          "Front moment = {{25 000 * 16 = 400 000}} Nm. By the Principle of Moments, {{80 000 * d = 400 000}}, giving {{d = 400 000 / 80 000 = 5.0}} m. Picking 51.2 m multiplies 16 m by {{80 000 / 25 000}} backwards — a heavier counterweight needs a SHORTER distance from the mast!",
+          "Front moment = {{25 000 * 16 = 400 000}} Nm. By the Principle of Moments, {{80 000 * d = 400 000}}, giving {{d = (400 000) / (80 000) = 5.0}} m. Picking 51.2 m multiplies 16 m by {{(80 000) / (25 000)}} backwards — a heavier counterweight needs a SHORTER distance from the mast!",
         hints: [
           "Calculate the load's turning moment first: {{25 000 * 16}}.",
           "Divide that moment by the 80 000 N counterweight.",
@@ -2001,7 +2001,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "pressure-solids-fluids",
-        question: "Cooking oil has a density of **800 kg/m³**, while concentrated brine has a density of **1200 kg/m³**. At what depth in **oil** does the liquid pressure equal the liquid pressure at **6.0 m** depth in **brine**?",
+        question: "Kerosene (a light oil) has a density of **800 kg/m³**, while concentrated brine has a density of **1200 kg/m³**. At what depth in **oil** does the liquid pressure equal the liquid pressure at **6.0 m** depth in **brine**?",
         options: ["4.0 m", "6.0 m", "12.0 m", "9.0 m"],
         answerIndex: 3,
         explanation:

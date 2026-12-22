@@ -58,21 +58,21 @@ export const extras: TopicExtras = {
   <text x="26" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink-2)" transform="rotate(-90 26 124)">Downward Velocity (m/s)</text>
   <!-- Horizontal reference lines for v1 and v2 -->
   <line x1="60" y1="68" x2="310" y2="68" stroke="var(--line)" stroke-width="1.2" stroke-dasharray="4,3" />
-  <line x1="60" y1="168" x2="500" y2="168" stroke="var(--line)" stroke-width="1.2" stroke-dasharray="4,3" />
+  <line x1="60" y1="189" x2="500" y2="189" stroke="var(--line)" stroke-width="1.2" stroke-dasharray="4,3" />
   <text x="54" y="72" text-anchor="end" font-size="10" font-weight="700" fill="var(--bad)">55</text>
-  <text x="54" y="172" text-anchor="end" font-size="10" font-weight="700" fill="var(--good)">6</text>
-  <!-- Curve: (60,204) curves smoothly up to (190,68), flat to (290,68), drops steeply to (355,168), flat to (475,168), drops to ground (490,204) -->
-  <path d="M 60 204 Q 100 72 190 68 L 290 68 Q 312 162 355 168 L 475 168 L 488 204" fill="none" stroke="var(--brand)" stroke-width="3.2" stroke-linejoin="round" />
+  <text x="54" y="193" text-anchor="end" font-size="10" font-weight="700" fill="var(--good)">6</text>
+  <!-- Scale: 136 units = 55 m/s, so 6 m/s is 15 units up (y=189). Curves up to (190,68), flat to (290,68), drops steeply to (355,189), flat to (475,189), lands (479,204) -->
+  <path d="M 60 204 Q 100 72 190 68 L 290 68 Q 308 184 355 189 L 475 189 L 479 204" fill="none" stroke="var(--brand)" stroke-width="3.2" stroke-linejoin="round" />
   <!-- Callout dots -->
   <circle cx="290" cy="68" r="5" fill="var(--bad)" />
-  <text x="108" y="114" font-size="10" font-weight="700" fill="var(--ink)">Gradient falls</text>
-  <text x="108" y="127" font-size="9.5" fill="var(--ink-2)">as drag grows</text>
+  <text x="124" y="114" font-size="10" font-weight="700" fill="var(--ink)">Gradient falls</text>
+  <text x="124" y="127" font-size="9.5" fill="var(--ink-2)">as drag grows</text>
   <text x="240" y="56" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--bad)">1st Terminal v (Drag = W)</text>
   <text x="348" y="96" font-size="10.5" font-weight="800" fill="var(--brand)">Parachute opens!</text>
   <text x="348" y="110" font-size="9.5" fill="var(--ink-2)">Drag &gt; W ⇒ rapid decel.</text>
   <line x1="296" y1="73" x2="344" y2="92" stroke="var(--brand)" stroke-width="1.3" />
-  <text x="415" y="156" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--good)">2nd Terminal v (Safe!)</text>
-  <text x="498" y="198" font-size="9.5" font-weight="700" fill="var(--ink-2)">Lands</text>
+  <text x="415" y="179" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--good)">2nd Terminal v (Safe!)</text>
+  <text x="488" y="200" font-size="9.5" font-weight="700" fill="var(--ink-2)">Lands</text>
 </svg>`,
       caption: "Notice BOTH terminal velocities appear as flat horizontal sections (acceleration = 0, forces balanced), and velocity stays positive (downward) throughout!",
     },
@@ -98,17 +98,17 @@ export const extras: TopicExtras = {
   <text x="385" y="38" text-anchor="middle" font-size="12" font-weight="800" fill="var(--good)">F₂ = 480 N (12× Force!)</text>
   <text x="496" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">A₂ = 60 cm²</text>
   <!-- Pressure label inside oil -->
-  <text x="242" y="190" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--brand)">Incompressible Oil: P = 40 ÷ 5 = 8 N/cm² everywhere!</text>
+  <text x="280" y="190" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--brand)">Incompressible Oil: P = 40 ÷ 5 = 8 N/cm² everywhere!</text>
   <!-- Footer -->
   <rect x="75" y="216" width="410" height="24" rx="6" fill="var(--surface-2)" stroke="var(--line)" />
   <text x="280" y="232" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--ink)">Same Pressure P = F₁/A₁ = F₂/A₂   ⇒   F₂ = 8 × 60 = 480 N</text>
 </svg>`,
-      caption: "Car brakes and workshop jacks rely on liquids being virtually incompressible, transmitting the exact same pressure P to a much wider piston to multiply force.",
+      caption: "Car brakes and workshop jacks rely on liquids being virtually incompressible, transmitting the exact same pressure P to a much wider piston to multiply force. (Arrows and pistons are not drawn to scale.)",
     },
   ],
   history: {
     title: "Robert Hooke's Secret Latin Anagram",
     story:
-      "In 1676, brilliant English physicist and architect Robert Hooke discovered the linear law connecting a spring's stretching force to its extension — a breakthrough essential for designing accurate pocket watches that helped sailors navigate across oceans! Worried that rivals (including Isaac Newton!) might steal his discovery before he published a full book, Hooke hid his law at the end of a paper as a cryptic 14-letter Latin anagram: **ceiiinosssttuv**. Two years later, in 1678, he finally revealed the unscrambled Latin sentence: *'Ut tensio, sic vis'* — literally **'As the extension, so the force'** — better known to every Year 9 physicist today as **Hooke's Law ({{F = k * e}})**.",
+      "Around 1660, brilliant English physicist and architect Robert Hooke discovered the linear law connecting a spring's stretching force to its extension — a breakthrough essential for designing accurate pocket watches that helped sailors navigate across oceans! In 1676, worried that rivals (above all Christiaan Huygens, who was also making watches controlled by springs) might steal his discovery before he published a full book, Hooke hid his law at the end of a paper as a cryptic 14-letter Latin anagram: **ceiiinosssttuv**. Two years later, in 1678, he finally revealed the unscrambled Latin sentence: *'Ut tensio, sic vis'* — literally **'As the extension, so the force'** — better known to every Year 9 physicist today as **Hooke's Law ({{F = k * e}})**.",
   },
 };

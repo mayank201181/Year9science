@@ -104,7 +104,7 @@ function VelocityTimeStudio() {
             <text x="270" y="224" textAnchor="middle" fontSize="11" fontWeight="700" fill="var(--ink-2)">
               Time (s)
             </text>
-            <text x="12" y="115" textAnchor="middle" fontSize="11" fontWeight="700" fill="var(--ink-2)" transform="rotate(-90 12 115)">
+            <text x="8" y="115" textAnchor="middle" fontSize="11" fontWeight="700" fill="var(--ink-2)" transform="rotate(-90 8 115)">
               Velocity (m/s)
             </text>
           </svg>
@@ -112,7 +112,7 @@ function VelocityTimeStudio() {
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 min-w-0">
           <Readout label="Accel. (a₁)" value={`${accel} m/s²`} tone="brand" />
-          <Readout label="Decel. (a₃)" value={`−${decel} m/s²`} tone="bad" />
+          <Readout label="Braking accel. (a₃)" value={`−${decel} m/s²`} tone="bad" />
           <Readout label="Distance (Area)" value={`${totalDist} m`} tone="good" />
           <Readout label="Avg. Speed" value={`${avgSpeed} m/s`} tone="ink" />
         </div>
@@ -132,8 +132,8 @@ function MomentsSeesawLab() {
   const diff = +(mCW - mACW).toFixed(1);
   const balanced = Math.abs(diff) < 0.05;
 
-  // Smooth tilt angle proportional to net moment, clamped to [-15, 15] deg
-  const angleDeg = balanced ? 0 : Math.max(-15, Math.min(15, (diff / 600) * 15));
+  // Smooth tilt angle proportional to net moment, clamped to [-11.5, 11.5] deg so the low end stops at the floor
+  const angleDeg = balanced ? 0 : Math.max(-11.5, Math.min(11.5, (diff / 600) * 11.5));
 
   // Beam coordinates relative to pivot (280, 148); 3.0 m spans 210 px (70 px per metre)
   const pxPerM = 70;

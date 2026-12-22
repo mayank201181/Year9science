@@ -17,7 +17,7 @@ export const guide: TopicGuide = {
       heading: "Plant Organs, Leaf Cross-Section & Specialised Cells",
       discovery: {
         problem:
-          "Hold a fresh green leaf up to the light. The top side is usually darker green and shiny, while the underside looks paler and duller. Why would a plant invest more green pigment near the top, coat the top in wax, and hide most of its tiny breathing pores underneath?",
+          "Hold a fresh green leaf up to the light. The top side is usually darker green and shiny, while the underside looks paler and duller. Why would a plant invest more green pigment near the top, coat the top in wax, and hide most of its tiny gas-exchange pores underneath?",
         idea:
           "Sunlight hits the upper surface first, so packing chloroplast-rich cells right under a transparent, waterproof upper skin traps maximum light while blocking water loss. Placing most pores (stomata) on the cooler, shaded underside lets carbon dioxide diffuse in without baking the leaf dry.",
       },
@@ -41,66 +41,8 @@ export const guide: TopicGuide = {
         "2. **Guard cells** — curved pairs of cells around each pore (**stoma**, plural **stomata**). They have unevenly thickened inner cell walls: when water enters and they become **turgid** (swollen), they bow apart and **open** the stoma; when water leaves and they become **flaccid** (limp), they straighten and **close** the stoma to conserve water.\n" +
         "3. **Root hair cell** — epidermal cell near the root tip with a long, finger-like projection. This gives a **huge surface area** for absorbing water (by **osmosis**) and mineral ions (by **active transport**). It has a thin cell wall for a short diffusion path, many mitochondria for active transport, and **NO chloroplasts** because roots grow underground in the dark where photosynthesis is impossible.",
       diagram:
-        '<svg viewBox="0 0 560 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a leaf showing waxy cuticle, upper epidermis, palisade mesophyll, vascular bundle, spongy mesophyll, lower epidermis, guard cells and stoma">' +
-        '<rect x="0" y="0" width="560" height="270" rx="12" fill="var(--surface)" />' +
-        '<text x="20" y="22" font-size="13" font-weight="700" fill="var(--ink)">Leaf Cross-Section (Top to Bottom)</text>' +
-        '<rect x="24" y="36" width="320" height="10" rx="4" fill="var(--brand)" opacity="0.35" stroke="var(--brand)" stroke-width="1.2" />' +
-        '<g fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2">' +
-        '<rect x="24" y="46" width="64" height="22" /><rect x="88" y="46" width="64" height="22" />' +
-        '<rect x="152" y="46" width="64" height="22" /><rect x="216" y="46" width="64" height="22" /><rect x="280" y="46" width="64" height="22" />' +
-        '</g>' +
-        '<g fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.3">' +
-        '<rect x="28" y="70" width="34" height="58" rx="6" /><rect x="66" y="70" width="34" height="58" rx="6" />' +
-        '<rect x="104" y="70" width="34" height="58" rx="6" /><rect x="142" y="70" width="34" height="58" rx="6" />' +
-        '<rect x="180" y="70" width="34" height="58" rx="6" /><rect x="218" y="70" width="34" height="58" rx="6" />' +
-        '<rect x="256" y="70" width="34" height="58" rx="6" /><rect x="294" y="70" width="44" height="58" rx="6" />' +
-        '</g>' +
-        '<g fill="var(--good)">' +
-        '<circle cx="38" cy="84" r="3" /><circle cx="52" cy="94" r="3" /><circle cx="40" cy="112" r="3" />' +
-        '<circle cx="76" cy="86" r="3" /><circle cx="90" cy="102" r="3" /><circle cx="78" cy="116" r="3" />' +
-        '<circle cx="114" cy="82" r="3" /><circle cx="128" cy="98" r="3" /><circle cx="116" cy="115" r="3" />' +
-        '<circle cx="152" cy="86" r="3" /><circle cx="166" cy="104" r="3" /><circle cx="154" cy="116" r="3" />' +
-        '<circle cx="192" cy="84" r="3" /><circle cx="204" cy="100" r="3" /><circle cx="192" cy="114" r="3" />' +
-        '<circle cx="230" cy="86" r="3" /><circle cx="242" cy="104" r="3" /><circle cx="230" cy="116" r="3" />' +
-        '<circle cx="268" cy="84" r="3" /><circle cx="280" cy="102" r="3" /><circle cx="268" cy="115" r="3" />' +
-        '<circle cx="308" cy="86" r="3" /><circle cx="324" cy="102" r="3" /><circle cx="310" cy="116" r="3" />' +
-        '</g>' +
-        '<rect x="24" y="130" width="320" height="72" fill="var(--surface)" stroke="var(--line)" stroke-dasharray="3 3" />' +
-        '<g fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.2">' +
-        '<circle cx="54" cy="152" r="16" /><circle cx="100" cy="176" r="17" /><circle cx="150" cy="154" r="15" />' +
-        '<circle cx="282" cy="154" r="16" /><circle cx="318" cy="180" r="15" />' +
-        '</g>' +
-        '<circle cx="216" cy="166" r="27" fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="1.5" />' +
-        '<path d="M192 166 A24 24 0 0 1 240 166 Z" fill="var(--bad)" opacity="0.28" stroke="var(--bad)" stroke-width="1.2" />' +
-        '<path d="M192 166 A24 24 0 0 0 240 166 Z" fill="var(--good)" opacity="0.28" stroke="var(--good)" stroke-width="1.2" />' +
-        '<text x="216" y="159" font-size="9" font-weight="700" text-anchor="middle" fill="var(--ink)">Xylem</text>' +
-        '<text x="216" y="179" font-size="9" font-weight="700" text-anchor="middle" fill="var(--ink)">Phloem</text>' +
-        '<text x="150" y="190" font-size="10" fill="var(--ink-2)" text-anchor="middle">Air space</text>' +
-        '<g fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2">' +
-        '<rect x="24" y="202" width="110" height="20" /><rect x="198" y="202" width="146" height="20" />' +
-        '</g>' +
-        '<ellipse cx="146" cy="212" rx="12" ry="9" fill="var(--good)" opacity="0.55" stroke="var(--good)" stroke-width="1.4" />' +
-        '<ellipse cx="186" cy="212" rx="12" ry="9" fill="var(--good)" opacity="0.55" stroke="var(--good)" stroke-width="1.4" />' +
-        '<path d="M166 248 L166 220" stroke="var(--brand)" stroke-width="2" />' +
-        '<polygon points="166,216 162,223 170,223" fill="var(--brand)" />' +
-        '<text x="166" y="261" font-size="10" font-weight="700" text-anchor="middle" fill="var(--brand)">CO₂ in · O₂ &amp; H₂O out (Stoma)</text>' +
-        '<g stroke="var(--ink-2)" stroke-width="1">' +
-        '<line x1="344" y1="41" x2="372" y2="41" /><line x1="344" y1="57" x2="372" y2="57" />' +
-        '<line x1="344" y1="98" x2="372" y2="98" /><line x1="243" y1="166" x2="372" y2="146" />' +
-        '<line x1="333" y1="180" x2="372" y2="180" /><line x1="344" y1="212" x2="372" y2="212" />' +
-        '<line x1="196" y1="220" x2="372" y2="236" />' +
-        '</g>' +
-        '<g font-size="11" fill="var(--ink)" font-weight="600">' +
-        '<text x="378" y="45">Waxy cuticle (waterproof)</text>' +
-        '<text x="378" y="61">Upper epidermis (transparent)</text>' +
-        '<text x="378" y="102">Palisade mesophyll (chloroplasts)</text>' +
-        '<text x="378" y="150">Vascular bundle (vein)</text>' +
-        '<text x="378" y="184">Spongy mesophyll &amp; air spaces</text>' +
-        '<text x="378" y="216">Lower epidermis</text>' +
-        '<text x="378" y="240">Guard cells &amp; stoma</text>' +
-        '</g>' +
-        '</svg>',
-      diagramCaption: "Every layer in a leaf cross-section is positioned to maximise light capture and gas diffusion while reducing evaporation.",
+        '<svg viewBox="0 0 560 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a leaf from top to bottom: waxy cuticle, upper epidermis, palisade mesophyll cells packed with chloroplasts, spongy mesophyll cells with fewer chloroplasts and air spaces, a vascular bundle with xylem above phloem, and the lower epidermis with two guard cells around a stoma. Carbon dioxide goes in through the stoma; oxygen and water vapour go out."><rect x="0" y="0" width="560" height="278" rx="12" fill="var(--surface)" /><text x="20" y="22" font-size="13" font-weight="700" fill="var(--ink)">Leaf Cross-Section (Top to Bottom)</text><rect x="24" y="36" width="320" height="10" rx="4" fill="var(--brand)" opacity="0.35" stroke="var(--brand)" stroke-width="1.2" /><g fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="0.8"><rect x="24" y="46" width="64" height="22" /><rect x="88" y="46" width="64" height="22" /><rect x="152" y="46" width="64" height="22" /><rect x="216" y="46" width="64" height="22" /><rect x="280" y="46" width="64" height="22" /></g><g fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.3"><rect x="26" y="70" width="36" height="58" rx="6" /><rect x="66" y="70" width="36" height="58" rx="6" /><rect x="106" y="70" width="36" height="58" rx="6" /><rect x="146" y="70" width="36" height="58" rx="6" /><rect x="186" y="70" width="36" height="58" rx="6" /><rect x="226" y="70" width="36" height="58" rx="6" /><rect x="266" y="70" width="36" height="58" rx="6" /><rect x="306" y="70" width="36" height="58" rx="6" /></g><g fill="var(--surface)" stroke="var(--brand)" stroke-width="0.6"><rect x="37" y="82" width="14" height="34" rx="6" /><rect x="77" y="82" width="14" height="34" rx="6" /><rect x="117" y="82" width="14" height="34" rx="6" /><rect x="157" y="82" width="14" height="34" rx="6" /><rect x="197" y="82" width="14" height="34" rx="6" /><rect x="237" y="82" width="14" height="34" rx="6" /><rect x="277" y="82" width="14" height="34" rx="6" /><rect x="317" y="82" width="14" height="34" rx="6" /></g><g fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.2"><circle cx="41" cy="148" r="14" /><circle cx="68" cy="157" r="14" /><circle cx="95" cy="148" r="14" /><circle cx="122" cy="157" r="14" /><circle cx="149" cy="148" r="14" /><circle cx="44" cy="185" r="14" /><circle cx="72" cy="185.5" r="14" /><circle cx="100" cy="185" r="14" /><circle cx="262" cy="146" r="12" /><circle cx="286" cy="146" r="12" /><circle cx="310" cy="146" r="12" /><circle cx="332" cy="146" r="10" /><circle cx="258" cy="186" r="13" /><circle cx="284" cy="186" r="13" /><circle cx="310" cy="186" r="13" /></g><g fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="0.8"><rect x="24" y="202" width="53" height="20" /><rect x="77" y="202" width="53" height="20" /><rect x="202" y="202" width="48" height="20" /><rect x="250" y="202" width="47" height="20" /><rect x="297" y="202" width="47" height="20" /></g><g fill="var(--good)" fill-opacity="0.4" stroke="var(--good)" stroke-width="1.4"><ellipse cx="142" cy="212" rx="12" ry="10" /><ellipse cx="190" cy="212" rx="12" ry="10" /></g><g fill="var(--good)"><circle cx="31.8" cy="78" r="2.6" /><circle cx="56.2" cy="78" r="2.6" /><circle cx="31.8" cy="89" r="2.6" /><circle cx="56.2" cy="89" r="2.6" /><circle cx="31.8" cy="100" r="2.6" /><circle cx="56.2" cy="100" r="2.6" /><circle cx="31.8" cy="111" r="2.6" /><circle cx="56.2" cy="111" r="2.6" /><circle cx="31.8" cy="121" r="2.6" /><circle cx="56.2" cy="121" r="2.6" /><circle cx="44" cy="75.5" r="2.6" /><circle cx="44" cy="122.5" r="2.6" /><circle cx="71.8" cy="78" r="2.6" /><circle cx="96.2" cy="78" r="2.6" /><circle cx="71.8" cy="89" r="2.6" /><circle cx="96.2" cy="89" r="2.6" /><circle cx="71.8" cy="100" r="2.6" /><circle cx="96.2" cy="100" r="2.6" /><circle cx="71.8" cy="111" r="2.6" /><circle cx="96.2" cy="111" r="2.6" /><circle cx="71.8" cy="121" r="2.6" /><circle cx="96.2" cy="121" r="2.6" /><circle cx="84" cy="75.5" r="2.6" /><circle cx="84" cy="122.5" r="2.6" /><circle cx="111.8" cy="78" r="2.6" /><circle cx="136.2" cy="78" r="2.6" /><circle cx="111.8" cy="89" r="2.6" /><circle cx="136.2" cy="89" r="2.6" /><circle cx="111.8" cy="100" r="2.6" /><circle cx="136.2" cy="100" r="2.6" /><circle cx="111.8" cy="111" r="2.6" /><circle cx="136.2" cy="111" r="2.6" /><circle cx="111.8" cy="121" r="2.6" /><circle cx="136.2" cy="121" r="2.6" /><circle cx="124" cy="75.5" r="2.6" /><circle cx="124" cy="122.5" r="2.6" /><circle cx="151.8" cy="78" r="2.6" /><circle cx="176.2" cy="78" r="2.6" /><circle cx="151.8" cy="89" r="2.6" /><circle cx="176.2" cy="89" r="2.6" /><circle cx="151.8" cy="100" r="2.6" /><circle cx="176.2" cy="100" r="2.6" /><circle cx="151.8" cy="111" r="2.6" /><circle cx="176.2" cy="111" r="2.6" /><circle cx="151.8" cy="121" r="2.6" /><circle cx="176.2" cy="121" r="2.6" /><circle cx="164" cy="75.5" r="2.6" /><circle cx="164" cy="122.5" r="2.6" /><circle cx="191.8" cy="78" r="2.6" /><circle cx="216.2" cy="78" r="2.6" /><circle cx="191.8" cy="89" r="2.6" /><circle cx="216.2" cy="89" r="2.6" /><circle cx="191.8" cy="100" r="2.6" /><circle cx="216.2" cy="100" r="2.6" /><circle cx="191.8" cy="111" r="2.6" /><circle cx="216.2" cy="111" r="2.6" /><circle cx="191.8" cy="121" r="2.6" /><circle cx="216.2" cy="121" r="2.6" /><circle cx="204" cy="75.5" r="2.6" /><circle cx="204" cy="122.5" r="2.6" /><circle cx="231.8" cy="78" r="2.6" /><circle cx="256.2" cy="78" r="2.6" /><circle cx="231.8" cy="89" r="2.6" /><circle cx="256.2" cy="89" r="2.6" /><circle cx="231.8" cy="100" r="2.6" /><circle cx="256.2" cy="100" r="2.6" /><circle cx="231.8" cy="111" r="2.6" /><circle cx="256.2" cy="111" r="2.6" /><circle cx="231.8" cy="121" r="2.6" /><circle cx="256.2" cy="121" r="2.6" /><circle cx="244" cy="75.5" r="2.6" /><circle cx="244" cy="122.5" r="2.6" /><circle cx="271.8" cy="78" r="2.6" /><circle cx="296.2" cy="78" r="2.6" /><circle cx="271.8" cy="89" r="2.6" /><circle cx="296.2" cy="89" r="2.6" /><circle cx="271.8" cy="100" r="2.6" /><circle cx="296.2" cy="100" r="2.6" /><circle cx="271.8" cy="111" r="2.6" /><circle cx="296.2" cy="111" r="2.6" /><circle cx="271.8" cy="121" r="2.6" /><circle cx="296.2" cy="121" r="2.6" /><circle cx="284" cy="75.5" r="2.6" /><circle cx="284" cy="122.5" r="2.6" /><circle cx="311.8" cy="78" r="2.6" /><circle cx="336.2" cy="78" r="2.6" /><circle cx="311.8" cy="89" r="2.6" /><circle cx="336.2" cy="89" r="2.6" /><circle cx="311.8" cy="100" r="2.6" /><circle cx="336.2" cy="100" r="2.6" /><circle cx="311.8" cy="111" r="2.6" /><circle cx="336.2" cy="111" r="2.6" /><circle cx="311.8" cy="121" r="2.6" /><circle cx="336.2" cy="121" r="2.6" /><circle cx="324" cy="75.5" r="2.6" /><circle cx="324" cy="122.5" r="2.6" /><circle cx="32.5" cy="143.1" r="2.6" /><circle cx="49.5" cy="143.1" r="2.6" /><circle cx="41" cy="157.8" r="2.6" /><circle cx="59.5" cy="152.1" r="2.6" /><circle cx="76.5" cy="152.1" r="2.6" /><circle cx="68" cy="166.8" r="2.6" /><circle cx="86.5" cy="143.1" r="2.6" /><circle cx="103.5" cy="143.1" r="2.6" /><circle cx="95" cy="157.8" r="2.6" /><circle cx="113.5" cy="152.1" r="2.6" /><circle cx="130.5" cy="152.1" r="2.6" /><circle cx="122" cy="166.8" r="2.6" /><circle cx="140.5" cy="143.1" r="2.6" /><circle cx="157.5" cy="143.1" r="2.6" /><circle cx="149" cy="157.8" r="2.6" /><circle cx="35.5" cy="180.1" r="2.6" /><circle cx="52.5" cy="180.1" r="2.6" /><circle cx="44" cy="194.8" r="2.6" /><circle cx="63.5" cy="180.6" r="2.6" /><circle cx="80.5" cy="180.6" r="2.6" /><circle cx="72" cy="195.3" r="2.6" /><circle cx="91.5" cy="180.1" r="2.6" /><circle cx="108.5" cy="180.1" r="2.6" /><circle cx="100" cy="194.8" r="2.6" /><circle cx="255.2" cy="142.1" r="2.6" /><circle cx="268.8" cy="142.1" r="2.6" /><circle cx="262" cy="153.8" r="2.6" /><circle cx="279.2" cy="142.1" r="2.6" /><circle cx="292.8" cy="142.1" r="2.6" /><circle cx="286" cy="153.8" r="2.6" /><circle cx="303.2" cy="142.1" r="2.6" /><circle cx="316.8" cy="142.1" r="2.6" /><circle cx="310" cy="153.8" r="2.6" /><circle cx="327" cy="143.1" r="2.6" /><circle cx="337" cy="143.1" r="2.6" /><circle cx="332" cy="151.8" r="2.6" /><circle cx="250.3" cy="181.6" r="2.6" /><circle cx="265.7" cy="181.6" r="2.6" /><circle cx="258" cy="194.8" r="2.6" /><circle cx="276.3" cy="181.6" r="2.6" /><circle cx="291.7" cy="181.6" r="2.6" /><circle cx="284" cy="194.8" r="2.6" /><circle cx="302.3" cy="181.6" r="2.6" /><circle cx="317.7" cy="181.6" r="2.6" /><circle cx="310" cy="194.8" r="2.6" /><circle cx="138" cy="208" r="2.6" /><circle cx="146" cy="215" r="2.6" /><circle cx="186" cy="215" r="2.6" /><circle cx="194" cy="208" r="2.6" /></g><circle cx="212" cy="164" r="27" fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="1.5" /><path d="M188 164 A24 24 0 0 1 236 164 Z" fill="var(--bad)" fill-opacity="0.28" stroke="var(--bad)" stroke-width="1.2" /><path d="M188 164 A24 24 0 0 0 236 164 Z" fill="var(--good)" fill-opacity="0.28" stroke="var(--good)" stroke-width="1.2" /><text x="212" y="157" font-size="9" font-weight="700" text-anchor="middle" fill="var(--ink)">Xylem</text><text x="212" y="177" font-size="9" font-weight="700" text-anchor="middle" fill="var(--ink)">Phloem</text><text x="150" y="187" font-size="10" fill="var(--ink-2)" text-anchor="middle">Air space</text><g stroke-width="2"><line x1="160" y1="250" x2="160" y2="214" stroke="var(--brand)" /><line x1="172" y1="206" x2="172" y2="242" stroke="var(--bad)" /></g><polygon points="160,206 156,215 164,215" fill="var(--brand)" /><polygon points="172,250 168,241 176,241" fill="var(--bad)" /><text x="156" y="265" font-size="10" font-weight="700" text-anchor="end" fill="var(--brand)">CO₂ in</text><text x="176" y="265" font-size="10" font-weight="700" fill="var(--bad)">O₂ and water vapour out</text><g stroke="var(--ink-2)" stroke-width="1" fill="none"><line x1="344" y1="41" x2="368" y2="41" /><line x1="344" y1="57" x2="368" y2="57" /><line x1="342" y1="98" x2="368" y2="98" /><path d="M239 166 L346 166 L368 151" /><line x1="323" y1="186" x2="368" y2="182" /><line x1="344" y1="212" x2="368" y2="212" /><path d="M194 221 L208 236 L368 236" /></g><g font-size="11" fill="var(--ink)" font-weight="600"><text x="373" y="45">Waxy cuticle (waterproof)</text><text x="373" y="61">Upper epidermis (transparent)</text><text x="373" y="102">Palisade mesophyll (chloroplasts)</text><text x="373" y="152">Vascular bundle (vein)</text><text x="373" y="186">Spongy mesophyll &amp; air spaces</text><text x="373" y="216">Lower epidermis</text><text x="373" y="240">Guard cells &amp; stoma</text></g></svg>',
+      diagramCaption: "Every layer in a leaf cross-section is positioned to maximise light capture and gas diffusion while reducing evaporation. The dots are chloroplasts; in each palisade cell the large central vacuole pushes them to the edges.",
       whyItWorks:
         "Diffusion is fast over tiny distances (fractions of a millimetre) but painfully slow over centimetres. By keeping leaves paper-thin and placing open air spaces right beside spongy mesophyll cells, CO₂ reaches every chloroplast rapidly. Meanwhile, the vertical palisade cells act like fibre-optic columns stacked right below a clear epidermis window.",
       keyPoints: [
@@ -151,7 +93,7 @@ export const guide: TopicGuide = {
               "Which leaf tissue layer contains the highest concentration of chloroplasts for absorbing sunlight?",
             answer: {
               type: "text",
-              accept: ["palisade mesophyll", "palisade layer", "palisade", "palisade cells", "palisade tissue"],
+              accept: ["palisade mesophyll","palisade layer","palisade","palisade cells","palisade tissue","palisade mesophyll layer","palisade mesophyll cells","palisade mesophyll tissue"],
               display: "palisade mesophyll",
             },
             solution:
@@ -193,35 +135,7 @@ export const guide: TopicGuide = {
         "- **Temperature graph:** Rate rises steadily up to an **optimum** (around 30–37 °C) as particles gain kinetic energy and collide more often. Above ~40–45 °C the rate plunges to zero because the **enzymes** controlling photosynthesis **denature** (their active sites change shape permanently).\n\n" +
         "In lab experiments with pondweed (*Elodea* or *Cabomba*), we measure rate by counting oxygen bubbles per minute (or collecting O₂ gas in a gas syringe for better accuracy), adding **sodium hydrogencarbonate** so CO₂ is in excess and using an **LED lamp** or glass water heat-shield so temperature stays constant.",
       diagram:
-        '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two graphs showing photosynthesis limiting factors: light intensity plateauing at low versus high carbon dioxide, and temperature peaking at optimum then dropping due to enzyme denaturation">' +
-        '<rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)" />' +
-        '<text x="145" y="22" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">Light Intensity &amp; CO₂</text>' +
-        '<line x1="44" y1="200" x2="262" y2="200" stroke="var(--ink)" stroke-width="1.6" />' +
-        '<line x1="44" y1="200" x2="44" y2="38" stroke="var(--ink)" stroke-width="1.6" />' +
-        '<text x="153" y="224" font-size="11" text-anchor="middle" fill="var(--ink-2)">Light intensity</text>' +
-        '<text x="18" y="120" font-size="11" text-anchor="middle" fill="var(--ink-2)" transform="rotate(-90 18 120)">Rate of photosynthesis</text>' +
-        '<path d="M44 200 Q92 105 142 98 L254 98" fill="none" stroke="var(--brand)" stroke-width="2.6" />' +
-        '<path d="M44 200 Q80 142 120 140 L254 140" fill="none" stroke="var(--ink-2)" stroke-width="2.2" stroke-dasharray="5 4" />' +
-        '<text x="196" y="89" font-size="10" font-weight="700" text-anchor="middle" fill="var(--brand)">High CO₂ (0.1%)</text>' +
-        '<text x="196" y="132" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink-2)">Low CO₂ (0.04%)</text>' +
-        '<text x="86" y="182" font-size="9.5" fill="var(--good)" font-weight="700">Light limits</text>' +
-        '<text x="198" y="156" font-size="9.5" fill="var(--bad)" text-anchor="middle" font-weight="700">Plateau: CO₂ or temp limits</text>' +
-        '<line x1="286" y1="24" x2="286" y2="232" stroke="var(--line)" stroke-width="1" />' +
-        '<text x="425" y="22" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">Temperature &amp; Enzymes</text>' +
-        '<line x1="322" y1="200" x2="540" y2="200" stroke="var(--ink)" stroke-width="1.6" />' +
-        '<line x1="322" y1="200" x2="322" y2="38" stroke="var(--ink)" stroke-width="1.6" />' +
-        '<text x="431" y="224" font-size="11" text-anchor="middle" fill="var(--ink-2)">Temperature (°C)</text>' +
-        '<path d="M326 194 Q388 145 436 62 Q462 56 480 120 L504 198" fill="none" stroke="var(--brand)" stroke-width="2.6" />' +
-        '<line x1="444" y1="60" x2="444" y2="200" stroke="var(--good)" stroke-width="1.2" stroke-dasharray="3 3" />' +
-        '<circle cx="444" cy="60" r="4" fill="var(--good)" />' +
-        '<text x="444" y="49" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">Optimum (~35 °C)</text>' +
-        '<text x="444" y="213" font-size="9.5" text-anchor="middle" fill="var(--ink-2)">35</text>' +
-        '<text x="504" y="213" font-size="9.5" text-anchor="middle" fill="var(--ink-2)">50</text>' +
-        '<text x="502" y="132" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--bad)">Enzymes</text>' +
-        '<text x="502" y="144" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--bad)">denature</text>' +
-        '<text x="366" y="150" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">More kinetic</text>' +
-        '<text x="366" y="162" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">energy</text>' +
-        '</svg>',
+        '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two graphs of the rate of photosynthesis. Left: against light intensity, the low and high carbon dioxide curves rise together while light is limiting, then the low carbon dioxide curve levels off at a lower rate. Right: against temperature, the rate rises to an optimum near 35 degrees Celsius, then falls to zero by about 50 degrees as enzymes denature."><rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)" /><text x="145" y="22" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">Light Intensity &amp; CO₂</text><line x1="44" y1="200" x2="262" y2="200" stroke="var(--ink)" stroke-width="1.6" /><line x1="44" y1="200" x2="44" y2="38" stroke="var(--ink)" stroke-width="1.6" /><text x="153" y="224" font-size="11" text-anchor="middle" fill="var(--ink-2)">Light intensity</text><text x="18" y="120" font-size="11" text-anchor="middle" fill="var(--ink-2)" transform="rotate(-90 18 120)">Rate of photosynthesis</text><path d="M44 200 L96 122 Q120 86 154 86 L254 86" fill="none" stroke="var(--brand)" stroke-width="2.6" /><path d="M72 158 Q85 138.5 108 138.5 L254 138.5" fill="none" stroke="var(--ink-2)" stroke-width="2.2" stroke-dasharray="5 4" /><text x="200" y="77" font-size="10" font-weight="700" text-anchor="middle" fill="var(--brand)">High CO₂ (0.1%)</text><text x="200" y="130" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink-2)">Low CO₂ (0.04%)</text><text x="80" y="184" font-size="9.5" fill="var(--good)" font-weight="700">Light limits</text><text x="194" y="155" font-size="9.5" fill="var(--bad)" text-anchor="middle" font-weight="700">Plateau: CO₂ or temp limits</text><line x1="282" y1="24" x2="282" y2="232" stroke="var(--line)" stroke-width="1" /><text x="431" y="22" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ink)">Temperature &amp; Enzymes</text><line x1="322" y1="200" x2="540" y2="200" stroke="var(--ink)" stroke-width="1.6" /><line x1="322" y1="200" x2="322" y2="38" stroke="var(--ink)" stroke-width="1.6" /><text x="431" y="230" font-size="11" text-anchor="middle" fill="var(--ink-2)">Temperature (°C)</text><text x="302" y="120" font-size="11" text-anchor="middle" fill="var(--ink-2)" transform="rotate(-90 302 120)">Rate of photosynthesis</text><line x1="455" y1="62" x2="455" y2="200" stroke="var(--good)" stroke-width="1.2" stroke-dasharray="3 3" /><path d="M322 192 C374 178 410 122 430 86 C438 70 446 62 455 62 C470 62 477 96 485 132 C491 160 498 190 512 199" fill="none" stroke="var(--brand)" stroke-width="2.6" /><circle cx="455" cy="62" r="4" fill="var(--good)" /><text x="455" y="50" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">Optimum (~35 °C)</text><g font-size="9.5" text-anchor="middle" fill="var(--ink-2)"><text x="322" y="213">0</text><text x="455" y="213">35</text><text x="512" y="213">50</text></g><text x="522" y="112" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--bad)">Enzymes</text><text x="522" y="124" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--bad)">denature</text><text x="366" y="112" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">More kinetic</text><text x="366" y="124" font-size="9.5" fill="var(--ink-2)" text-anchor="middle">energy</text></svg>',
       diagramCaption: "Left: where a curve slopes upwards, the x-axis factor is limiting; where it flattens, another factor is limiting. Right: high temperatures denature enzymes.",
       whyItWorks:
         "Think of photosynthesis like a bakery making sandwiches that require bread (CO₂), filling (water), and a baker working under a lamp (light + enzymes). Doubling the bread supply makes zero difference if the room is pitch dark — the bottleneck (limiting factor) always sets the maximum speed.",
@@ -272,7 +186,7 @@ export const guide: TopicGuide = {
               "Why does the rate of photosynthesis fall rapidly to zero when a plant is heated above 45 °C? Give the one-word biological verb describing what happens to the enzymes.",
             answer: {
               type: "text",
-              accept: ["denature", "denatured", "denaturation", "denatures"],
+              accept: ["denature","denatured","denaturation","denatures","denaturing","they denature","the enzymes denature","they are denatured","are denatured","become denatured"],
               display: "denature",
             },
             solution:
@@ -290,9 +204,9 @@ export const guide: TopicGuide = {
       heading: "Xylem, Transpiration & Phloem Translocation",
       discovery: {
         problem:
-          "Mountain ash eucalyptus trees in Gippsland tower over 90 metres high — as tall as a 30-storey Singapore HDB block — yet plants have no heart and no muscles. How does water travel from soil to the topmost leaves against gravity?",
+          "Gippsland's mountain ash is a eucalyptus that can tower over 90 metres high — as tall as a 30-storey Singapore HDB block — yet plants have no heart and no muscles. How does water travel from soil to the topmost leaves against gravity?",
         idea:
-          "Sun-driven evaporation from the leaves pulls water upwards like drinking through a giant bundle of microscopic straws! Because water molecules stick together (**cohesion**), every drop that evaporates out of a stoma tugs the whole continuous column in the xylem upwards.",
+          "Sun-driven evaporation from the leaves pulls water upwards like drinking through a giant bundle of microscopic straws! Because water molecules stick together (**cohesion**), every bit of water that evaporates inside the leaf tugs the whole continuous column in the xylem upwards.",
       },
       body:
         "Flowering plants have two separate vascular transport systems bundled inside their roots, stems and leaf veins:\n\n" +
@@ -304,7 +218,7 @@ export const guide: TopicGuide = {
         "| **Cell structure** | **Dead**, hollow cells with **no end walls**; walls strengthened by waterproof **lignin** spirals/rings | **Living** sieve-tube cells with perforated **sieve plates**, supported by **companion cells** with mitochondria |\n" +
         "| **Energy needed?** | Passive (driven by evaporation from leaves) | Active transport requires energy from respiration |\n\n" +
         "### The Transpiration Stream\n\n" +
-        "**Transpiration** is the loss of water vapour from a plant's leaves: water evaporates from the moist surfaces of spongy mesophyll cells into the air spaces and **diffuses out through open stomata**. This lowers water pressure at the top of the leaf, pulling more water up the continuous column in the **xylem** vessels, which in turn draws water from the soil into the **root hair cells** by osmosis.\n\n" +
+        "**Transpiration** is the loss of water vapour from a plant's leaves: water evaporates from the moist surfaces of spongy mesophyll cells into the air spaces and **diffuses out through open stomata**. This lowers the water pressure in the leaf's xylem, pulling more water up the continuous column in the **xylem** vessels, which in turn draws water from the soil into the **root hair cells** by osmosis.\n\n" +
         "### Four Environmental Factors Affecting Transpiration Rate\n\n" +
         "1. **Higher temperature** → water molecules gain kinetic energy → faster evaporation and diffusion → **faster transpiration**.\n" +
         "2. **Greater wind speed / air flow** → blows away the moist layer of water vapour outside the leaf → keeps the concentration gradient steep → **faster transpiration**.\n" +
@@ -330,7 +244,7 @@ export const guide: TopicGuide = {
         '<text x="130" y="122" fill="var(--ink-2)">Strengthens walls</text>' +
         '<text x="130" y="150" font-weight="700">Dead, hollow tube</text>' +
         '<text x="130" y="166" fill="var(--ink-2)">No end walls</text>' +
-        '<text x="130" y="194" fill="var(--ink-2)">Evaporation at stomata</text>' +
+        '<text x="130" y="194" fill="var(--ink-2)">Evaporation in leaves</text>' +
         '<text x="130" y="208" fill="var(--ink-2)">pulls water up</text>' +
         '</g>' +
         '<text x="90" y="232" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--ink-2)">Roots → Stem → Leaves</text>' +
@@ -352,7 +266,7 @@ export const guide: TopicGuide = {
         '<text x="404" y="166" fill="var(--ink-2)">Companion cells supply</text>' +
         '<text x="404" y="180" fill="var(--ink-2)">ATP from mitochondria</text>' +
         '</g>' +
-        '<text x="355" y="232" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--ink-2)">Leaves ↔ Roots, shoots &amp; fruits</text>' +
+        '<text x="404" y="232" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--ink-2)">Leaves ↔ Roots, shoots &amp; fruits</text>' +
         '</svg>',
       diagramCaption: "Xylem vessels are dead, lignified one-way pipes for water; phloem sieve tubes are living two-way pipelines for dissolved sugars.",
       whyItWorks:
@@ -430,7 +344,7 @@ export const guide: TopicGuide = {
       body:
         "### Flowers, Pollination, Fertilisation & Seed Dispersal\n\n" +
         "Flowers are plant reproductive organs containing male **stamens** (**anther** making pollen + **filament**) and female **carpels** (**stigma** receiving pollen + **style** + **ovary** holding **ovules**).\n\n" +
-        "| Feature | Insect-Pollinated (e.g. hibiscus) | Wind-Pollinated (e.g. grass) |\n" +
+        "| Feature | Insect-Pollinated (e.g. sweet pea) | Wind-Pollinated (e.g. grass) |\n" +
         "| --- | --- | --- |\n" +
         "| **Petals** | Large, brightly coloured | Small, dull green/brown (or absent) |\n" +
         "| **Scent & nectar** | Strong scent & sugary nectar reward | None (wind does not need attracting) |\n" +
@@ -439,7 +353,7 @@ export const guide: TopicGuide = {
         "| **Stigma** | Sticky, enclosed inside flower | Large and **feathery** outside flower to catch airborne pollen |\n\n" +
         "- **Pollination** is the transfer of pollen from an anther to a stigma (NOT the same as fertilisation!).\n" +
         "- **Fertilisation** occurs when a pollen grain grows a **pollen tube** down the style into an ovule and the male gamete nucleus **fuses** with the female egg nucleus. Afterwards, each **ovule** develops into a **seed** and the **ovary** swells into a **fruit**.\n" +
-        "- **Seed dispersal** spreads offspring away from the parent plant to **reduce competition** for light, water, minerals, and space. Four mechanisms: **wind** (wings/parachutes like dandelion & Singapore's *Shorea* dipterocarps), **animal** (fleshy fruits eaten and egested, or hooked burrs on fur), **water** (buoyant air-filled husks like coconuts along Singapore's coasts), and **explosive / self-dispersal** (drying tension pods like balsam and Gippsland wattles).\n\n" +
+        "- **Seed dispersal** spreads offspring away from the parent plant to **reduce competition** for light, water, minerals, and space. Four mechanisms: **wind** (wings/parachutes like dandelion & Singapore's *Shorea* dipterocarps), **animal** (fleshy fruits eaten and egested, or hooked burrs on fur), **water** (buoyant air-filled husks like coconuts along Singapore's coasts), and **explosive / self-dispersal** (pods that burst and fling out their seeds, like juicy balsam pods or the drying, twisting pods of gorse and Gippsland wattles).\n\n" +
         "### Ecological Fieldwork: Quadrats & Transects\n\n" +
         "Plant abundance and distribution depend on **abiotic factors** (non-living: light intensity, temperature, soil moisture, soil pH, wind) and **biotic factors** (living: grazing animals, competition from taller plants, pests/pathogens).\n\n" +
         "1. **Random Sampling with Quadrats (Estimating Population Size):**\n" +
@@ -452,50 +366,7 @@ export const guide: TopicGuide = {
         "   - Run a tape measure straight across an environmental gradient (e.g., from dense shady eucalyptus canopy into an open sunlit clearing in Gippsland, or from pond edge onto dry turf in Singapore).\n" +
         "   - Place a quadrat at **regular intervals** (e.g., every 2 m) along the tape and record BOTH species abundance AND an abiotic measurement (such as light intensity with a light meter or soil moisture).",
       diagram:
-        '<svg viewBox="0 0 560 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: labelled insect-pollinated flower cross-section. Right: belt transect from shaded woodland canopy to sunny clearing with quadrats every 4 metres">' +
-        '<rect x="0" y="0" width="560" height="255" rx="12" fill="var(--surface)" />' +
-        '<text x="128" y="22" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Insect-Pollinated Flower</text>' +
-        '<ellipse cx="78" cy="112" rx="28" ry="48" transform="rotate(-24 78 112)" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.4" />' +
-        '<ellipse cx="178" cy="112" rx="28" ry="48" transform="rotate(24 178 112)" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.4" />' +
-        '<path d="M128 212 L128 184" stroke="var(--good)" stroke-width="6" stroke-linecap="round" />' +
-        '<path d="M98 176 Q114 192 128 186 Q142 192 158 176" fill="none" stroke="var(--good)" stroke-width="3" />' +
-        '<ellipse cx="128" cy="158" rx="18" ry="22" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="1.6" />' +
-        '<circle cx="122" cy="154" r="4" fill="var(--brand)" /><circle cx="134" cy="156" r="4" fill="var(--brand)" /><circle cx="128" cy="167" r="4" fill="var(--brand)" />' +
-        '<rect x="124" y="84" width="8" height="54" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="1.4" />' +
-        '<ellipse cx="128" cy="80" rx="12" ry="6" fill="var(--good)" stroke="var(--ink)" stroke-width="1.3" />' +
-        '<path d="M112 162 Q94 128 96 96" fill="none" stroke="var(--ink)" stroke-width="1.8" />' +
-        '<ellipse cx="96" cy="92" rx="7" ry="10" fill="var(--bad)" opacity="0.7" stroke="var(--bad)" stroke-width="1.2" />' +
-        '<path d="M144 162 Q162 128 160 96" fill="none" stroke="var(--ink)" stroke-width="1.8" />' +
-        '<ellipse cx="160" cy="92" rx="7" ry="10" fill="var(--bad)" opacity="0.7" stroke="var(--bad)" stroke-width="1.2" />' +
-        '<g font-size="10" font-weight="600" fill="var(--ink)">' +
-        '<text x="128" y="64" text-anchor="middle">Stigma</text>' +
-        '<text x="60" y="92" text-anchor="end">Anther</text>' +
-        '<text x="196" y="82">Petal</text>' +
-        '<text x="192" y="128">Style</text>' +
-        '<text x="186" y="160">Ovary &amp;</text><text x="186" y="172">ovules</text>' +
-        '<text x="172" y="198">Sepal</text>' +
-        '</g>' +
-        '<line x1="254" y1="16" x2="254" y2="242" stroke="var(--line)" stroke-width="1.2" />' +
-        '<text x="408" y="22" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Belt Transect: Shade to Sun</text>' +
-        '<rect x="282" y="84" width="14" height="58" fill="var(--ink-2)" />' +
-        '<circle cx="289" cy="68" r="28" fill="var(--good)" opacity="0.35" stroke="var(--good)" stroke-width="1.5" />' +
-        '<circle cx="516" cy="54" r="14" fill="var(--bad)" opacity="0.55" stroke="var(--bad)" stroke-width="1.5" />' +
-        '<text x="292" y="106" font-size="9.5" font-weight="700" fill="var(--ink)">Shade</text>' +
-        '<text x="516" y="82" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--bad)">Bright sun</text>' +
-        '<line x1="274" y1="142" x2="540" y2="142" stroke="var(--ink)" stroke-width="2" />' +
-        '<g fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.5">' +
-        '<rect x="284" y="134" width="22" height="16" /><rect x="352" y="134" width="22" height="16" />' +
-        '<rect x="420" y="134" width="22" height="16" /><rect x="488" y="134" width="22" height="16" />' +
-        '</g>' +
-        '<g font-size="9.5" text-anchor="middle" fill="var(--ink-2)">' +
-        '<text x="295" y="164">0 m</text><text x="363" y="164">4 m</text><text x="431" y="164">8 m</text><text x="499" y="164">12 m</text>' +
-        '</g>' +
-        '<rect x="278" y="176" width="254" height="62" rx="8" fill="var(--surface-2)" stroke="var(--line)" />' +
-        '<path d="M292 226 L360 212 L428 196 L516 186" fill="none" stroke="var(--bad)" stroke-width="2" />' +
-        '<path d="M292 188 L360 198 L428 214 L516 226" fill="none" stroke="var(--good)" stroke-width="2" />' +
-        '<text x="516" y="182" font-size="9" font-weight="700" text-anchor="end" fill="var(--bad)">Light ↑ &amp; Clover ↑</text>' +
-        '<text x="516" y="234" font-size="9" font-weight="700" text-anchor="end" fill="var(--good)">Shade Ferns ↓</text>' +
-        '</svg>',
+        '<svg viewBox="0 0 560 258" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: cross-section of an insect-pollinated flower with leader lines to the stigma, style, ovary with ovules, anther, filament, petal and sepal. Right: a belt transect from tree shade at 0 metres to bright sun at 12 metres with a quadrat every 4 metres; light and clover increase along it while shade ferns decrease."><rect x="0" y="0" width="560" height="258" rx="12" fill="var(--surface)" /><text x="128" y="22" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Insect-Pollinated Flower</text><g fill="#ec4899" fill-opacity="0.28" stroke="#db2777" stroke-width="1.4"><path d="M121 194 C84 190 42 136 62 74 C92 80 119 132 126 188 Z" /><path d="M135 194 C172 190 214 136 194 74 C164 80 137 132 130 188 Z" /></g><path d="M128 236 L128 200" stroke="var(--good)" stroke-width="6" stroke-linecap="round" /><g fill="var(--good)" stroke="var(--good)" stroke-width="1" stroke-linejoin="round"><path d="M124 204 Q98 208 80 188 Q104 190 124 194 Z" /><path d="M132 204 Q158 208 176 188 Q152 190 132 194 Z" /></g><ellipse cx="128" cy="198" rx="13" ry="7" fill="var(--good)" /><path d="M118 194 Q98 154 100 116" fill="none" stroke="var(--ink)" stroke-width="1.8" /><path d="M138 194 Q158 154 156 116" fill="none" stroke="var(--ink)" stroke-width="1.8" /><g fill="var(--accent)" stroke="var(--ink)" stroke-width="1.2"><ellipse cx="100" cy="108" rx="6.5" ry="10" /><ellipse cx="156" cy="108" rx="6.5" ry="10" /></g><rect x="124.5" y="92" width="7" height="58" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="1.3" /><ellipse cx="128" cy="170" rx="15" ry="22" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="1.6" /><circle cx="123" cy="163" r="3.6" fill="var(--brand)" /><circle cx="133" cy="169" r="3.6" fill="var(--brand)" /><circle cx="124" cy="178" r="3.6" fill="var(--brand)" /><ellipse cx="128" cy="90" rx="11" ry="5.5" fill="var(--good)" stroke="var(--ink)" stroke-width="1.3" /><g stroke="var(--ink-2)" stroke-width="1"><line x1="128" y1="66" x2="128" y2="88" /><line x1="44" y1="105" x2="98" y2="108" /><line x1="48" y1="147" x2="103" y2="147" /><line x1="38" y1="196" x2="92" y2="194" /><line x1="210" y1="85" x2="190" y2="94" /><line x1="210" y1="127" x2="129" y2="127" /><line x1="210" y1="165" x2="139" y2="165" /></g><g fill="var(--ink-2)"><circle cx="128" cy="88" r="1.9" /><circle cx="98" cy="108" r="1.9" /><circle cx="103" cy="147" r="1.9" /><circle cx="92" cy="194" r="1.9" /><circle cx="190" cy="94" r="1.9" /><circle cx="129" cy="127" r="1.9" /><circle cx="139" cy="165" r="1.9" /></g><g font-size="10" font-weight="600" fill="var(--ink)"><text x="128" y="62" text-anchor="middle">Stigma</text><text x="42" y="108" text-anchor="end">Anther</text><text x="46" y="150" text-anchor="end">Filament</text><text x="36" y="199" text-anchor="end">Sepal</text><text x="213" y="88">Petal</text><text x="213" y="130">Style</text><text x="213" y="163">Ovary</text><text x="213" y="175">+ ovules</text></g><line x1="262" y1="16" x2="262" y2="246" stroke="var(--line)" stroke-width="1.2" /><text x="410" y="22" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Belt Transect: Shade to Sun</text><rect x="272" y="70" width="10" height="72" fill="var(--ink-2)" /><ellipse cx="302" cy="62" rx="36" ry="24" fill="var(--good)" fill-opacity="0.4" stroke="var(--good)" stroke-width="1.5" /><circle cx="516" cy="54" r="14" fill="var(--accent)" fill-opacity="0.75" stroke="var(--bad)" stroke-width="1.5" /><text x="303" y="112" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Shade</text><text x="516" y="84" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--bad)">Bright sun</text><line x1="270" y1="142" x2="546" y2="142" stroke="var(--ink)" stroke-width="2" /><g fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.5"><rect x="292" y="134" width="22" height="16" /><rect x="362" y="134" width="22" height="16" /><rect x="432" y="134" width="22" height="16" /><rect x="502" y="134" width="22" height="16" /></g><g font-size="9.5" text-anchor="middle" fill="var(--ink-2)"><text x="303" y="163">0 m</text><text x="373" y="163">4 m</text><text x="443" y="163">8 m</text><text x="513" y="163">12 m</text></g><rect x="284" y="172" width="258" height="76" rx="8" fill="var(--surface-2)" stroke="var(--line)" /><path d="M303 234 L373 221 L443 207 L513 197" fill="none" stroke="var(--bad)" stroke-width="2" /><path d="M303 195 L373 205 L443 219 L513 231" fill="none" stroke="var(--good)" stroke-width="2" /><text x="534" y="187" font-size="9" font-weight="700" text-anchor="end" fill="var(--bad)">Light ↑ &amp; Clover ↑</text><text x="534" y="244" font-size="9" font-weight="700" text-anchor="end" fill="var(--good)">Shade ferns ↓</text></svg>',
       diagramCaption: "Left: flower parts for insect pollination. Right: a belt transect reveals how plant distribution shifts along an abiotic gradient.",
       whyItWorks:
         "Throwing a quadrat 'randomly' by hand introduces unconscious human bias (we avoid thorny patches or aim at clusters of flowers). Generating random `(x, y)` coordinates guarantees every square metre has an equal chance of being sampled, so the sample mean is an unbiased estimator of the whole meadow.",
@@ -549,7 +420,7 @@ export const guide: TopicGuide = {
               "After fertilisation in a flowering plant, which structure develops into the seed?",
             answer: {
               type: "text",
-              accept: ["ovule", "the ovule", "ovules"],
+              accept: ["ovule","the ovule","ovules","fertilised ovule","fertilized ovule"],
               display: "ovule",
             },
             solution:
@@ -649,7 +520,7 @@ export const guide: TopicGuide = {
       {
         emoji: "🏔️",
         title: "Gippsland's Giant Mountain Ash & Fieldwork Transects",
-        detail: "In Victoria's Gippsland hills, *Eucalyptus regnans* trees lift hundreds of litres of water daily over 80 m up lignified xylem tubes, while shaded understorey ferns give way to sun-loving grasses along clear belt transects.",
+        detail: "In Victoria's Gippsland hills, *Eucalyptus regnans* trees can lift hundreds of litres of water a day more than 80 m up lignified xylem tubes, while shaded understorey ferns give way to sun-loving grasses along clear belt transects.",
       },
       {
         emoji: "🏢",

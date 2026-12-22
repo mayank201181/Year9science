@@ -6,7 +6,7 @@ export const guide: TopicGuide = {
   strand: "Biology",
   icon: "🧬",
   summary: "Decode the DNA double helix, classify genetic and environmental variation, master Punnett squares, and trace how natural selection shapes life on Earth.",
-  intro: "Packed inside the tiny nucleus of almost every one of your 37 trillion body cells is nearly 2 metres of coiled chemical code — DNA. In this topic, you will zoom from molecular base pairs all the way up to traits, populations, Darwin's natural selection, fossils, and global biodiversity.",
+  intro: "Packed inside the tiny nucleus of a typical body cell is nearly 2 metres of coiled chemical code — DNA. In this topic, you will zoom from molecular base pairs all the way up to traits, populations, Darwin's natural selection, fossils, and global biodiversity.",
   guide: [
     {
       id: "dna-genes-chromosomes",
@@ -42,7 +42,7 @@ export const guide: TopicGuide = {
     <path d="M 28 24 C 36 52 36 74 28 102 M 46 24 C 38 52 38 74 46 102" fill="none" stroke="var(--brand)" stroke-width="5" stroke-linecap="round"/>
     <path d="M 56 24 C 64 52 64 74 56 102 M 74 24 C 66 52 66 74 74 102" fill="none" stroke="var(--good)" stroke-width="5" stroke-linecap="round"/>
     <rect x="24" y="42" width="26" height="7" rx="2" fill="var(--bad)"/>
-    <text x="48" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">Chromosome</text>
+    <text x="48" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">Chromosome pair</text>
     <text x="48" y="136" text-anchor="middle" font-size="9.5" fill="var(--bad)">Red band = 1 gene</text>
   </g>
 
@@ -52,41 +52,47 @@ export const guide: TopicGuide = {
   <g transform="translate(290,42)">
     <rect x="0" y="0" width="252" height="190" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1"/>
     <text x="126" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">DNA Double Helix (Base Pairs)</text>
-    <path d="M 24 44 Q 75 26 126 56 T 228 44" fill="none" stroke="var(--ink)" stroke-width="3.2"/>
-    <path d="M 24 124 Q 75 142 126 112 T 228 124" fill="none" stroke="var(--ink)" stroke-width="3.2"/>
+    <line x1="36" y1="50.4" x2="36" y2="109.6" stroke="var(--ink-2)" stroke-width="1.6"/>
+    <line x1="67" y1="38" x2="67" y2="122" stroke="var(--ink-2)" stroke-width="1.6"/>
+    <line x1="98" y1="50.4" x2="98" y2="109.6" stroke="var(--ink-2)" stroke-width="1.6"/>
+    <line x1="154" y1="50.4" x2="154" y2="109.6" stroke="var(--ink-2)" stroke-width="1.6"/>
+    <line x1="185" y1="38" x2="185" y2="122" stroke="var(--ink-2)" stroke-width="1.6"/>
+    <line x1="216" y1="50.4" x2="216" y2="109.6" stroke="var(--ink-2)" stroke-width="1.6"/>
+    <path d="M 8 80 C 51 24 83 24 126 80 S 201 136 244 80" fill="none" stroke="var(--ink)" stroke-width="3.2"/>
+    <path d="M 8 80 C 51 136 83 136 126 80 S 201 24 244 80" fill="none" stroke="var(--ink)" stroke-width="3.2"/>
+    <rect x="28" y="59.5" width="16" height="18" rx="3" fill="var(--info)"/>
+    <text x="36" y="72.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">A</text>
+    <rect x="28" y="82.5" width="16" height="18" rx="3" fill="var(--bad)"/>
+    <text x="36" y="95.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">T</text>
+    <rect x="59" y="59.5" width="16" height="18" rx="3" fill="var(--good)"/>
+    <text x="67" y="72.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">C</text>
+    <rect x="59" y="82.5" width="16" height="18" rx="3" fill="var(--ink-2)"/>
+    <text x="67" y="95.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">G</text>
+    <rect x="90" y="59.5" width="16" height="18" rx="3" fill="var(--bad)"/>
+    <text x="98" y="72.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">T</text>
+    <rect x="90" y="82.5" width="16" height="18" rx="3" fill="var(--info)"/>
+    <text x="98" y="95.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">A</text>
+    <rect x="146" y="59.5" width="16" height="18" rx="3" fill="var(--ink-2)"/>
+    <text x="154" y="72.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">G</text>
+    <rect x="146" y="82.5" width="16" height="18" rx="3" fill="var(--good)"/>
+    <text x="154" y="95.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">C</text>
+    <rect x="177" y="59.5" width="16" height="18" rx="3" fill="var(--info)"/>
+    <text x="185" y="72.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">A</text>
+    <rect x="177" y="82.5" width="16" height="18" rx="3" fill="var(--bad)"/>
+    <text x="185" y="95.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">T</text>
+    <rect x="208" y="59.5" width="16" height="18" rx="3" fill="var(--good)"/>
+    <text x="216" y="72.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">C</text>
+    <rect x="208" y="82.5" width="16" height="18" rx="3" fill="var(--ink-2)"/>
+    <text x="216" y="95.5" text-anchor="middle" font-size="11" font-weight="700" fill="var(--surface)">G</text>
 
-    <line x1="46" y1="42" x2="46" y2="83" stroke="var(--brand)" stroke-width="5"/>
-    <line x1="46" y1="85" x2="46" y2="126" stroke="var(--bad)" stroke-width="5"/>
-    <text x="46" y="67" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">A</text>
-    <text x="46" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">T</text>
-
-    <line x1="88" y1="42" x2="88" y2="83" stroke="var(--good)" stroke-width="5"/>
-    <line x1="88" y1="85" x2="88" y2="126" stroke="var(--ink-2)" stroke-width="5"/>
-    <text x="88" y="67" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">C</text>
-    <text x="88" y="109" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">G</text>
-
-    <line x1="130" y1="56" x2="130" y2="83" stroke="var(--bad)" stroke-width="5"/>
-    <line x1="130" y1="85" x2="130" y2="112" stroke="var(--brand)" stroke-width="5"/>
-    <text x="130" y="74" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">T</text>
-    <text x="130" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">A</text>
-
-    <line x1="172" y1="58" x2="172" y2="83" stroke="var(--ink-2)" stroke-width="5"/>
-    <line x1="172" y1="85" x2="172" y2="110" stroke="var(--good)" stroke-width="5"/>
-    <text x="172" y="75" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">G</text>
-    <text x="172" y="102" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">C</text>
-
-    <line x1="212" y1="47" x2="212" y2="83" stroke="var(--brand)" stroke-width="5"/>
-    <line x1="212" y1="85" x2="212" y2="121" stroke="var(--bad)" stroke-width="5"/>
-    <text x="212" y="70" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">A</text>
-    <text x="212" y="107" text-anchor="middle" font-size="10" font-weight="700" fill="var(--surface)">T</text>
-
-    <rect x="14" y="144" width="224" height="36" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1"/>
-    <text x="126" y="159" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--brand)">A ↔ T (Adenine–Thymine) · C ↔ G (Cytosine–Guanine)</text>
-    <text x="126" y="173" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">%A = %T and %C = %G · Sugar-phosphate backbone</text>
+    <rect x="14" y="130" width="224" height="52" rx="6" fill="var(--surface)" stroke="var(--line)" stroke-width="1"/>
+    <text x="126" y="145" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">A ↔ T (Adenine–Thymine), %A = %T</text>
+    <text x="126" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">C ↔ G (Cytosine–Guanine), %C = %G</text>
+    <text x="126" y="173" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Outer strands = sugar-phosphate backbone</text>
   </g>
 </svg>`,
       diagramCaption: "Hierarchy from cell nucleus (46 chromosomes = 23 pairs) down to a single gene and complementary DNA base pairs (A–T, C–G).",
-      whyItWorks: "Complementary base pairing (`A–T`, `C–G`) means each single strand acts as a perfect chemical template for the opposite strand. When a cell divides, the helix unzips down the middle and builds two identical double helices — copying the genetic code with extraordinary accuracy!",
+      whyItWorks: "Complementary base pairing (`A–T`, `C–G`) means each single strand acts as a perfect chemical template for the opposite strand. Before a cell divides, the helix unzips down the middle and builds two identical double helices — copying the genetic code with extraordinary accuracy!",
       keyPoints: [
         "Size hierarchy (largest → smallest): **Cell → Nucleus → Chromosomes → DNA → Gene → Bases**.",
         "Human body cells contain **46 chromosomes (23 pairs)**; human **gametes** (sperm and egg) contain **23 single chromosomes**.",
@@ -156,6 +162,7 @@ export const guide: TopicGuide = {
     <text x="88" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="var(--brand)">Continuous (Histogram)</text>
     <line x1="22" y1="146" x2="162" y2="146" stroke="var(--ink)" stroke-width="1.6"/>
     <line x1="22" y1="146" x2="22" y2="34" stroke="var(--ink)" stroke-width="1.6"/>
+    <text x="14" y="90" transform="rotate(-90 14 90)" text-anchor="middle" font-size="9.5" fill="var(--ink)">Frequency</text>
     <rect x="28" y="128" width="18" height="18" fill="var(--brand-soft)" stroke="var(--brand)"/>
     <rect x="46" y="102" width="18" height="44" fill="var(--brand-soft)" stroke="var(--brand)"/>
     <rect x="64" y="64" width="18" height="82" fill="var(--brand-soft)" stroke="var(--brand)"/>
@@ -163,7 +170,7 @@ export const guide: TopicGuide = {
     <rect x="100" y="68" width="18" height="78" fill="var(--brand-soft)" stroke="var(--brand)"/>
     <rect x="118" y="106" width="18" height="40" fill="var(--brand-soft)" stroke="var(--brand)"/>
     <rect x="136" y="130" width="18" height="16" fill="var(--brand-soft)" stroke="var(--brand)"/>
-    <path d="M 28 134 Q 91 18 154 134" fill="none" stroke="var(--brand)" stroke-width="2.2"/>
+    <path d="M 24 140.4 C 29.3 137.9 34.7 133.8 40 127.3 C 45.3 120.9 50.7 111.8 56 101.1 C 62 89.1 68 75.1 74 64.5 C 79.7 54.5 85.3 48 91 48 C 96.7 48 102.3 54.5 108 64.5 C 114 75.1 120 89.1 126 101.1 C 131.3 111.8 136.7 120.9 142 127.3 C 147.3 133.8 152.7 137.9 158 140.4" fill="none" stroke="var(--brand)" stroke-width="2.2"/>
     <text x="88" y="164" text-anchor="middle" font-size="9.5" fill="var(--ink)">Height / cm (touching bars)</text>
     <text x="88" y="182" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Bell-shaped normal curve</text>
   </g>
@@ -173,6 +180,7 @@ export const guide: TopicGuide = {
     <text x="83" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">Discontinuous (Bar)</text>
     <line x1="20" y1="146" x2="152" y2="146" stroke="var(--ink)" stroke-width="1.6"/>
     <line x1="20" y1="146" x2="20" y2="34" stroke="var(--ink)" stroke-width="1.6"/>
+    <text x="12" y="90" transform="rotate(-90 12 90)" text-anchor="middle" font-size="9.5" fill="var(--ink)">Frequency</text>
     <rect x="28" y="62" width="22" height="84" fill="var(--good)" opacity="0.85"/>
     <rect x="60" y="106" width="22" height="40" fill="var(--good)" opacity="0.85"/>
     <rect x="92" y="128" width="22" height="18" fill="var(--good)" opacity="0.85"/>
@@ -181,7 +189,7 @@ export const guide: TopicGuide = {
     <text x="71" y="159" text-anchor="middle" font-size="9.5" fill="var(--ink)">B</text>
     <text x="103" y="159" text-anchor="middle" font-size="9.5" fill="var(--ink)">AB</text>
     <text x="135" y="159" text-anchor="middle" font-size="9.5" fill="var(--ink)">O</text>
-    <text x="83" y="182" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Distinct groups · Gaps</text>
+    <text x="83" y="182" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Blood group (gaps between bars)</text>
   </g>
 
   <g transform="translate(376,36)">
@@ -206,7 +214,7 @@ export const guide: TopicGuide = {
   </g>
 </svg>`,
       diagramCaption: "Continuous variation forms a bell-curve histogram with touching bars; discontinuous variation uses a bar chart with gaps; Bb × Bb predicts a 3:1 dominant-to-recessive ratio.",
-      whyItWorks: "Continuous traits like height are controlled by dozens of different genes *plus* nutrition, so tiny positive and negative effects add up randomly — mathematically creating a bell-shaped normal curve. Discontinuous traits like ABO blood group depend on a single gene locus, producing crisp, non-overlapping categories.",
+      whyItWorks: "Continuous traits like height are controlled by hundreds of different genes *plus* nutrition, so tiny positive and negative effects add up randomly — mathematically creating a bell-shaped normal curve. Discontinuous traits like ABO blood group depend on a single gene locus, producing crisp, non-overlapping categories.",
       keyPoints: [
         "**Inherited** traits (blood group, eye colour) come solely from DNA; **environmental** traits (scars, language) come solely from surroundings; **combined** traits (height, mass) come from both.",
         "**Continuous variation** spans any value in a range → plotted as a **histogram / bell-shaped normal distribution curve**.",
@@ -215,7 +223,7 @@ export const guide: TopicGuide = {
         "**Homozygous** = two identical alleles (`BB` or `bb`); **Heterozygous** = two different alleles (`Bb`, where the dominant allele masks the recessive).",
       ],
       strategies: [
-        "Ask the **'In-Between Test'** to separate continuous from discontinuous: can someone have a value halfway between two measurements (like 161.4 cm between 161 cm and 162 cm)? Yes → **continuous**; No (no blood group halfway between A and O!) → **discontinuous**.",
+        "Ask the **'In-Between Test'** to separate continuous from discontinuous: can someone have a value halfway between two measurements (like 161.5 cm between 161 cm and 162 cm)? Yes → **continuous**; No (no blood group halfway between A and O!) → **discontinuous**.",
         "Always check whether a Punnett square question asks for **genotype** (`25% BB, 50% Bb, 25% bb`) or **phenotype** (`75% dominant, 25% recessive`).",
         "Remember: each baby is an independent genetic 'coin toss' — a 25% probability means 1 in 4 chance *per pregnancy*, not that 4 children automatically guarantee 1 recessive child!",
       ],
@@ -258,7 +266,7 @@ export const guide: TopicGuide = {
       body: [
         "**Evolution** is the gradual change in the inherited characteristics of a population over many generations, which can eventually lead to the formation of new species. In 1859, **Charles Darwin** published *On the Origin of Species* (after his voyage on HMS *Beagle* to the **Galápagos Islands** and independent work by **Alfred Russel Wallace** in the Malay Archipelago right next to Singapore!), explaining *how* evolution happens: **natural selection**.",
         "### The 5-Step Exam Mechanism of Natural Selection (V-C-S-R-G)\nTo earn full marks on ANY natural selection question, hit all five logical steps in order:\n1. **Variation (Mutation):** Within a population there is **genetic variation** caused by random **mutations** in DNA (e.g. some beetles are darker, some bacteria carry a resistance allele, some finches have thicker beaks).\n2. **Competition / Selection Pressure:** Organisms compete for limited resources (food, territory, mates) or face a **selection pressure** (predators, drought, cold, antibiotics).\n3. **Survival of the Better Adapted:** Individuals with an **advantageous adaptation** are more likely to **survive**.\n4. **Reproduction & Inheritance:** Surviving individuals **reproduce** and pass their advantageous **alleles (genes)** on to their offspring.\n5. **Generations (Population Shift):** Over **many generations**, the advantageous allele becomes much more common in the population.",
-        "### Three Classic Case Studies\n- **Peppered Moths (*Biston betularia*):** Before the Industrial Revolution, pale speckled moths camouflaged against lichen-covered birch bark. Soot killed the lichen and blackened the trunks, so birds ate pale moths and **dark mutants survived and reproduced**. After Clean Air Acts cleaned the bark, selection reversed and pale moths rebounded!\n- **Darwin's Galápagos Finches:** Ancestral finches spread across islands with different foods. On islands with hard seeds, birds with slightly thicker, stronger beaks survived droughts better and passed on thick-beak alleles; on insect-rich islands, narrow probing beaks were favoured.\n- **Antibiotic-Resistant Bacteria (e.g. MRSA):** Bacteria reproduce every ~20 minutes, so random mutations frequently occur. If a random mutation gives resistance, exposure to an antibiotic kills the non-resistant bacteria while the **resistant mutants survive and multiply rapidly** with zero competition. Finishing a full prescribed course of antibiotics helps wipe out partially resistant strains before they spread!",
+        "### Three Classic Case Studies\n- **Peppered Moths (*Biston betularia*):** Before the Industrial Revolution, pale speckled moths camouflaged against lichen-covered birch bark. Air pollution killed the lichen and soot blackened the trunks, so birds ate pale moths and **dark mutants survived and reproduced**. After Clean Air Acts cleaned the bark, selection reversed and pale moths rebounded!\n- **Darwin's Galápagos Finches:** Ancestral finches spread across islands with different foods. On islands with hard seeds, birds with slightly thicker, stronger beaks survived droughts better and passed on thick-beak alleles; on insect-rich islands, narrow probing beaks were favoured.\n- **Antibiotic-Resistant Bacteria (e.g. MRSA):** Bacteria reproduce every ~20 minutes, so random mutations frequently occur. If a random mutation gives resistance, exposure to an antibiotic kills the non-resistant bacteria while the **resistant mutants survive and multiply rapidly** with zero competition. Finishing a full prescribed course of antibiotics helps wipe out partially resistant strains before they spread!",
         "### Darwin vs Lamarck (Common Exam Contrast)\n- **Jean-Baptiste Lamarck** mistakenly thought traits *acquired during a lifetime* (like a giraffe stretching its neck) were passed directly to offspring. We now know acquired changes do NOT rewrite gamete DNA.\n- **Charles Darwin** correctly showed that **pre-existing inherited variation** is filtered by survival and reproduction over many generations.",
       ].join("\n\n"),
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-stage flowchart of natural selection in peppered moths showing genetic variation, bird predation selection pressure, survival and reproduction, and allele frequency shift over generations">
@@ -268,12 +276,12 @@ export const guide: TopicGuide = {
   <g transform="translate(14,36)">
     <rect x="0" y="0" width="122" height="164" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>
     <text x="61" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--brand)">1. Variation</text>
-    <rect x="12" y="26" width="98" height="86" rx="6" fill="var(--ink-2)" opacity="0.75"/>
-    <circle cx="34" cy="48" r="8" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.2"/>
-    <circle cx="64" cy="54" r="8" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.2"/>
-    <circle cx="88" cy="46" r="8" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.2"/>
-    <circle cx="42" cy="86" r="8" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.2"/>
-    <circle cx="82" cy="88" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.8"/>
+    <rect x="12" y="26" width="98" height="86" rx="6" fill="#5f594f"/>
+    <circle cx="34" cy="48" r="8" fill="#f4f2ec" stroke="#171a2f" stroke-width="1.2"/>
+    <circle cx="64" cy="54" r="8" fill="#f4f2ec" stroke="#171a2f" stroke-width="1.2"/>
+    <circle cx="88" cy="46" r="8" fill="#f4f2ec" stroke="#171a2f" stroke-width="1.2"/>
+    <circle cx="42" cy="86" r="8" fill="#f4f2ec" stroke="#171a2f" stroke-width="1.2"/>
+    <circle cx="82" cy="88" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.8"/>
     <text x="61" y="130" text-anchor="middle" font-size="9.5" fill="var(--ink)">Random mutation</text>
     <text x="61" y="144" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">creates rare dark</text>
     <text x="61" y="157" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">moth variant</text>
@@ -284,14 +292,15 @@ export const guide: TopicGuide = {
   <g transform="translate(152,36)">
     <rect x="0" y="0" width="122" height="164" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>
     <text x="61" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--bad)">2. Selection</text>
-    <rect x="12" y="26" width="98" height="86" rx="6" fill="var(--ink-2)" opacity="0.75"/>
-    <circle cx="34" cy="48" r="8" fill="var(--surface)" stroke="var(--bad)" stroke-width="1.8"/>
-    <path d="M 28 42 L 40 54 M 40 42 L 28 54" stroke="var(--bad)" stroke-width="2"/>
-    <circle cx="64" cy="54" r="8" fill="var(--surface)" stroke="var(--bad)" stroke-width="1.8"/>
-    <path d="M 58 48 L 70 60 M 70 48 L 58 60" stroke="var(--bad)" stroke-width="2"/>
-    <circle cx="88" cy="46" r="8" fill="var(--surface)" stroke="var(--bad)" stroke-width="1.8"/>
-    <path d="M 82 40 L 94 52 M 94 40 L 82 52" stroke="var(--bad)" stroke-width="2"/>
-    <circle cx="82" cy="88" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="2"/>
+    <rect x="12" y="26" width="98" height="86" rx="6" fill="#5f594f"/>
+    <circle cx="34" cy="48" r="8" fill="#f4f2ec" stroke="#c2410c" stroke-width="1.8"/>
+    <path d="M 28 42 L 40 54 M 40 42 L 28 54" stroke="#c2410c" stroke-width="2"/>
+    <circle cx="64" cy="54" r="8" fill="#f4f2ec" stroke="#c2410c" stroke-width="1.8"/>
+    <path d="M 58 48 L 70 60 M 70 48 L 58 60" stroke="#c2410c" stroke-width="2"/>
+    <circle cx="88" cy="46" r="8" fill="#f4f2ec" stroke="#c2410c" stroke-width="1.8"/>
+    <path d="M 82 40 L 94 52 M 94 40 L 82 52" stroke="#c2410c" stroke-width="2"/>
+    <circle cx="42" cy="86" r="8" fill="#f4f2ec" stroke="#171a2f" stroke-width="1.2"/>
+    <circle cx="82" cy="88" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="2"/>
     <text x="61" y="130" text-anchor="middle" font-size="9.5" fill="var(--ink)">Predator birds spot</text>
     <text x="61" y="144" text-anchor="middle" font-size="9.5" fill="var(--bad)">&amp; eat pale moths</text>
     <text x="61" y="157" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">on dark bark</text>
@@ -302,11 +311,11 @@ export const guide: TopicGuide = {
   <g transform="translate(290,36)">
     <rect x="0" y="0" width="122" height="164" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>
     <text x="61" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--good)">3. Survive &amp; Breed</text>
-    <rect x="12" y="26" width="98" height="86" rx="6" fill="var(--ink-2)" opacity="0.75"/>
-    <circle cx="42" cy="86" r="7" fill="var(--surface)" stroke="var(--ink)" stroke-width="1"/>
-    <circle cx="44" cy="50" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.8"/>
-    <circle cx="72" cy="64" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.8"/>
-    <circle cx="88" cy="90" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.8"/>
+    <rect x="12" y="26" width="98" height="86" rx="6" fill="#5f594f"/>
+    <circle cx="42" cy="86" r="7" fill="#f4f2ec" stroke="#171a2f" stroke-width="1"/>
+    <circle cx="44" cy="50" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.8"/>
+    <circle cx="72" cy="64" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.8"/>
+    <circle cx="88" cy="90" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.8"/>
     <text x="61" y="130" text-anchor="middle" font-size="9.5" fill="var(--ink)">Camouflaged dark</text>
     <text x="61" y="144" text-anchor="middle" font-size="9.5" fill="var(--good)">moths reproduce &amp;</text>
     <text x="61" y="157" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">pass dark alleles</text>
@@ -317,22 +326,22 @@ export const guide: TopicGuide = {
   <g transform="translate(428,36)">
     <rect x="0" y="0" width="118" height="164" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.2"/>
     <text x="59" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">4. Generations</text>
-    <rect x="10" y="26" width="98" height="86" rx="6" fill="var(--ink-2)" opacity="0.75"/>
-    <circle cx="32" cy="48" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.5"/>
-    <circle cx="62" cy="46" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.5"/>
-    <circle cx="86" cy="58" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.5"/>
-    <circle cx="42" cy="84" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.5"/>
-    <circle cx="76" cy="88" r="8" fill="var(--ink)" stroke="var(--good)" stroke-width="1.5"/>
+    <rect x="10" y="26" width="98" height="86" rx="6" fill="#5f594f"/>
+    <circle cx="32" cy="48" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.5"/>
+    <circle cx="62" cy="46" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.5"/>
+    <circle cx="86" cy="58" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.5"/>
+    <circle cx="42" cy="84" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.5"/>
+    <circle cx="76" cy="88" r="8" fill="#1f242c" stroke="#4ade80" stroke-width="1.5"/>
     <text x="59" y="130" text-anchor="middle" font-size="9.5" fill="var(--ink)">Dark allele now</text>
-    <text x="59" y="144" text-anchor="middle" font-size="9.5" fill="var(--ink)">dominates the</text>
+    <text x="59" y="144" text-anchor="middle" font-size="9.5" fill="var(--ink)">is common in the</text>
     <text x="59" y="157" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">population</text>
   </g>
 
   <rect x="14" y="210" width="532" height="28" rx="6" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1"/>
-  <text x="280" y="228" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--brand)">5 Exam Steps: Variation (Mutation) → Competition/Predation → Survival → Reproduction (Alleles) → Generations</text>
+  <text x="280" y="228" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--brand)">5 steps: Variation (mutation) → Competition → Survival → Reproduction (alleles) → Generations</text>
 </svg>`,
       diagramCaption: "Individuals do NOT adapt by choice — pre-existing genetic variants survive selection pressures better and pass their alleles to future generations.",
-      whyItWorks: "Natural selection needs no conscious plan: whenever inherited traits affect survival or reproductive odds in a limited environment, mathematics guarantees that alleles improving survival represent a larger slice of the next generation's gene pool!",
+      whyItWorks: "Natural selection needs no conscious plan: whenever inherited traits affect survival or reproductive odds in a limited environment, alleles that improve survival are very likely to make up a larger slice of the next generation's gene pool!",
       keyPoints: [
         "Random **mutations** in DNA generate new **alleles** and genetic variation within a population.",
         "Follow the **5 steps**: **V**ariation/mutation → **C**ompetition/selection pressure → **S**urvival of better-adapted → **R**eproduction passing advantageous **alleles** → shift over many **G**enerations.",
@@ -360,7 +369,7 @@ export const guide: TopicGuide = {
           answer: "Random mutation creates resistant bacteria → antibiotic kills non-resistant bacteria → resistant individuals survive → reproduce and pass on the resistance allele → population becomes predominantly resistant over generations.",
           yourTurn: {
             question: "What random change in DNA originally creates a brand-new allele such as antibiotic resistance or dark wing colour? (One word.)",
-            answer: { type: "text", accept: ["mutation", "mutations", "gene mutation"], display: "mutation" },
+            answer: { type: "text", accept: ["mutation","mutations","gene mutation","genetic mutation","random mutation","DNA mutation"], display: "mutation" },
             solution: "A random **mutation** (change in the DNA base sequence) creates brand-new alleles in a population.",
           },
         },
@@ -419,13 +428,13 @@ export const guide: TopicGuide = {
     <text x="12" y="180" font-size="9.5" fill="var(--ink-2)">Simple shelled trilobites (soft life decayed)</text>
     <text x="266" y="173" text-anchor="end" font-size="14">🐚</text>
 
-    <text x="140" y="205" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Deeper undisturbed strata = Older fossils</text>
+    <text x="140" y="205" text-anchor="middle" font-size="9" fill="var(--ink-2)">Deeper undisturbed strata = older fossils (Ma = million years ago)</text>
   </g>
 
   <g transform="translate(314,34)">
     <rect x="0" y="0" width="230" height="96" rx="8" fill="var(--surface-2)" stroke="var(--bad)" stroke-width="1.2"/>
-    <text x="115" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">5 Main Extinction Drivers</text>
-    <text x="12" y="36" font-size="10" fill="var(--ink)">• Rapid climate / habitat loss</text>
+    <text x="115" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">Main Extinction Drivers</text>
+    <text x="12" y="36" font-size="10" fill="var(--ink)">• Rapid climate change / habitat loss</text>
     <text x="12" y="51" font-size="10" fill="var(--ink)">• New predators (e.g. invasive rats)</text>
     <text x="12" y="66" font-size="10" fill="var(--ink)">• New diseases / lethal pathogens</text>
     <text x="12" y="81" font-size="10" fill="var(--ink)">• Stronger competitors or asteroids</text>
@@ -441,7 +450,7 @@ export const guide: TopicGuide = {
       diagramCaption: "Left: undisturbed sedimentary strata record increasing complexity from deep ancient layers up to modern surface layers. Right: drivers of extinction and conservation strategies.",
       whyItWorks: "Biodiversity acts like an ecological insurance policy: genetically varied populations carry rare alleles that can survive new diseases or warming climates, while complex food webs keep ecosystems stable even if one population dips.",
       keyPoints: [
-        "**Fossils** form in **sedimentary rock** via mineral replacement of hard parts, trace impressions, or preservation without decay (amber, ice, peat bogs).",
+        "**Fossils** form in **sedimentary rock** by mineral replacement of hard parts or as trace impressions; whole organisms can also be preserved without decay in amber, ice or peat bogs.",
         "The **fossil record is incomplete** because early life was **soft-bodied** (decayed rapidly), geological activity destroyed rocks, and many fossils remain undiscovered.",
         "**Extinction** is the permanent loss of every individual of a species, driven by habitat loss, rapid climate change, new predators, new diseases, stronger competitors, or catastrophic events.",
         "**Biodiversity** maintains stable interdependent ecosystems, food security, and future medicines.",
@@ -511,7 +520,7 @@ export const guide: TopicGuide = {
       "Define allele, dominant, recessive, homozygous, heterozygous, genotype, and phenotype, and complete 2×2 Punnett squares.",
       "Explain natural selection in 5 clear steps using peppered moths, Darwin's finches, or antibiotic-resistant bacteria.",
       "Contrast Darwin's theory of natural selection with Lamarck's rejected theory of inherited acquired characteristics.",
-      "Explain three ways fossils form in sedimentary rock and why the fossil record has gaps.",
+      "Explain three ways fossils form (mineral replacement, traces, preservation without decay) and why the fossil record has gaps.",
       "State the main causes of extinction (including asteroid impacts and human habitat destruction).",
       "Explain why biodiversity matters (ecosystem stability, medicines, food) and how reserves, captive breeding, seed banks, and gene banks protect species.",
     ],
@@ -552,7 +561,7 @@ export const guide: TopicGuide = {
     ],
     realWorld: [
       {
-        title: "Alfred Russel Wallace in Singapore (1854–1862)",
+        title: "Alfred Russel Wallace in Singapore and the Malay Archipelago (1854–1862)",
         detail: "Before co-publishing the theory of natural selection with Darwin in 1858, Wallace spent months collecting beetles and birds right in Singapore's Bukit Timah forest — spotting biodiversity patterns across the Malay Archipelago!",
         emoji: "🪲",
       },
@@ -563,7 +572,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "Bukit Timah Nature Reserve Biodiversity",
-        detail: "Despite covering only 1.6 square kilometres, Singapore's Bukit Timah Nature Reserve holds more native tree species than the entire continent of North America — showcasing why conserving tropical rainforest habitats is vital.",
+        detail: "Despite covering only 1.6 square kilometres, Singapore's Bukit Timah Nature Reserve is home to hundreds of native tree species — showcasing why conserving tropical rainforest habitats is vital.",
         emoji: "🌴",
       },
       {

@@ -57,6 +57,24 @@ function makeSeq(rng: { pick<T>(items: readonly T[]): T }, len: number): string[
   return out;
 }
 
+/**
+ * A base sequence is only right if every letter is right, so it is marked in `exact` form: the usual
+ * typo tolerance would pass one wrong base, and a lone "A" would be dropped as if it were the word "a".
+ */
+function seqAnswer(comp: readonly string[]) {
+  const joined = comp.join("");
+  const spaced = comp.join(" ");
+  return {
+    type: "text" as const,
+    accept: [joined, spaced, comp.join("-"), comp.join(", "), comp.join(","), joined.replace(/(.{3})(?=.)/g, "$1 ")],
+    exact: true,
+    display: spaced,
+  };
+}
+
+/** "A" or "An" in front of a name. */
+const article = (name: string) => (/^[aeiou]/i.test(name) ? "An" : "A");
+
 export const drills: Drill[] = [
   {
     id: "dna-and-evolution.base-pairing",
@@ -69,11 +87,10 @@ export const drills: Drill[] = [
         if (rng.bool(0.75)) {
           const seq = makeSeq(rng, 4);
           const comp = seq.map((b) => COMP[b]);
-          const joined = comp.join("");
           const spaced = comp.join(" ");
           return {
             prompt: `Write the complementary DNA base sequence matching **${seq.join(" ")}**.`,
-            answer: { type: "text", accept: [joined, spaced], display: spaced },
+            answer: seqAnswer(comp),
             hint: "Pair Adenine (A) ↔ Thymine (T) and Cytosine (C) ↔ Guanine (G).",
             solution: [
               `Match each base (${seq.map((b, i) => `${b}→${comp[i]}`).join(", ")}) → **${spaced}**.`,
@@ -85,7 +102,7 @@ export const drills: Drill[] = [
         if (askGamete) {
           const hap = sp.diploid / 2;
           return {
-            prompt: `A **${sp.name}** body cell has **${sp.diploid}** chromosomes. How many chromosomes are inside a single ${sp.name} **gamete** (sex cell)?`,
+            prompt: `${article(sp.name)} **${sp.name}** body cell has **${sp.diploid}** chromosomes. How many chromosomes are inside a single ${sp.name} **gamete** (sex cell)?`,
             answer: { type: "number", value: hap },
             traps: [
               { spec: { type: "number", value: sp.diploid }, feedback: "Gametes carry HALF the diploid body-cell chromosome count." },
@@ -96,7 +113,7 @@ export const drills: Drill[] = [
         }
         const hap = sp.diploid / 2;
         return {
-          prompt: `A **${sp.name}** gamete contains **${hap}** chromosomes. How many chromosomes are in a normal ${sp.name} **body cell** (zygote)?`,
+          prompt: `${article(sp.name)} **${sp.name}** gamete contains **${hap}** chromosomes. How many chromosomes are in a normal ${sp.name} **body cell**?`,
           answer: { type: "number", value: sp.diploid },
           traps: [
             { spec: { type: "number", value: hap }, feedback: "Fertilisation fuses two gametes (egg + sperm), doubling the haploid count." },
@@ -110,11 +127,10 @@ export const drills: Drill[] = [
         if (rng.bool(0.5)) {
           const seq = makeSeq(rng, 6);
           const comp = seq.map((b) => COMP[b]);
-          const joined = comp.join("");
           const spaced = comp.join(" ");
           return {
             prompt: `Write the complementary DNA strand matching the 6-base sequence **${seq.join(" ")}**.`,
-            answer: { type: "text", accept: [joined, spaced], display: spaced },
+            answer: seqAnswer(comp),
             hint: "A pairs with T; C pairs with G.",
             solution: [
               `Complementary bases (${seq.map((b, i) => `${b}→${comp[i]}`).join(", ")}) → **${spaced}**.`,
@@ -443,17 +459,17 @@ export const drills: Drill[] = [
     level: 3,
     guideRef: "fossils-extinction-biodiversity",
     generate(rng, tier) {
-      const ecosystems = [
-        "tropical rainforest",
-        "mangrove wetland",
-        "coral reef",
-        "peat swamp forest",
-        "coastal estuary",
-        "temperate woodland",
-        "savannah grassland",
-        "alpine meadow",
-      ] as const;
-      const groups = ["bird", "amphibian", "orchid", "beetle", "reef fish", "butterfly", "mammal"] as const;
+      // Each habitat is paired only with groups that really live there.
+      const ecosystems: ReadonlyArray<{ name: string; groups: readonly string[] }> = [
+        { name: "tropical rainforest", groups: ["bird", "amphibian", "orchid", "beetle", "butterfly", "mammal"] },
+        { name: "mangrove wetland", groups: ["bird", "fish", "crab"] },
+        { name: "coral reef", groups: ["reef fish", "coral", "sea slug"] },
+        { name: "peat swamp forest", groups: ["bird", "orchid", "beetle", "butterfly", "mammal"] },
+        { name: "coastal estuary", groups: ["bird", "fish"] },
+        { name: "temperate woodland", groups: ["bird", "beetle", "moth"] },
+        { name: "savannah grassland", groups: ["bird", "beetle", "butterfly", "mammal"] },
+        { name: "mountain meadow", groups: ["wildflower", "beetle", "butterfly"] },
+      ];
 
       if (tier === 1) {
         if (rng.bool(0.5)) {
@@ -489,8 +505,9 @@ export const drills: Drill[] = [
       }
 
       if (tier === 2) {
-        const eco = rng.pick(ecosystems);
-        const grp = rng.pick(groups);
+        const home = rng.pick(ecosystems);
+        const eco = home.name;
+        const grp = rng.pick(home.groups);
         const orig = rng.pick([40, 50, 80, 100, 120, 150, 160, 200, 250]);
         const pct = rng.pick([10, 15, 20, 25, 30, 35, 40, 45, 50]);
         const lost = (orig * pct) / 100;

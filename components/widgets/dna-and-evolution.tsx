@@ -10,7 +10,7 @@ const NEXT_BASE: Record<Base, Base> = { A: "T", T: "C", C: "G", G: "A" };
 const COMP_BASE: Record<Base, Base> = { A: "T", T: "A", C: "G", G: "C" };
 
 const BASE_COLOR: Record<Base, string> = {
-  A: "var(--brand)",
+  A: "var(--info)",
   T: "var(--bad)",
   C: "var(--good)",
   G: "var(--ink-2)",
@@ -145,7 +145,7 @@ function DnaHelixBuilder() {
         </div>
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 min-w-0">
-          <Readout label="Adenine (A)" value={`${countA} (${pctA}%)`} tone="brand" />
+          <Readout label="Adenine (A)" value={<span style={{ color: BASE_COLOR.A }}>{`${countA} (${pctA}%)`}</span>} />
           <Readout label="Thymine (T)" value={`${countT} (${pctA}%)`} tone="bad" />
           <Readout label="Cytosine (C)" value={`${countC} (${pctC}%)`} tone="good" />
           <Readout label="Guanine (G)" value={`${countG} (${pctC}%)`} tone="ink" />
@@ -174,8 +174,8 @@ const MOTH_SLOTS: ReadonlyArray<{ x: number; y: number }> = [
 ];
 
 function PepperedMothSelectionSim() {
-  const [sootPct, setSootPct] = useState<number>(85);
-  const [startDarkPct, setStartDarkPct] = useState<number>(15);
+  const [sootPct, setSootPct] = useState<number>(90);
+  const [startDarkPct, setStartDarkPct] = useState<number>(10);
   const [generations, setGenerations] = useState<number>(12);
   const [envPreset, setEnvPreset] = useState<BarkEnv>("soot");
 
@@ -183,7 +183,7 @@ function PepperedMothSelectionSim() {
     setEnvPreset(e);
     if (e === "clean") {
       setSootPct(10);
-      setStartDarkPct(40);
+      setStartDarkPct(5);
     } else if (e === "soot") {
       setSootPct(90);
       setStartDarkPct(10);

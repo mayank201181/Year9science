@@ -8,7 +8,7 @@ const PRESETS: Record<PresetKey, { label: string; input: number; eff: number; us
   filament: { label: "Filament Bulb", input: 100, eff: 10, usefulLabel: "Useful Light" },
   car: { label: "Petrol Car", input: 600, eff: 25, usefulLabel: "Useful Kinetic" },
   motor: { label: "Electric Motor", input: 400, eff: 75, usefulLabel: "Useful Kinetic" },
-  led: { label: "Modern LED", input: 100, eff: 80, usefulLabel: "Useful Light" },
+  led: { label: "Modern LED", input: 100, eff: 40, usefulLabel: "Useful Light" },
 };
 
 function SankeyStudio() {
@@ -22,23 +22,25 @@ function SankeyStudio() {
     setEffPct(PRESETS[key].eff);
   };
 
-  const useful = Math.round((totalInput * effPct) / 100);
-  const wasted = totalInput - useful;
+  const useful = Math.round((totalInput * effPct) / 10) / 10;
+  const wasted = Math.round((totalInput - useful) * 10) / 10;
   const effDec = (effPct / 100).toFixed(2);
 
   // Proportional SVG band heights (total band = 110 px)
   const totalPx = 110;
   const topY = 38;
-  const usefulPx = Math.max(8, (effPct / 100) * totalPx);
+  const usefulPx = (effPct / 100) * totalPx;
   const wastedPx = totalPx - usefulPx;
   const splitY = topY + usefulPx;
   const bottomY = topY + totalPx;
+  // Keep the input label inside the wider band, clear of the split line
+  const inputLabelY = usefulPx >= wastedPx ? topY + usefulPx / 2 : splitY + wastedPx / 2;
 
   return (
     <WidgetFrame
       title="Interactive Sankey Diagram & Efficiency Explorer"
       tryThis={[
-        "Compare the **Filament Bulb** and **Modern LED** presets — notice how arrow thickness flips!",
+        "Compare the **Filament Bulb** and **Modern LED** presets — both take in 100 W, so how many times thicker is the LED's useful arrow?",
         "Set Total Input to **500 W** and adjust Efficiency until Wasted Thermal equals **150 W**.",
       ]}
       caption={
@@ -58,7 +60,7 @@ function SankeyStudio() {
             { value: "filament", label: "Filament (10%)" },
             { value: "car", label: "Petrol Car (25%)" },
             { value: "motor", label: "Motor (75%)" },
-            { value: "led", label: "LED (80%)" },
+            { value: "led", label: "LED (40%)" },
           ]}
         />
 
@@ -109,14 +111,14 @@ function SankeyStudio() {
             <line x1="34" y1={topY} x2="34" y2={bottomY} stroke="var(--ink)" strokeWidth="2" />
             <line x1="29" y1={topY} x2="39" y2={topY} stroke="var(--ink)" strokeWidth="2" />
             <line x1="29" y1={bottomY} x2="39" y2={bottomY} stroke="var(--ink)" strokeWidth="2" />
-            <text x="122" y={topY + totalPx / 2 - 4} textAnchor="middle" fontSize="13" fontWeight="800" fill="var(--ink)">
+            <text x="122" y={inputLabelY - 4} textAnchor="middle" fontSize="13" fontWeight="800" fill="var(--ink)">
               Total Input
             </text>
-            <text x="122" y={topY + totalPx / 2 + 13} textAnchor="middle" fontSize="13" fontWeight="800" fill="var(--brand)">
+            <text x="122" y={inputLabelY + 13} textAnchor="middle" fontSize="13" fontWeight="800" fill="var(--brand)">
               {totalInput} W
             </text>
             {/* Useful label */}
-            <text x="348" y={Math.max(24, topY + usefulPx / 2 - 2)} textAnchor="middle" fontSize="12" fontWeight="800" fill="var(--good)">
+            <text x={usefulPx < 30 ? 430 : 348} y={usefulPx < 30 ? splitY + 30 : topY + usefulPx / 2 + 4} textAnchor="middle" fontSize="12" fontWeight="800" fill="var(--good)">
               {PRESETS[preset].usefulLabel}: {useful} W ({effPct}%)
             </text>
             {/* Wasted label */}
@@ -148,11 +150,11 @@ function WorkPowerCraneLab() {
 
   const workDone = force * height;
   const usefulPower = Math.round(workDone / time);
-  const inputPower = Math.round(usefulPower / (effPct / 100));
+  const inputPower = Math.round(workDone / time / (effPct / 100));
   const wastedPower = inputPower - usefulPower;
 
-  // Map height (2..30 m) onto crane vertical shaft (y = 185 down to y = 55)
-  const crateY = 185 - ((height - 2) / 28) * 120;
+  // To scale: 4 px per metre above the ground line (y = 210), crate 28 px tall
+  const crateY = 182 - height * 4;
   // Bar chart scale up to max possible or dynamic scale
   const maxBarPower = Math.max(inputPower, 1000);
   const usefulBarW = Math.min(200, (usefulPower / maxBarPower) * 200);
@@ -237,7 +239,7 @@ function WorkPowerCraneLab() {
             </text>
             {/* Height arrow */}
             <line x1="196" y1={crateY + 28} x2="196" y2="210" stroke="var(--good)" strokeWidth="2" strokeDasharray="3,2" />
-            <text x="204" y={(crateY + 28 + 210) / 2 + 4} fontSize="11" fontWeight="800" fill="var(--good)">
+            <text x="204" y={Math.min(204, (crateY + 28 + 210) / 2 + 4)} fontSize="11" fontWeight="800" fill="var(--good)">
               {height} m
             </text>
 

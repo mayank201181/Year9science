@@ -788,7 +788,7 @@ export const mcqPapers: Paper[] = [
           "Notice that the plant's own drying pod supplies the sudden mechanical launch force.",
         ],
         explanation:
-          "Drying tension pods that snap open and catapult seeds away — seen in balsam and Gippsland wattles — are classic examples of explosive (self-) dispersal. Unlike wind dispersal, the seeds are launched mechanically by the pod rather than floating on papery wings or parachutes.",
+          "Drying pods that twist, snap open and catapult seeds away — as in gorse and Gippsland wattles — are a classic example of explosive (self-) dispersal. Unlike wind dispersal, the seeds are launched mechanically by the pod rather than floating on papery wings or parachutes.",
       },
       {
         id: "botany-m2-q20",
@@ -970,7 +970,7 @@ export const mcqPapers: Paper[] = [
           "Clover poisons moss by releasing acidic oxygen through its roots",
           "Moss can only grow where temperatures exceed 45 °C in summer",
           "Light intensity has no effect on either moss or clover growth",
-          "Clover thrives in high light whereas moss prefers shadier, moister zones",
+          "Clover is most abundant in bright light but moss is most abundant in shade",
         ],
         answerIndex: 3,
         hints: [
@@ -978,7 +978,7 @@ export const mcqPapers: Paper[] = [
           "Look for the conclusion supported directly by the transect data without inventing unmeasured mechanisms.",
         ],
         explanation:
-          "The transect data show opposite distributions along the shade-to-sun gradient: moss thrives under shaded, moister canopy conditions while clover outcompetes it in bright open sunlight.",
+          "The transect data show opposite distributions along the shade-to-sun gradient: moss cover is highest in the shade and clover cover is highest in bright open sunlight. The data do not show why, because soil moisture and competition were not measured.",
       },
       {
         id: "botany-m3-q09",
@@ -1681,7 +1681,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "plant-transport",
-        question: "Giant mountain ash (*Eucalyptus regnans*) trees in Gippsland lift water over 90 metres without a heart or muscles. Which property of water lets evaporation from leaves pull the whole column upwards?",
+        question: "Giant mountain ash (*Eucalyptus regnans*) trees, which grow in Gippsland, can lift water over 90 metres without a heart or muscles. Which property of water lets evaporation from leaves pull the whole column upwards?",
         options: [
           "Cohesion causes water molecules to stick together in an unbroken chain under tension",
           "Water molecules repel one another strongly, forcing liquid up narrow xylem pipes",
@@ -1841,7 +1841,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "reproduction-fieldwork",
-        question: "In an insect-pollinated flower such as hibiscus, what are the functions of the sepals and the filament?",
+        question: "In an insect-pollinated flower such as a buttercup, what are the functions of the sepals and the filament?",
         options: [
           "Sepals make sticky pollen grains; the filament catches pollen on a feathery tip",
           "Sepals swell into the ripe fruit; the filament produces sugary nectar drops",
@@ -1879,7 +1879,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "reproduction-fieldwork",
-        question: "Why do wind-pollinated grasses produce vastly greater quantities of pollen grains than insect-pollinated hibiscus flowers?",
+        question: "Why do wind-pollinated grasses produce vastly greater quantities of pollen grains than insect-pollinated sweet pea flowers?",
         options: [
           "Grass pollen grains are heavy and sticky so insects carry most of them away",
           "Wind blows pollen randomly so most grains miss a compatible stigma and huge numbers ensure success",
@@ -1952,7 +1952,7 @@ export const mcqPapers: Paper[] = [
           "Now check Specimen 3 (buoyant husk → floating) and Specimen 4 (drying tension pod).",
         ],
         explanation:
-          "Stiff hooks cling to animal fur (animal), a fluffy parachute catches breezes like dandelion (wind), a buoyant air-filled husk floats like coconut (water), and a drying tension pod snaps open like balsam or wattle (explosive). Mixing up buoyant husks with wind parachutes is a common rush error.",
+          "Stiff hooks cling to animal fur (animal), a fluffy parachute catches breezes like dandelion (wind), a buoyant air-filled husk floats like coconut (water), and a drying pod coils and snaps open like gorse or wattle (explosive). Mixing up buoyant husks with wind parachutes is a common rush error.",
       },
       {
         id: "botany-m5-q17",
@@ -1999,7 +1999,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "reproduction-fieldwork",
-        question: "Students on campus notice sedge grass grows densely beside a wet pond edge but vanishes 12 m up a dry grassy bank. Which fieldwork plan best investigates this pattern?",
+        question: "Students on campus notice that sedge grows densely beside a wet pond edge but vanishes 12 m up a dry grassy bank. Which fieldwork plan best investigates this pattern?",
         options: [
           "Scatter ten random quadrats solely on the dry bank and estimate total sedge population",
           "Count every sedge blade within 1 m of the pond and ignore the dry upper bank",

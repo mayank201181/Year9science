@@ -407,7 +407,7 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         guideRef: "plant-transport",
         question:
-          "Mountain ash (*Eucalyptus regnans*) trees in Gippsland lift water over 90 metres from soil to canopy without any heart or pump. Explain step by step how the transpiration stream moves water continuously from the soil out into the air. [4 marks]",
+          "Mountain ash (*Eucalyptus regnans*) trees, which grow in Gippsland, can lift water over 90 metres from soil to canopy without any heart or pump. Explain step by step how the transpiration stream moves water continuously from the soil out into the air. [4 marks]",
         marks: 4,
         hints: [
           "Start at the leaves: distinguish liquid evaporation inside the leaf from gas diffusion through stomata.",
@@ -415,14 +415,14 @@ export const morePapers: Paper[] = [
           "Finish at the roots: name the process drawing replacement water from the soil into root hair cells.",
         ],
         modelAnswer:
-          "Inside the leaves, liquid water evaporates from the moist surfaces of spongy mesophyll cells into the air spaces and water vapour diffuses out through open stomata. Losing water lowers pressure at the top of the leaf, creating a suction pull. Because cohesion makes water molecules stick together, an unbroken column of water is pulled continuously upwards through rigid, lignified xylem vessels. This upward tension draws replacement water from the soil into root hair cells by osmosis.",
+          "Inside the leaves, liquid water evaporates from the moist surfaces of spongy mesophyll cells into the air spaces and water vapour diffuses out through open stomata. Losing water lowers the pressure in the leaf's xylem, creating a suction pull. Because cohesion makes water molecules stick together, an unbroken column of water is pulled continuously upwards through rigid, lignified xylem vessels. This upward tension draws replacement water from the soil into root hair cells by osmosis.",
         markScheme: [
           {
             point: "Liquid water evaporates from spongy mesophyll cell surfaces and diffuses out as vapour through stomata",
             keywords: ["evaporat", "diffus", "stomata"],
           },
           {
-            point: "Water loss lowers pressure / creates suction pull at the top of the leaf",
+            point: "Water loss from the leaves lowers the pressure / creates a suction pull at the top of the xylem",
             keywords: ["suction", "pressure", "pull", "tension"],
           },
           {
@@ -640,7 +640,7 @@ export const morePapers: Paper[] = [
             keywords: ["random number", "coordinate"],
           },
           {
-            point: "Sample at least 10 quadrats for a reliable mean and multiply by (total area ÷ quadrat area)",
+            point: "Count the clover in several quadrats, find the mean and multiply it by (total area ÷ quadrat area)",
             keywords: ["10", "mean", "quadrat area", "total area"],
           },
           {
@@ -693,7 +693,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "reproduction-fieldwork",
         question:
-          "Along a 12 m belt transect from dense Gippsland eucalyptus shade (0 m) into an open sunny clearing (12 m), students record moss percentage cover, grass percentage cover, and light intensity every 4 m: at 0 m (200 lux: moss 72%, grass 4%), at 4 m (900 lux: moss 48%, grass 22%), at 8 m (3200 lux: moss 14%, grass 56%), and at 12 m (6500 lux: moss 2%, grass 80%). Explain why students recorded percentage cover instead of counting individual shoots, describe the trends for BOTH plants using data, and name ONE additional abiotic factor and ONE biotic factor that could also influence their distribution. [5 marks]",
+          "Along a 12 m belt transect from dense Gippsland eucalyptus shade (0 m) into an open sunny clearing (12 m), students record moss percentage cover, grass percentage cover, and light intensity every 4 m: at 0 m (2,000 lux: moss 72%, grass 4%), at 4 m (9,000 lux: moss 48%, grass 22%), at 8 m (32,000 lux: moss 14%, grass 56%), and at 12 m (65,000 lux: moss 2%, grass 80%). Explain why students recorded percentage cover instead of counting individual shoots, describe the trends for BOTH plants using data, and name ONE additional abiotic factor and ONE biotic factor that could also influence their distribution. [5 marks]",
         marks: 5,
         hints: [
           "Think about trying to count individual stems of carpet-forming moss or turf grass inside a quadrat.",
@@ -701,7 +701,7 @@ export const morePapers: Paper[] = [
           "Remember: abiotic = non-living (e.g., soil moisture, pH, temperature, wind); biotic = living (e.g., grazing, competition, pests/pathogens).",
         ],
         modelAnswer:
-          "Percentage cover is used because moss and grass form dense, interwoven mats whose individual shoots are too numerous to separate and count reliably, so estimating covered squares in a gridded quadrat is practical. As distance and light rise from 0 m (200 lux) to 12 m (6500 lux), moss cover falls steadily from 72% down to 2% because it prefers shady conditions. Over the same distance, grass cover climbs sharply from 4% up to 80% as brighter sunlight boosts its photosynthesis. An additional abiotic factor is soil moisture (or soil pH, temperature, or wind), while a biotic factor is grazing animals (or competition from taller plants or fungal pathogens).",
+          "Percentage cover is used because moss and grass form dense, interwoven mats whose individual shoots are too numerous to separate and count reliably, so estimating covered squares in a gridded quadrat is practical. As distance and light rise from 0 m (2,000 lux) to 12 m (65,000 lux), moss cover falls steadily from 72% down to 2% because it prefers shady conditions. Over the same distance, grass cover climbs sharply from 4% up to 80% as brighter sunlight boosts its photosynthesis. An additional abiotic factor is soil moisture (or soil pH, temperature, or wind), while a biotic factor is grazing animals (or competition from taller plants or fungal pathogens).",
         markScheme: [
           {
             point: "Moss and grass grow as dense interwoven mats whose individual stems cannot be counted reliably",

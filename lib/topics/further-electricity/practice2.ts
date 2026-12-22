@@ -92,8 +92,8 @@ export const morePapers: Paper[] = [
             keywords: ["reduce the current", "not reduce", "without reducing", "add appreciable resistance"],
           },
           {
-            point: "Explains the voltmeter sits in parallel across the component to compare energy per coulomb between two points.",
-            keywords: ["energy per coulomb", "two ends", "two points", "across the component"],
+            point: "Explains the voltmeter sits in parallel so that it measures the potential difference between the two ends of the component (energy per coulomb between two points).",
+            keywords: ["energy per coulomb","two ends","two points","across the component","potential difference across","potential difference between","voltage across"],
           },
           {
             point: "Explains the voltmeter's high resistance stops current from diverting through the meter.",
@@ -217,22 +217,22 @@ export const morePapers: Paper[] = [
         hints: [
           "Does adding another parallel branch change the 10 V potential difference across the first two branches?",
           "Calculate the current in one 10 Ω branch across 10 V before and after the change.",
-          "Sum the branch currents for two branches versus three branches, and connect to total resistance.",
+          "Sum the branch currents for two branches, then for three branches, and compare the totals.",
         ],
         modelAnswer:
           "(a) The current in each original resistor stays unchanged at {{10 / 10 = 1}} A because every parallel branch remains directly connected across the full 10 V supply. (b) Adding a third identical branch opens an extra pathway drawing another 1 A, so the total current leaving the supply increases from 2 A to 3 A. Because more total current flows from the same 10 V supply, the combined total resistance decreases from 5 Ω to 3.33 Ω.",
         markScheme: [
           {
-            point: "States current in each original resistor stays unchanged at 1 A because each still receives the full 10 V.",
-            keywords: ["unchanged", "stays the same", "1 a", "full 10 v"],
+            point: "States that the current in each original resistor stays the same (1 A).",
+            keywords: ["unchanged","stays the same","same current","1 a"],
           },
           {
-            point: "States total current leaving the supply increases from 2 A to 3 A because the third branch adds an extra pathway.",
-            keywords: ["3 a", "extra pathway", "increases from 2", "increases"],
+            point: "Explains that each original resistor still has the full 10 V across it (every parallel branch gets the full supply voltage).",
+            keywords: ["full 10 v","still 10 v","still has 10 v","same voltage","same potential difference"],
           },
           {
-            point: "Links the larger total current at fixed supply voltage to a decrease in total resistance (5 Ω to 3.33 Ω).",
-            keywords: ["resistance decreases", "total resistance drops", "lower resistance", "3.33"],
+            point: "States that the total current increases (from 2 A to 3 A) because the third branch is an extra pathway carrying another 1 A.",
+            keywords: ["3 a","extra pathway","increases from 2","increases"],
           },
         ],
         commonError:
@@ -263,8 +263,8 @@ export const morePapers: Paper[] = [
             keywords: ["temperature remains constant", "constant temperature", "temperature stays constant"],
           },
           {
-            point: "Explains that gradient equals 1/R on an I–V graph, so the steeper straight line through the origin has the smaller resistance.",
-            keywords: ["steeper", "1 / r", "1/r", "gradient"],
+            point: "Explains that the steeper straight line has the smaller resistance, because its gradient is 1/R (or because it passes more current at the same voltage).",
+            keywords: ["steeper","1 / r","1/r","gradient","more current"],
           },
         ],
         commonError:
@@ -408,7 +408,7 @@ export const morePapers: Paper[] = [
             keywords: ["increases", "decreases", "decrease steeply"],
           },
           {
-            point: "Explains that in a metal the number of free electrons is fixed and heating makes lattice ions vibrate more.",
+            point: "Explains that heating a metal makes its lattice ions vibrate more (no need to say that its number of free electrons is fixed).",
             keywords: ["fixed", "vibrate", "lattice ions", "metal ions"],
           },
           {
@@ -416,7 +416,7 @@ export const morePapers: Paper[] = [
             keywords: ["collisions", "collide"],
           },
           {
-            point: "Explains that an NTC thermistor is a semiconductor where heat frees many extra charge carriers, outweighing vibrations.",
+            point: "Explains that heating an NTC thermistor (a semiconductor) frees many extra charge carriers (no need to compare this with the vibrations).",
             keywords: ["semiconductor", "charge carriers", "frees", "outweighing"],
           },
         ],
@@ -444,8 +444,8 @@ export const morePapers: Paper[] = [
             keywords: ["falls sharply", "resistance falls", "resistance decreases", "resistance drops"],
           },
           {
-            point: "Explains that total series resistance drops so circuit current increases.",
-            keywords: ["current increases", "current rises", "larger current", "total series resistance drops"],
+            point: "Explains that total series resistance drops so circuit current increases (or that the fixed resistor is now a bigger fraction of the total resistance).",
+            keywords: ["current increases","current rises","larger current","total series resistance drops","fraction of the total","proportion of the total"],
           },
           {
             point: "Explains that the fixed resistor takes a larger share of the 12 V supply (since V = I × R with higher I).",
@@ -473,7 +473,7 @@ export const morePapers: Paper[] = [
           "Convert 5 minutes into seconds (× 60), calculate {{E = P * t}} in joules, then divide by 1000 for kJ.",
         ],
         modelAnswer:
-          "(a) Convert power to watts: {{P = 2.53 * 1000 = 2530}} W. Normal current is {{I = P / V = 2530 / 230 = 11}} A. (b) Fit a 13 A fuse, as 13 A is the next standard rating above 11 A (3 A and 5 A fuses would melt immediately). (c) Convert time to seconds: {{t = 5 * 60 = 300}} s. Energy transferred is {{E = P * t = 2530 * 300 = 759000}} J, which equals 759 kJ.",
+          "(a) Convert power to watts: {{P = 2.53 * 1000 = 2530}} W. Normal current is {{I = P / V = 2530 / 230 = 11}} A. (b) Fit a 13 A fuse, as 13 A is the next standard rating above 11 A (3 A and 5 A fuses would melt in normal use). (c) Convert time to seconds: {{t = 5 * 60 = 300}} s. Energy transferred is {{E = P * t = 2530 * 300 = 759000}} J, which equals 759 kJ.",
         markScheme: [
           {
             point: "Converts 2.53 kW to 2530 W and calculates I = 2530 ÷ 230 = 11 A.",
@@ -519,8 +519,8 @@ export const morePapers: Paper[] = [
             keywords: ["3 a", "= 3", "one-quarter", "quarter"],
           },
           {
-            point: "Explains that lower current reduces heating in the wires and allows thinner, cooler cables.",
-            keywords: ["less unwanted heat", "less heat", "heating", "thinner", "cooler"],
+            point: "Explains that the lower current heats the wires less, giving one practical advantage (any one of: cooler cable, thinner or lighter cable, less energy wasted).",
+            keywords: ["less unwanted heat","less heat","heating","thinner","cooler","lighter","less energy"],
           },
         ],
         commonError:

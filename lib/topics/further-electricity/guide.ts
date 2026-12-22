@@ -28,7 +28,7 @@ export const guide: TopicGuide = {
         "- **Charge equation:** {{Q = I * t}} (Charge in coulombs, C = Current in amps, A × Time in seconds, s).\n" +
         "- Rearranged: {{I = Q / t}} and {{t = Q / I}}.\n" +
         "- Always convert minutes to seconds (× 60) and milliamps to amps (÷ 1000) before substituting!\n\n" +
-        "**Potential difference (voltage, {{V}})** is the **energy transferred per unit of charge** passing between two points in a circuit, measured in **volts (V)** using a **voltmeter** connected **in parallel** across a component. One volt equals one joule of energy transferred per coulomb of charge ({{1 V = 1 J/C}}), giving {{E = Q * V}}.\n\n" +
+        "**Potential difference (voltage, {{V}})** is the **energy transferred per unit of charge** passing between two points in a circuit, measured in **volts (V)** using a **voltmeter** connected **in parallel** across a component. One volt equals one joule of energy transferred per coulomb of charge (1 V = 1 J/C), giving {{E = Q * V}}.\n\n" +
         "**Conventional current vs electron flow:** By historical convention (set before electrons were discovered), circuit arrows show **conventional current** flowing from the **positive (+) terminal to the negative (−) terminal**. In metal wires, negatively charged **electrons** actually drift the opposite way, from **negative (−) to positive (+)**.\n\n" +
         "| Component | Function | Key Exam Detail |\n" +
         "|---|---|---|\n" +
@@ -92,7 +92,7 @@ export const guide: TopicGuide = {
         `<circle cx="55" cy="196" r="20" fill="var(--surface-2)" />` +
         `<line x1="20" y1="196" x2="38" y2="196" /><rect x="38" y="189" width="34" height="14" fill="var(--surface)" />` +
         `<line x1="72" y1="196" x2="90" y2="196" />` +
-        `<line x1="26" y1="168" x2="40" y2="180" stroke="var(--brand)" /><line x1="36" y1="162" x2="49" y2="174" stroke="var(--brand)" />` +
+        `<line x1="24" y1="166.5" x2="36" y2="176.8" stroke="var(--brand)" /><polygon points="41,181 33.6,178.9 37.8,174" fill="var(--brand)" stroke="none" /><line x1="34" y1="160.2" x2="45" y2="170.4" stroke="var(--brand)" /><polygon points="50,175 42.7,172.6 47,167.9" fill="var(--brand)" stroke="none" />` +
         `</g>` +
         `<text x="55" y="232" font-size="10" text-anchor="middle" fill="var(--ink-2)">LDR (arrows in)</text>` +
         // Filament Lamp
@@ -107,7 +107,7 @@ export const guide: TopicGuide = {
         `<circle cx="272" cy="196" r="16" fill="var(--surface-2)" />` +
         `<line x1="230" y1="196" x2="262" y2="196" /><polygon points="262,188 262,204 278,196" fill="var(--brand-soft)" />` +
         `<line x1="278" y1="188" x2="278" y2="204" /><line x1="278" y1="196" x2="314" y2="196" />` +
-        `<line x1="282" y1="178" x2="294" y2="166" stroke="var(--good)" /><line x1="290" y1="184" x2="302" y2="172" stroke="var(--good)" />` +
+        `<line x1="281" y1="179" x2="291.5" y2="168.5" stroke="var(--good)" /><polygon points="296,164 293.3,171.2 288.8,166.7" fill="var(--good)" stroke="none" /><line x1="289" y1="185" x2="299.5" y2="174.5" stroke="var(--good)" /><polygon points="304,170 301.3,177.2 296.8,172.7" fill="var(--good)" stroke="none" />` +
         `</g>` +
         `<text x="272" y="232" font-size="10" text-anchor="middle" fill="var(--ink-2)">LED (arrows out)</text>` +
         // Divider + Right Panel: Measuring Circuit
@@ -333,8 +333,8 @@ export const guide: TopicGuide = {
         "1. **Fixed Resistor (Ohmic, constant temperature):** Straight line through (0, 0). Doubling {{V}} doubles {{I}}; resistance stays constant.\n" +
         "2. **Filament Lamp (Non-ohmic):** S-shaped curve passing through (0, 0) that gets **flatter** at higher potential differences. Higher current heats the metal filament → metal ions vibrate more → more collisions with electrons → **resistance increases**.\n" +
         "3. **Diode (Non-ohmic):** Allows current in **one direction only**. In reverse bias (negative V), resistance is extremely high so current is essentially zero. In forward bias, above a small threshold (~0.7 V), resistance drops sharply and current rises steeply.\n\n" +
-        "**Smart sensing resistors (both non-ohmic with environment):**\n" +
-        "- **LDR (Light-Dependent Resistor):** In **darkness**, resistance is very **high** (thousands of Ω). As **light intensity increases**, resistance **decreases** steeply. Used in automatic street lamps and smartphone auto-brightness.\n" +
+        "**Smart sensing resistors (their resistance changes with the surroundings):**\n" +
+        "- **LDR (Light-Dependent Resistor):** In **darkness**, resistance is very **high** (thousands of Ω). As **light intensity increases**, resistance **decreases** steeply. Used in automatic street lamps and plug-in night lights.\n" +
         "- **Thermistor (NTC):** When **cold**, resistance is **high**. As **temperature increases**, resistance **decreases** steeply (opposite of a metal filament!). Used in thermostats, incubators, and air-conditioner temperature sensors.",
       diagram:
         `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="I-V characteristic graphs for an ohmic resistor, filament lamp, and diode, plus LDR and thermistor resistance curves">` +
@@ -382,7 +382,7 @@ export const guide: TopicGuide = {
         `</g>` +
         // Bottom summary callout strip
         `<rect x="20" y="178" width="524" height="58" rx="8" fill="var(--brand-soft)" />` +
-        `<text x="282" y="198" font-size="11" font-weight="700" text-anchor="middle" fill="var(--ink)">On an I–V graph: Resistance R = V ÷ I (point value) · Steeper slope = LOWER resistance!</text>` +
+        `<text x="282" y="198" font-size="11" font-weight="700" text-anchor="middle" fill="var(--ink)">On an I–V graph: R = V ÷ I (point value) · Steeper straight line = LOWER resistance!</text>` +
         `<text x="282" y="216" font-size="10" text-anchor="middle" fill="var(--ink-2)">Filament lamp heats up → ions vibrate more → R rises.  LDR/Thermistor → more light/heat → R drops.</text>` +
         `</svg>`,
       diagramCaption:
@@ -448,10 +448,10 @@ export const guide: TopicGuide = {
         problem:
           "A Singapore mains hairdryer uses 230 V and is rated at 1840 W. You have a drawer containing 3 A, 5 A, and 13 A plug fuses. Which fuse should you fit—and what goes wrong if you pick one that is too small OR too large?",
         idea:
-          "First find the normal operating current: {{I = P / V = 1840 / 230 = 8}} A. A 3 A or 5 A fuse would melt immediately during normal use! So you pick the next rating ABOVE the operating current: **13 A**. (A far oversized fuse like 30 A would fail to melt during a fault, allowing the cable to overheat and catch fire.)",
+          "First find the normal operating current: {{I = P / V = 1840 / 230 = 8}} A. A 3 A or 5 A fuse is rated below this, so it would melt in normal use! So you pick the next rating ABOVE the operating current: **13 A**. (A far oversized fuse like 30 A would fail to melt during a fault, allowing the cable to overheat and catch fire.)",
       },
       body:
-        "**Electrical power ({{P}})** is the rate at which an appliance transfers energy, measured in **watts (W)**, where {{1 W = 1 J/s}}:\n\n" +
+        "**Electrical power ({{P}})** is the rate at which an appliance transfers energy, measured in **watts (W)**, where 1 W = 1 J/s:\n\n" +
         "- **Power equation:** {{P = I * V}} (Power in watts, W = Current in amps, A × Potential difference in volts, V).\n" +
         "- **Energy transferred:** {{E = P * t}} (Energy in joules, J = Power in watts, W × Time in seconds, s), or combined: {{E = I * V * t}}.\n\n" +
         "**UK & Singapore 3-Pin Mains Plug (230 V AC, 50 Hz):**\n" +
@@ -472,11 +472,11 @@ export const guide: TopicGuide = {
         `<path d="M 158 34 L 246 86 L 234 202 L 82 202 L 70 86 Z" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="2" />` +
         // Earth pin (top)
         `<rect x="148" y="46" width="20" height="24" rx="2" fill="#eab308" stroke="var(--ink)" stroke-width="1.5" />` +
-        `<text x="158" y="42" font-size="9" font-weight="700" text-anchor="middle" fill="var(--good)">EARTH (Green/Yellow, 0 V)</text>` +
+        `<text x="256" y="46" font-size="9" font-weight="700" text-anchor="middle" fill="var(--good)">EARTH</text><text x="256" y="58" font-size="9" text-anchor="middle" fill="var(--ink-2)">Green/Yellow (0 V)</text>` +
         // Neutral pin (left)
         `<rect x="92" y="114" width="20" height="22" rx="2" fill="#eab308" stroke="var(--ink)" stroke-width="1.5" />` +
-        `<text x="50" y="114" font-size="9" font-weight="700" text-anchor="middle" fill="#2563eb">NEUTRAL</text>` +
-        `<text x="50" y="126" font-size="9" text-anchor="middle" fill="var(--ink-2)">Blue (0 V)</text>` +
+        `<text x="42" y="114" font-size="9" font-weight="700" text-anchor="middle" fill="#2563eb">NEUTRAL</text>` +
+        `<text x="42" y="126" font-size="9" text-anchor="middle" fill="var(--ink-2)">Blue (0 V)</text>` +
         // Live pin (right) + Fuse
         `<rect x="204" y="114" width="20" height="22" rx="2" fill="#eab308" stroke="var(--ink)" stroke-width="1.5" />` +
         `<rect x="202" y="144" width="24" height="32" rx="3" fill="var(--brand-soft)" stroke="var(--bad)" stroke-width="1.8" />` +
@@ -556,7 +556,7 @@ export const guide: TopicGuide = {
         "3-pin plug wiring: **Brown = Live (right, 230 V)**, **Blue = Neutral (left, 0 V)**, **Green/Yellow = Earth (top, 0 V)**.",
         "Always choose a fuse rating slightly **higher** than the normal operating current (from 3 A, 5 A, 13 A), wired into the **live** side.",
         "Circuit breakers (RCCBs/MCBs) work faster than fuses and can be reset with a switch instead of replaced.",
-        "Static electricity is caused ONLY by the transfer of **electrons** between insulators; like charges repel, unlike charges attract.",
+        "Charging by friction transfers ONLY **electrons** (protons never move); like charges repel, unlike charges attract.",
       ],
       strategies: [
         "Plug wiring rhyme: b**L**ue to the **L**eft, b**R**own to the **R**ight, s**T**riped to the **T**op!",
@@ -579,7 +579,7 @@ export const guide: TopicGuide = {
       { front: "What does the I–V graph of a filament lamp look like, and why?", back: "An S-shaped curve flattening at high V: higher current heats the filament → metal ions vibrate more → more electron collisions → resistance increases." },
       { front: "What does a diode do in a circuit?", back: "Allows current to flow in ONE direction only (very low resistance in forward bias above ~0.7 V; extremely high resistance in reverse bias)." },
       { front: "How does an LDR's resistance change with light?", back: "Brighter light → LOWER resistance (darkness → high resistance). Used in automatic street lights." },
-      { front: "How does an NTC thermistor's resistance change with temperature?", back: "Higher temperature → LOWER resistance (cold → high resistance). Used in thermostats and AC sensors." },
+      { front: "How does an NTC thermistor's resistance change with temperature?", back: "Higher temperature → LOWER resistance (cold → high resistance). Used in thermostats and air-conditioner sensors." },
       { front: "Equations for electrical power (P) and energy (E)?", back: "{{P = I * V}} (watts = amps × volts) and {{E = P * t}} (joules = watts × seconds)." },
       { front: "Colours, positions, and potentials of the 3 wires in a UK/Singapore plug?", back: "Live = Brown, Right (230 V); Neutral = Blue, Left (0 V); Earth = Green/Yellow stripes, Top (0 V)." },
       { front: "How do the earth wire and fuse work together during a fault?", back: "If the live wire touches a metal casing, a huge current flows safely to earth through the low-resistance earth wire, melting the fuse in the live wire and disconnecting the 230 V supply." },
@@ -657,13 +657,13 @@ export const guide: TopicGuide = {
         emoji: "🔌",
       },
       {
-        title: "Automatic Streetlights & MRT Tunnel Lighting",
+        title: "Automatic Streetlights",
         detail: "LDR sensing circuits detect tropical dusk or sudden monsoon cloud cover: as light drops, the LDR's resistance rises, changing the circuit voltage to trigger LED street lamps automatically.",
         emoji: "💡",
       },
       {
         title: "Air-Conditioner Thermostats",
-        detail: "Every Tanglin classroom AC relies on an NTC thermistor: as the room cools, the thermistor's resistance rises until the controller switches off the compressor to save energy.",
+        detail: "A typical classroom air-conditioner senses temperature with an NTC thermistor: as the room cools, the thermistor's resistance rises until the controller switches off the compressor to save energy.",
         emoji: "❄️",
       },
       {

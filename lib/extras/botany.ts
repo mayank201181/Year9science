@@ -1,11 +1,11 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "A single mature tropical rain tree on Tanglin's campus can transpire over 300 litres of water vapour into Singapore's sky every sunny day — lifting it upwards with zero moving parts.",
+  hook: "A single mature tropical rain tree on Tanglin's campus can release over 300 litres of water into Singapore's sky as vapour every sunny day — lifting it upwards with zero moving parts.",
   didYouKnow: [
     "Almost 95% of a tree's dry solid mass comes from invisible carbon dioxide gas in the air and water from rain, NOT from eating soil!",
-    "Gippsland's giant mountain ash (*Eucalyptus regnans*) is the tallest flowering plant species on Earth, regularly reaching 85–100 metres — pulling water up lignified xylem tubes under negative pressures exceeding 10 atmospheres.",
-    "The undersides of many tropical broadleaves pack over 200 to 500 microscopic stomata into every single square millimetre — tens of millions of adjustable pores per leaf.",
+    "Gippsland's giant mountain ash (*Eucalyptus regnans*) is one of the two tallest flowering plants on Earth: the tallest one alive, in Tasmania, is about 100 metres high. Such trees pull water up lignified xylem tubes under negative pressures exceeding 10 atmospheres.",
+    "The undersides of many tropical broadleaves pack over 200 to 500 microscopic stomata into every single square millimetre — millions of adjustable pores on a single leaf.",
     "Plants respire continuously 24 hours a day; in bright sunlight, photosynthesis runs so much faster than respiration that leaves release a large net surplus of oxygen.",
     "Singapore's native *Shorea* (dipterocarp) rainforest trees synchronise 'mast fruiting' every few years, raining millions of spinning helicopter-winged seeds across Bukit Timah so seed-eating animals cannot eat them all.",
   ],
@@ -23,7 +23,7 @@ export const extras: TopicExtras = {
         "Mix 10 drops of food colouring into each glass of water and trim 1 cm off the bottom of both stalks under water.",
         "Stand one glass in a still shaded corner and the second glass in front of a gentle fan or bright window.",
         "After 45 minutes, slice both stems horizontally every 2 cm from the base upwards and measure how high the coloured dye travelled.",
-        "Look closely at the stained dots in the cross-section — those exact rings are the dead, hollow xylem bundles!",
+        "Look closely at the stained dots in the cross-section — those dots are the dead, hollow xylem vessels, grouped in bundles!",
       ],
       maths:
         "Calculate the upward speed of water (`height ÷ time` in mm/min) in both conditions. The windy or bright stalk draws water up faster because rapid evaporation at the leaves strengthens the transpiration pull.",
@@ -122,6 +122,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Van Helmont's Five-Year Willow Tree Mystery",
     story:
-      "For two thousand years people assumed plants simply 'ate' soil through their roots. In the 1640s, Flemish physician Jan Baptist van Helmont put that belief to a rigorous fair test: he dried and weighed exactly 90.7 kg of soil, planted a 2.3 kg willow sapling in it, covered the pot so no dust could enter, and gave it only rainwater for five years. When he pulled the tree out, the willow had gained 74.4 kg — yet the dried soil had lost only 57 grams! Van Helmont proved plants do NOT eat soil, though he guessed the new mass came solely from water; a century later Joseph Priestley and Jan Ingenhousz solved the missing half of the puzzle by discovering that sunlight lets green leaves absorb invisible carbon dioxide gas and release fresh oxygen.",
+      "For two thousand years people assumed plants simply 'ate' soil through their roots. In an experiment published in 1648, after his death, Flemish physician Jan Baptist van Helmont put that belief to a careful test: he dried and weighed exactly 90.7 kg of soil, planted a 2.3 kg willow sapling in it, covered the pot so no dust could enter, and gave it only rainwater for five years. When he pulled the tree out, the willow had gained 74.4 kg — yet the dried soil had lost only 57 grams! Van Helmont proved plants do NOT eat soil, though he guessed the new mass came solely from water; over a century later Joseph Priestley, Jan Ingenhousz and Jean Senebier solved the missing half of the puzzle by discovering that sunlight lets green leaves absorb invisible carbon dioxide gas and release fresh oxygen.",
   },
 };

@@ -12,7 +12,7 @@ const LEAF_SPECIES = [
   "mangrove",
   "frangipani",
   "bracken fern",
-  "water lily",
+  "mango",
 ] as const;
 
 const PONDWEEDS = ["Elodea", "Cabomba", "hornwort", "pondweed"] as const;
@@ -357,7 +357,8 @@ export const drills: Drill[] = [
         const length = rng.int(8, 25);
         const width = rng.int(5, 18);
         const area = length * width;
-        const meanHalf = rng.int(3, 18); // 1.5 to 9.0
+        // 1.5 to 9.0; a half needs an even area, so that the estimate is a whole number of plants
+        const meanHalf = area % 2 === 0 ? rng.int(3, 18) : rng.int(2, 9) * 2;
         const mean = clean(meanHalf / 2, 1);
         const est = clean(mean * area, 1);
         return {

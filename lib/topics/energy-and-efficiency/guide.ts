@@ -37,7 +37,7 @@ export const guide: TopicGuide = {
 
 ### The 4 Transfer Pathways (NOT stores!)
 Energy shifts from one store to another via four pathways:
-1. **Mechanical working** — a force moves an object through a distance (e.g. gravity pulling a falling ball, friction slowing brakes).
+1. **Mechanical working** — a force moves an object through a distance (e.g. gravity pulling a falling ball, friction in the brakes slowing a car).
 2. **Electrical working** — an electric current does work in a circuit (e.g. a battery driving a motor).
 3. **Heating** — energy flows from a hotter object to a colder one by conduction, convection or infrared radiation.
 4. **Radiation (waves)** — energy is carried by waves such as light or sound (e.g. sunlight warming a solar panel; sound carrying energy from a drum).
@@ -86,7 +86,7 @@ In a **closed system**, the total energy before a change equals the total energy
   <rect x="75" y="210" width="410" height="28" rx="8" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
   <text x="280" y="229" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">Total Input (200 J) = Useful Output (140 J) + Dissipated (60 J)</text>
 </svg>`,
-      diagramCaption: "Stores sit in boxes; pathways sit on arrows. Notice how 140 J + 60 J = 200 J — no energy is ever lost from the universe.",
+      diagramCaption: "Stores sit in the three \"Store\" boxes; pathways sit on arrows. The motor and winch only pass the energy on, so the middle box is a device, not a store. Notice how 140 J + 60 J = 200 J — no energy is ever lost from the universe.",
       workedExamples: [
         {
           title: "Accounting for Dissipated Energy",
@@ -170,13 +170,13 @@ Notice two mathematical guardrails:
 
 ### Reducing Unwanted Energy Transfers
 To boost efficiency, engineers shrink the downward wasted arrow:
-- **Lubrication (oil/grease):** Smooths microscopic bumps between moving surfaces, reducing friction and thermal dissipation.
+- **Lubrication (oil/grease):** A thin film of oil keeps rough moving surfaces slightly apart so their tiny bumps catch less, reducing friction and thermal dissipation.
 - **Streamlining:** Smooth aerodynamic shapes reduce air resistance (drag) on cars, trains and cyclists.
 - **Thermal insulation:** Trapping air or using low-conductivity materials slows unwanted heating of the surroundings.
 - **Tightening loose parts & ball bearings:** Reduces vibrations (wasted sound) and sliding friction.`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Proportional Sankey diagram showing 100 J total input splitting into 70 J useful kinetic output and 30 J wasted thermal output">
   <rect width="560" height="250" rx="12" fill="var(--surface)" />
-  <text x="280" y="22" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Proportional Sankey Diagram (1 grid step = 10 J)</text>
+  <text x="280" y="22" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">Proportional Sankey Diagram (1 grid step = 20 J)</text>
   <!-- Subtle horizontal grid lines (10 px = 10 J) -->
   <g stroke="var(--line)" stroke-width="0.8" stroke-dasharray="3,3">
     <line x1="40" y1="45" x2="520" y2="45" />
@@ -275,7 +275,7 @@ To boost efficiency, engineers shrink the downward wasted arrow:
         problem:
           "At a Tanglin Science lab bench, a wooden stool leg and a steel table leg are in the exact same air-conditioned room at 22 °C. Yet when you touch both, the steel feels icy cold while the wood feels warm. How can two objects at the exact same temperature feel so different?",
         idea:
-          "Your skin senses the **rate of thermal energy leaving your hand**, not temperature directly! Steel is a **thermal conductor** (packed with free delocalised electrons), so it rapidly conducts thermal energy away from your 37 °C hand. Wood is a **thermal insulator**, so it conducts heat away very slowly.",
+          "Your skin senses the **rate of thermal energy leaving your hand**, not temperature directly! Steel is a **thermal conductor** (packed with free delocalised electrons), so it rapidly conducts thermal energy away from your warmer hand. Wood is a **thermal insulator**, so it conducts heat away very slowly.",
       },
       body: `Thermal energy always transfers spontaneously from a **hotter region to a colder region** until both reach thermal equilibrium (the same temperature). There are three mechanisms — and each relies on different physics.
 
@@ -330,7 +330,7 @@ To boost efficiency, engineers shrink the downward wasted arrow:
   <text x="42" y="156" text-anchor="middle" font-size="10" font-weight="800" fill="var(--bad)">HOT</text>
   <text x="152" y="156" text-anchor="middle" font-size="10" font-weight="800" fill="var(--ink-2)">COLD</text>
   <text x="99" y="182" text-anchor="middle" font-size="10" fill="var(--ink)">Particles pass vibrations;</text>
-  <text x="99" y="196" text-anchor="middle" font-size="10" fill="var(--ink)">free e⁻ speed up metals.</text>
+  <text x="99" y="196" text-anchor="middle" font-size="10" fill="var(--ink)">free e⁻ carry energy in metals.</text>
   <text x="99" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink-2)">Needs particles</text>
   <!-- Panel 2: Convection -->
   <rect x="195" y="34" width="170" height="202" rx="10" fill="var(--surface-2)" stroke="var(--line)" stroke-width="1.5" />
@@ -367,7 +367,7 @@ To boost efficiency, engineers shrink the downward wasted arrow:
   <path d="M 432 140 Q 442 132 452 140 T 472 140 T 492 140" stroke="var(--bad)" stroke-width="2" fill="none" />
   <polygon points="490,136 498,140 490,144" fill="var(--bad)" />
   <!-- Absorber plate -->
-  <rect x="502" y="94" width="16" height="58" rx="3" fill="var(--ink)" />
+  <rect x="502" y="94" width="16" height="58" rx="3" fill="#111111" stroke="var(--ink-2)" stroke-width="1.5" />
   <text x="510" y="164" text-anchor="middle" font-size="9" font-weight="700" fill="var(--ink)">Matt</text>
   <text x="510" y="174" text-anchor="middle" font-size="9" font-weight="700" fill="var(--ink)">black</text>
   <text x="461" y="192" text-anchor="middle" font-size="10" fill="var(--ink)">Matt black absorbs/emits;</text>
@@ -391,7 +391,7 @@ To boost efficiency, engineers shrink the downward wasted arrow:
               "Which thermal energy transfer mechanism is the ONLY one that can travel through the vacuum of space from the Sun to Earth?",
             answer: {
               type: "text",
-              accept: ["radiation", "infrared radiation", "infrared", "ir radiation", "thermal radiation"],
+              accept: ["radiation","infrared radiation","infrared","ir radiation","thermal radiation","ir","infrared (ir) radiation","infrared radiation (ir)","radiation (infrared)","infrared waves","ir waves","electromagnetic radiation","electromagnetic waves","em radiation","em waves","heat radiation"],
               display: "infrared radiation",
             },
             solution: "Infrared radiation (electromagnetic waves) does not require particles, so it is the only mechanism that travels through a vacuum.",
@@ -404,7 +404,7 @@ To boost efficiency, engineers shrink the downward wasted arrow:
           steps: [
             "Power saved = {{65%}} of {{2400 \"W\"}} = {{0.65 * 2400 = 1560}} W.",
             "New rate of energy loss = {{2400 - 1560 = 840}} W (or {{0.35 * 2400 = 840}} W).",
-            "Notice that trapped foam bubbles in the cavity stop both convection currents and conduction across the gap.",
+            "Notice that trapped foam bubbles in the cavity stop convection currents and reduce conduction across the gap (840 W still gets through).",
           ],
           answer: "New heat loss = 840 W; power saved = 1560 W",
           yourTurn: {
@@ -426,11 +426,11 @@ To boost efficiency, engineers shrink the downward wasted arrow:
         "Why does warm air rise? Not because the individual molecules get lighter! Each air molecule has the exact same mass when heated. What changes is the **spacing** between molecules: faster-moving molecules push further apart, so 1 m³ of warm air contains *fewer* molecules (less mass per unit volume = lower **density**), and the surrounding denser cold air pushes it upward by buoyancy.",
       strategies: [
         "**State-of-Matter Filter:** Solid? Think conduction. Liquid or gas moving? Think convection. Empty space or surface colours? Think IR radiation.",
-        "**5-Word Convection Mantra:** *Heat → expand → less dense → rise → sink.*",
+        "**5-Step Convection Mantra:** *Heat → expand → less dense → rise → sink.*",
         "**Black vs Silver Rule:** Remember matt black is best at *both* absorbing AND emitting — a hot matt black kettle cools *faster* than a shiny silver one!",
       ],
       thinkDeeper:
-        "In Singapore's tropical climate, air-conditioning units are always mounted high near the ceiling, while winter radiators in the UK are mounted low near the floor. Use density and convection currents to explain why both placements are scientifically optimal — and what would go wrong if you swapped them.",
+        "In Singapore's tropical climate, air-conditioning units are usually mounted high near the ceiling, while winter radiators in the UK are mounted low near the floor. Use density and convection currents to explain why both placements are scientifically optimal — and what would go wrong if you swapped them.",
     },
 
     // =========================================================================
@@ -479,7 +479,7 @@ When you lift a mass {{m}} (kg) vertically by height {{h}} (m), you do work agai
 | **Solar (PV)** | Yes | No | Silent, scales from rooftops to farms (ideal in sunny Singapore!) | Intermittent (no output at night; weather-dependent) |
 | **Wind** | Yes | No | Low running cost, zero {{CO_2}} | Unreliable when calm; visual/noise concerns |
 | **Hydroelectric** | Yes | No | Reliable, fast start-up on demand | Floods valleys, disrupts river ecosystems; needs hills |
-| **Geothermal** | Yes | Very low / No | 24/7 reliable baseload | Only viable in volcanically active regions |
+| **Geothermal** | Yes | Very low / No | 24/7 reliable baseload | Few suitable sites, mostly in volcanically active regions |
 | **Biomass** | Yes (if replanted) | Released when burned (approx. carbon-neutral) | Reliable, uses organic waste | Requires large land area; local air pollution |`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Formula triangles for Work Done W equals F times d and Power P equals E divided by t, plus a bar chart comparing power outputs">
   <rect width="560" height="250" rx="12" fill="var(--surface)" />
@@ -576,7 +576,7 @@ When you lift a mass {{m}} (kg) vertically by height {{h}} (m), you do work agai
         "**Remember 'Energy = Power × Time':** Whenever a question gives watts and minutes, multiply watts by seconds to get joules.",
       ],
       thinkDeeper:
-        "Singapore currently generates around 95% of its electricity from natural gas and has very little flat land or strong steady wind. Why are **floating solar farms** on reservoirs like Tengeh Reservoir and **imported hydroelectric/solar electricity** from neighbouring countries realistic clean-energy strategies for Singapore, whereas geothermal and large onshore wind farms are not?",
+        "Singapore currently generates around 95% of its electricity from natural gas and has very little spare land and no strong, steady wind. Why are **floating solar farms** on reservoirs like Tengeh Reservoir and **imported hydroelectric/solar electricity** from neighbouring countries realistic clean-energy strategies for Singapore now, whereas large onshore wind farms are not and geothermal energy (from hot rock deep underground) is still being studied?",
     },
   ],
   learn: {
@@ -669,7 +669,7 @@ When you lift a mass {{m}} (kg) vertically by height {{h}} (m), you do work agai
       {
         title: "Regenerative Braking in MRT Trains & EVs",
         emoji: "🚇",
-        detail: "Instead of dissipating all a train's kinetic store into hot brake pads, regenerative braking runs the motor in reverse as a generator, transferring kinetic energy back into electrical/chemical stores to lift overall efficiency.",
+        detail: "Instead of dissipating all a train's kinetic store into hot brake pads, regenerative braking runs the motor in reverse as a generator, sending energy from the kinetic store back to the power supply (or to a battery's chemical store) to lift overall efficiency.",
       },
       {
         title: "Spacecraft Foil Blankets & Emergency Thermal Wraps",

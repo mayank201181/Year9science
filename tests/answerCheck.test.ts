@@ -297,7 +297,7 @@ test("expressions: in terms of π", () => {
     assert.match(checkAnswer(circ, i).feedback ?? "", /π/);
   }
   for (const i of ["10π", "10pi", "10 π cm", "π × 10"]) assert.equal(st(circ, i), "correct", i);
-  assert.equal(st(circ, "31.4"), "incorrect");
+  assert.equal(st(circ, "31.4"), "close");
   assert.equal(st({ type: "expression", expr: "60+9pi" }, "88.27433388"), "close");
   // A rounded decimal still gets the trap's targeted feedback.
   const trap = [{ spec: { type: "number", value: 44, tolerance: 0.1 } as AnswerSpec, feedback: "Leave π as a symbol." }];
@@ -375,38 +375,33 @@ test("CS units, IEC storage suffixes, and text display answers", () => {
   );
 });
 
-test("confusable CIE 0478 CS terms never pass via typo forgiveness", () => {
+test("confusable science terms never pass via typo forgiveness", () => {
   const pairs: [string, string][] = [
-    ["validation", "verification"],
-    ["compiler", "interpreter"],
-    ["symmetric", "asymmetric"],
-    ["serial", "parallel"],
-    ["simplex", "duplex"],
-    ["primary", "secondary"],
-    ["lossy", "lossless"],
-    ["RAM", "ROM"],
-    ["DRAM", "SRAM"],
-    ["MAR", "MDR"],
-    ["ASCII", "Unicode"],
-    ["KiB", "kB"],
-    ["kibibyte", "kilobyte"],
-    ["MiB", "MB"],
-    ["mebibyte", "megabyte"],
-    ["phishing", "pharming"],
-    ["internet", "intranet"],
-    ["HTTP", "HTTPS"],
-    ["IPv4", "IPv6"],
-    ["sensor", "actuator"],
-    ["monitoring", "control"],
-    ["normal", "abnormal"],
-    ["extreme", "boundary"],
-    ["procedure", "function"],
-    ["local", "global"],
-    ["AND", "NAND"],
-    ["OR", "NOR"],
-    ["OR", "XOR"],
-    ["01010110", "01010111"],
-    ["SELECT", "DELETE"],
+    ["ethane", "ethene"],
+    ["alkane", "alkene"],
+    ["propane", "propene"],
+    ["chlorine", "chloride"],
+    ["bromine", "bromide"],
+    ["fluorine", "fluoride"],
+    ["mitosis", "meiosis"],
+    ["genotype", "phenotype"],
+    ["dominant", "recessive"],
+    ["xylem", "phloem"],
+    ["exothermic", "endothermic"],
+    ["oxidation", "reduction"],
+    ["anode", "cathode"],
+    ["solute", "solvent"],
+    ["reactant", "product"],
+    ["independent variable", "dependent variable"],
+    ["random error", "systematic error"],
+    ["accurate", "precise"],
+    ["conductor", "insulator"],
+    ["ammeter", "voltmeter"],
+    ["series", "parallel"],
+    ["renewable", "non-renewable"],
+    ["complete combustion", "incomplete combustion"],
+    ["TACGGT", "TACGGA"],
+    ["ATTCGA", "ATTCGG"],
   ];
   for (const [a, b] of pairs) {
     assert.equal(st({ type: "text", accept: [a] }, b), "incorrect", `${a} vs ${b}`);

@@ -296,7 +296,7 @@ export const mcqPapers: Paper[] = [
           "Think about which sex chromosomes a female (XX) can put into an egg cell.",
           "Now compare with the two possible sex chromosomes a male (XY) can put into a sperm cell.",
         ],
-        explanation: "Every normal human egg cell carries a single **X** chromosome, whereas a sperm cell carries either **X** (producing an `XX` female) or **Y** (producing an `XY` male). A common trap is thinking eggs carry both `X` and `Y` — females only possess `X` chromosomes.",
+        explanation: "Every normal human egg cell carries a single **X** chromosome, whereas a sperm cell carries either **X** (producing an `XX` female) or **Y** (producing an `XY` male). A common trap is thinking eggs carry both `X` and `Y` — a female's two sex chromosomes are both `X`.",
       },
       {
         id: "dna-and-evolution-m1-q17",
@@ -1059,7 +1059,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "fossils-extinction-biodiversity",
-        question: "Only about 70 Javan rhinoceroses remain alive in the wild today. Why do biologists classify this species as **critically endangered** rather than **extinct**?",
+        question: "Only about 50 Javan rhinoceroses remain alive in the wild (2025 estimate). Why do biologists classify this species as **critically endangered** rather than **extinct**?",
         options: [
           "Living individuals still exist, so the species has not permanently disappeared",
           "Extinction only applies to marine organisms that lived over 66 million years ago",
@@ -1071,7 +1071,7 @@ export const mcqPapers: Paper[] = [
           "Recall the strict biological threshold for extinction: how many living individuals remain?",
           "Contrast a very small surviving population with permanent disappearance.",
         ],
-        explanation: "**Extinction** means **zero living individuals** remain anywhere on Earth (permanent and irreversible). Because around 70 Javan rhinos are still alive, the species is **critically endangered** — a common exam trap is using 'extinct' for species that are merely very rare.",
+        explanation: "**Extinction** means **zero living individuals** remain anywhere on Earth (permanent and irreversible). Because around 50 Javan rhinos are still alive, the species is **critically endangered** — a common exam trap is using 'extinct' for species that are merely very rare.",
       },
       {
         id: "dna-and-evolution-m3-q18",
@@ -1116,7 +1116,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "fossils-extinction-biodiversity",
-        question: "Singapore's **Bukit Timah Nature Reserve** covers only 1.6 square kilometres yet holds more native tree species than all of North America. Why is protecting such tropical reserves *in situ* so valuable for global conservation?",
+        question: "Singapore's **Bukit Timah Nature Reserve** covers only 1.6 square kilometres yet holds hundreds of native tree species. Why is protecting such tropical reserves *in situ* so valuable for global conservation?",
         options: [
           "It replaces the need for all international seed banks and cryobanks completely",
           "It stops random mutations from occurring inside tropical rainforest genomes",
@@ -1677,7 +1677,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "fossils-extinction-biodiversity",
-        question: "An undisturbed cliff of sedimentary rock shows shelled marine trilobites at **520 Ma**, early fish and amphibians at **360 Ma**, dinosaurs and *Archaeopteryx* at **150 Ma**, and modern mammals at **2 Ma**. What major pattern does this sequence reveal?",
+        question: "An undisturbed cliff of sedimentary rock shows shelled marine trilobites at **520 Ma** (Ma = million years ago), fish and early amphibians at **360 Ma**, dinosaurs and *Archaeopteryx* at **150 Ma**, and modern mammals at **2 Ma**. What major pattern does this sequence reveal?",
         options: [
           "All modern mammals lived alongside marine trilobites 520 million years ago",
           "Deeper rock layers always preserve younger, more complex land mammals",
@@ -2140,7 +2140,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Recall the difference between mineral replacement (petrification) and trace fossils.",
-          "Both occur in sedimentary rock, never in igneous or metamorphic rock!",
+          "Both occur in sedimentary rock, almost never in igneous or metamorphic rock!",
         ],
         explanation: "Fossilised bones form through **mineral replacement (petrification)** as groundwater minerals slowly replace hard parts, whereas footprints are **trace fossils** formed when impressions in soft mud harden into sedimentary stone. Claiming fossil bones are still living bone is a common misconception.",
       },

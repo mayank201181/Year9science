@@ -583,20 +583,20 @@ export const morePapers: Paper[] = [
           "Inside an empty wide cavity wall, warm air circulates and carries thermal energy across the gap by convection. Injecting foam traps millions of tiny stationary pockets of air, preventing convection currents from forming while using air and foam, which are very poor conductors. Double glazing places a narrow sealed layer of dry air or argon between two panes of glass. Because gas particles are far apart, conduction across the window is greatly reduced, and keeping the gap narrow restricts convection.",
         markScheme: [
           {
-            point: "In an empty wide cavity, air circulates and transfers heat by convection",
-            keywords: ["circulates", "convection"],
+            point: "Foam traps air in tiny pockets so it cannot circulate, which stops (or greatly reduces) convection across the cavity",
+            keywords: ["tiny","pockets","preventing convection"],
           },
           {
-            point: "Cavity foam traps tiny pockets of air stopping convection, and air/foam conducts poorly",
-            keywords: ["tiny", "pockets", "poor conductors"],
+            point: "Trapped air and foam are poor conductors, so conduction across the cavity is reduced",
+            keywords: ["poor conductor","poor conductors"],
           },
           {
-            point: "Double glazing seals a narrow layer of dry air or argon between two glass panes",
-            keywords: ["narrow", "argon", "two panes"],
+            point: "Double glazing: the sealed layer of dry air or argon conducts very poorly (gas particles are far apart), so conduction is reduced",
+            keywords: ["far apart","conduction across the window"],
           },
           {
-            point: "Trapped gas reduces conduction (particles far apart) and the narrow gap restricts convection",
-            keywords: ["far apart", "conduction", "restricts convection"],
+            point: "Double glazing: the narrow, sealed gap restricts convection between the panes",
+            keywords: ["narrow","restricts convection"],
           },
         ],
         commonError:
@@ -616,14 +616,14 @@ export const morePapers: Paper[] = [
           "Name two distinct drawbacks of nuclear plants listed in the guide (waste and costs).",
         ],
         modelAnswer:
-          "Nuclear power is non-renewable because it relies on finite reserves of uranium ore that cannot be replenished on a human timescale; being carbon-free does not make a resource renewable. A major advantage over coal is that nuclear fission delivers huge, reliable 24/7 baseload electricity with zero {{CO_2}} emissions, whereas burning coal releases carbon dioxide causing global warming and acid rain. However, nuclear stations produce dangerous radioactive waste requiring secure long-term disposal, and they carry very high decommissioning and construction costs.",
+          "Nuclear power is non-renewable because it relies on finite reserves of uranium ore that cannot be replenished on a human timescale; being carbon-free does not make a resource renewable. A major advantage over coal is that nuclear fission delivers huge, reliable 24/7 baseload electricity with zero {{CO_2}} emissions, whereas burning coal releases carbon dioxide, which causes global warming, and sulfur dioxide, which causes acid rain. However, nuclear stations produce dangerous radioactive waste requiring secure long-term disposal, and they carry very high decommissioning and construction costs.",
         markScheme: [
           {
             point: "Non-renewable because uranium ore is finite and cannot be replenished on a human timescale",
             keywords: ["uranium", "finite", "replenished"],
           },
           {
-            point: "Advantage: huge reliable baseload output with zero CO₂ (unlike coal causing global warming/acid rain)",
+            point: "Advantage over coal: no CO₂ released while generating, so it does not add to global warming (accept: no acid rain from SO₂; huge, reliable output from very little fuel)",
             keywords: ["reliable", "baseload", "global warming"],
           },
           {
@@ -644,7 +644,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "work-power-resources",
         question:
-          "Singapore generates most of its electricity from natural gas and has scarce flat land, weak winds, and no volcanic activity. Explain why **floating solar farms** (such as on Tengeh Reservoir) and **imported low-carbon electricity** are practical clean-energy strategies for Singapore, whereas **geothermal** and **large onshore wind farms** are not. [4 marks]",
+          "Singapore generates most of its electricity from natural gas and has very little spare land, weak winds, and no volcanic activity. Explain why **floating solar farms** (such as on Tengeh Reservoir) and **imported low-carbon electricity** are practical clean-energy strategies for Singapore, whereas **geothermal** and **large onshore wind farms** are not at present. [4 marks]",
         marks: 4,
         hints: [
           "Connect floating solar panels to Singapore's sunny climate and scarce land area.",
@@ -652,22 +652,22 @@ export const morePapers: Paper[] = [
           "State the specific geographical requirement missing in Singapore for geothermal and onshore wind.",
         ],
         modelAnswer:
-          "Floating solar farms make full use of Singapore's strong year-round tropical sunlight without taking up scarce urban land, and the reservoir water underneath keeps panels cooler and more efficient. Importing low-carbon hydroelectric or solar electricity from neighbouring regions helps overcome both Singapore's tiny land footprint and the night-time intermittency of local solar panels. Geothermal power is impractical because Singapore has no volcanically active geology with accessible hot underground rocks. Large onshore wind farms are also unsuitable because the island lacks steady strong winds and wide open spaces.",
+          "Floating solar farms make full use of Singapore's strong year-round tropical sunlight without taking up scarce urban land, and the reservoir water underneath keeps panels cooler and more efficient. Importing low-carbon hydroelectric or solar electricity from neighbouring regions helps overcome both Singapore's tiny land footprint and the night-time intermittency of local solar panels. Geothermal power is not practical yet because Singapore is not in a volcanically active region, so any hot rock is deep underground and is still being studied. Large onshore wind farms are also unsuitable because the island lacks steady strong winds and wide open spaces.",
         markScheme: [
           {
             point: "Floating solar exploits abundant sunlight without using scarce land (and water cools panels)",
             keywords: ["sunlight", "cooler", "scarce"],
           },
           {
-            point: "Imported renewable electricity overcomes land shortage and solar intermittency",
+            point: "Imported low-carbon electricity gets round the land shortage and/or the intermittency of solar",
             keywords: ["neighbouring", "intermittency", "hydroelectric"],
           },
           {
-            point: "Geothermal fails because it requires volcanically active regions / hot rocks",
+            point: "Geothermal is not practical yet: no volcanic activity, so there are no hot rocks close to the surface (accept: deep heat is still being studied)",
             keywords: ["volcanically", "hot underground"],
           },
           {
-            point: "Large onshore wind fails due to lack of steady strong winds and open space",
+            point: "Large onshore wind fails due to lack of steady strong winds and/or open space",
             keywords: ["steady strong winds", "open spaces"],
           },
         ],

@@ -24,8 +24,7 @@ function tempMultiplier(temp: number): number {
   if (temp <= 5) return 0.1;
   if (temp <= 35) return 0.1 + ((temp - 5) / 30) * 0.9;
   if (temp <= 42) return 1.0 - ((temp - 35) / 7) * 0.25;
-  if (temp < 52) return Math.max(0, 0.75 * (1 - (temp - 42) / 10));
-  return 0;
+  return 0.75; // heat damage above 42 °C is taken off the whole rate in computeRate
 }
 
 function computeRate(light: number, co2: number, temp: number, leaf: LeafMode): {
@@ -33,30 +32,34 @@ function computeRate(light: number, co2: number, temp: number, leaf: LeafMode): 
   limiter: string;
   denatured: boolean;
 } {
-  if (leaf === "destarched" || light === 0) {
-    return { rate: 0, limiter: leaf === "destarched" ? "Darkness (destarched)" : "Light intensity", denatured: false };
-  }
-  const tMult = tempMultiplier(temp);
   if (temp >= 52) {
     return { rate: 0, limiter: "Enzymes denatured (>50 °C)", denatured: true };
   }
+  if (light === 0) {
+    return { rate: 0, limiter: "Light intensity", denatured: false };
+  }
+  const tMult = tempMultiplier(temp);
   const chlorophyllScale = leaf === "variegated" ? 0.55 : 1.0;
   const lightCap = (light / 100) * 60;
   const co2Cap = (co2 / 0.12) * 56;
   const tempCap = tMult * 58;
   const rawMin = Math.min(lightCap, co2Cap, tempCap);
-  const rate = Math.round(rawMin * chlorophyllScale);
+  // Above 42 °C denaturing enzymes cut the rate, whatever the light and CO₂ levels
+  const heatLoss = temp > 42 ? (52 - temp) / 10 : 1;
+  const rate = Math.round(rawMin * chlorophyllScale * heatLoss);
 
-  let limiter = "Light intensity";
-  if (temp > 42) {
-    limiter = "High temp (enzymes denaturing)";
-  } else if (leaf === "variegated" && light > 65 && co2 > 0.08 && temp >= 25 && temp <= 38) {
-    limiter = "Chlorophyll area (variegated)";
-  } else if (rawMin === co2Cap && co2Cap < lightCap - 1 && co2Cap <= tempCap + 1) {
-    limiter = "CO₂ concentration";
-  } else if (rawMin === tempCap && tempCap < lightCap - 1 && tempCap < co2Cap - 1) {
-    limiter = "Low temperature";
-  }
+  // The bottleneck is the lowest cap; two factors are named when they are equally low
+  const isLowest = (cap: number) => cap - rawMin < 0.01;
+  const limiter =
+    temp > 42
+      ? "High temp (enzymes denaturing)"
+      : [
+          isLowest(lightCap) ? "Light intensity" : "",
+          isLowest(co2Cap) ? "CO₂ concentration" : "",
+          isLowest(tempCap) ? (temp > 35 ? "Temperature above optimum" : "Low temperature") : "",
+        ]
+          .filter(Boolean)
+          .join(" + ");
   return { rate, limiter, denatured: temp > 42 };
 }
 
@@ -66,7 +69,10 @@ function PhotosynthesisLab() {
   const [temp, setTemp] = useState(25);
   const [leaf, setLeaf] = useState<LeafMode>("green");
 
-  const { rate, limiter, denatured } = computeRate(light, co2, temp, leaf);
+  // A plant in a dark cupboard gets no light, wherever the lamp slider was left
+  const inDark = leaf === "destarched";
+  const shownLight = inDark ? 0 : light;
+  const { rate, limiter, denatured } = computeRate(shownLight, co2, temp, leaf);
 
   // Build curve points for rate vs light intensity (0..100) at current CO2, temp & leaf
   const curvePath = useMemo(() => {
@@ -80,7 +86,7 @@ function PhotosynthesisLab() {
     return pts.join(" ");
   }, [co2, temp, leaf]);
 
-  const curX = 48 + (light / 100) * 230;
+  const curX = 48 + (shownLight / 100) * 230;
   const curY = 178 - (rate / 60) * 136;
 
   // Deterministic bubble positions inside the pondweed beaker
@@ -108,14 +114,19 @@ function PhotosynthesisLab() {
       ]}
       caption={
         <>
-          At <strong>{light}% light</strong>, <strong>{co2.toFixed(2)}% CO₂</strong> and <strong>{temp} °C</strong>,
+          At <strong>{shownLight}% light</strong>, <strong>{co2.toFixed(2)}% CO₂</strong> and <strong>{temp} °C</strong>,
           the pondweed produces <strong>{rate} O₂ bubbles/min</strong>. Current bottleneck:{" "}
           <strong>{limiter}</strong>.{" "}
           {denatured
             ? "Above 42 °C, excess heat changes enzyme active sites so photosynthesis collapses."
             : rate === 0
               ? "With zero photosynthesis, no new glucose or starch is formed."
-              : "Increasing the active limiting factor will lift the rate; changing any non-limiting factor will not."}
+              : limiter.includes("above optimum")
+                ? "The plant is now warmer than its optimum (about 35 °C), so cooling it slightly will lift the rate."
+                : "Raising the limiting factor (both, if two are named) will lift the rate; changing any other factor will not."}
+          {leaf === "variegated" && rate > 0
+            ? " The white patches have no chlorophyll, so this plant makes less than a green one at every setting."
+            : null}
         </>
       }
     >
@@ -137,11 +148,14 @@ function PhotosynthesisLab() {
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           <Slider
             label="Light intensity"
-            value={light}
+            value={shownLight}
             min={0}
             max={100}
             step={5}
-            onChange={setLight}
+            onChange={(v) => {
+              setLight(v);
+              if (inDark) setLeaf("green"); // turning the light up takes the plant out of the cupboard
+            }}
             format={(v) => `${v}%`}
           />
           <Slider
@@ -206,7 +220,7 @@ function PhotosynthesisLab() {
             <path d={curvePath} fill="none" stroke="var(--brand)" strokeWidth="2.8" />
             <line x1={curX} y1="178" x2={curX} y2={curY} stroke="var(--bad)" strokeWidth="1.3" strokeDasharray="3 3" />
             <circle cx={curX} cy={curY} r="5.5" fill={denatured ? "var(--bad)" : "var(--good)"} stroke="var(--surface)" strokeWidth="2" />
-            <text x={Math.min(260, curX + 8)} y={Math.max(46, curY - 8)} fontSize="10" fontWeight="700" fill="var(--ink)">
+            <text x={Math.min(260, curX + 8)} y={shownLight === 0 ? 148 : Math.max(46, curY - 8)} fontSize="10" fontWeight="700" fill="var(--ink)">
               {rate}/min
             </text>
 
@@ -282,18 +296,17 @@ interface PlantDot {
 }
 
 function generateHabitat(site: SiteMode): PlantDot[] {
-  const rng = mulberry32(site === "gippsland" ? 9031 : 4417);
+  const rng = mulberry32(site === "gippsland" ? 160 : 551);
   const dots: PlantDot[] = [];
-  // 160 shade-tolerant plants concentrated on left (0..5 m) and 160 sun-loving plants concentrated on right (4..10 m)
+  // 160 shade plants thin out steadily from the canopy (0 m) to the clearing (10 m); 160 sun plants do the opposite
+  const fromEdge = () => 9.6 * (1 - Math.sqrt(1 - rng())) + 0.2;
   for (let i = 0; i < 160; i++) {
-    const rawX = rng();
-    const x = site === "gippsland" ? Math.pow(rawX, 1.55) * 9.6 + 0.2 : Math.pow(rawX, 1.4) * 9.6 + 0.2;
+    const x = fromEdge();
     const y = rng() * 9.6 + 0.2;
     dots.push({ x, y, kind: "shade" });
   }
   for (let i = 0; i < 160; i++) {
-    const rawX = rng();
-    const x = 10 - (Math.pow(rawX, 1.55) * 9.6 + 0.2);
+    const x = 10 - fromEdge();
     const y = rng() * 9.6 + 0.2;
     dots.push({ x, y, kind: "sun" });
   }
@@ -307,16 +320,19 @@ function FieldworkSampler() {
   const [trial, setTrial] = useState(1);
 
   const plants = useMemo(() => generateHabitat(site), [site]);
-  const shadeLabel = site === "gippsland" ? "Bracken Ferns" : "Tropical Moss";
+  const shadeLabel = "Ferns"; // not bracken (it likes open ground) or moss (it cannot be counted plant by plant)
   const sunLabel = site === "gippsland" ? "Meadow Clover" : "Sun Mimosa";
 
   // Random 1 m × 1 m quadrats over 10 m × 10 m (100 m²) habitat
   const randomData = useMemo(() => {
     const rng = mulberry32(trial * 1337 + (site === "gippsland" ? 17 : 83) + quadratCount * 11);
     const quads: { x: number; y: number; count: number }[] = [];
-    for (let i = 0; i < quadratCount; i++) {
+    const taken = new Set<number>();
+    while (quads.length < quadratCount) {
       const qx = Math.floor(rng() * 10);
       const qy = Math.floor(rng() * 10);
+      if (taken.has(qx * 10 + qy)) continue; // same coordinates again: pick new ones
+      taken.add(qx * 10 + qy);
       const count = plants.filter((p) => p.x >= qx && p.x < qx + 1 && p.y >= qy && p.y < qy + 1).length;
       quads.push({ x: qx, y: qy, count });
     }
@@ -333,7 +349,7 @@ function FieldworkSampler() {
       const inBox = plants.filter((p) => p.x >= startX && p.x < startX + 1.5 && p.y >= 3.5 && p.y < 6.5);
       const shade = inBox.filter((p) => p.kind === "shade").length;
       const sun = inBox.filter((p) => p.kind === "sun").length;
-      const lightLux = 150 + startX * 110;
+      const lightLux = [2000, 8000, 20000, 40000, 60000][startX / 2]; // open sun is tens of thousands of lux
       return { dist: startX + 1, x: startX, shade, sun, lightLux };
     });
     return stations;
@@ -343,7 +359,7 @@ function FieldworkSampler() {
     <WidgetFrame
       title="TTS & Gippsland Fieldwork Sampler"
       tryThis={[
-        "In **Random Quadrats** mode, increase quadrats from 4 to 12 and tap **Resample** — watch the % error shrink with a larger sample size.",
+        "In **Random Quadrats** mode, tap **Resample** several times with 4 quadrats, then with 12 — the % error jumps about, but it is usually smaller with the larger sample.",
         "Switch to **Belt Transect** mode to trace how shade-loving and sun-loving plants shift along a light gradient from canopy (0 m) to clearing (10 m).",
       ]}
       caption={
@@ -358,8 +374,8 @@ function FieldworkSampler() {
         ) : (
           <>
             Along the 10 m <strong>belt transect</strong>, light rises from{" "}
-            <strong>{transectData[0].lightLux} lux</strong> under canopy shade to{" "}
-            <strong>{transectData[transectData.length - 1].lightLux} lux</strong> in open sun.{" "}
+            <strong>{transectData[0].lightLux.toLocaleString("en-GB")} lux</strong> under canopy shade to{" "}
+            <strong>{transectData[transectData.length - 1].lightLux.toLocaleString("en-GB")} lux</strong> in open sun.{" "}
             <strong>{shadeLabel}</strong> dominate the shade while <strong>{sunLabel}</strong> take over in bright sun.
           </>
         )

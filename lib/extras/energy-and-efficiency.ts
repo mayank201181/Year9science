@@ -4,24 +4,24 @@ export const extras: TopicExtras = {
   hook: "Every time you climb one flight of stairs at Tanglin, your muscles transfer roughly the same energy as a 60 W laptop running for 30 seconds — and every single joule stays accounted for in the universe forever.",
   didYouKnow: [
     "A single banana holds about **420 000 J (420 kJ)** in its chemical store — enough mechanical energy to lift a 60 kg student 700 metres vertically if human muscles were 100% efficient (in reality muscles are about 20–25% efficient!).",
-    "The Sun radiates about {{3.8 * 10^26}} W of electromagnetic waves into space every second. Just **one hour** of sunlight striking Earth carries more energy than the entire human species uses in a whole year!",
+    "The Sun radiates about {{3.8 * 10^26}} J of energy into space every second, which is a power of {{3.8 * 10^26}} W. Just **one hour** of sunlight striking Earth carries about as much energy as the entire human species uses in a whole year!",
     "Old incandescent light bulbs were essentially tiny heaters that happened to glow — up to **90%** of their electrical input dissipated thermally, whereas modern LEDs waste far less, turning roughly **30–50%** into visible light.",
-    "Singapore's Tengeh Reservoir floating solar farm benefits from water evaporation underneath the panels, keeping the panels 5–15 °C cooler than rooftop panels and boosting their electrical efficiency by up to 10%.",
-    "In 1898, Captain Matthew Sankey drew the very first proportional energy-flow diagram to show how much heat a steam engine wasted up its chimney — and engineers have called them **Sankey diagrams** ever since!",
+    "Singapore's Tengeh Reservoir floating solar farm is cooled by the water underneath it. Solar panels are more efficient when they are cooler, so floating panels turn more of the sunlight into electricity than hot rooftop panels do.",
+    "In 1898, Captain Matthew Sankey drew an energy-flow diagram with arrows of proportional width to show where the heat supplied to a steam engine went — and engineers have called them **Sankey diagrams** ever since!",
   ],
   activities: [
     {
       title: "The Leslie-Mug IR Radiation Race",
       emoji: "☕",
       materials: [
-        "2 identical metal mugs or soda cans",
+        "2 identical metal mugs or soda cans (never cut the cans: the edges are sharp)",
         "Black matt paper / paint and shiny aluminium foil",
-        "Warm water (around 60 °C — handle safely!)",
+        "Hot tap water, no hotter than about 50 °C (water at 60 °C can scald in seconds), and an adult to help",
         "2 thermometers (or digital probes) and a stopwatch",
       ],
       steps: [
         "Wrap one can snugly in dull matt black paper and the other in shiny aluminium foil, keeping the shiny side facing outward.",
-        "Pour the exact same volume (e.g. 200 mL) of 60 °C water into both cans and place matching cardboard lids on top to reduce convection and evaporation.",
+        "With an adult's help, pour the exact same volume (e.g. 200 mL) of the same hot tap water into both cans and place matching cardboard lids on top to reduce convection and evaporation.",
         "Record the starting temperature of both cans, then log the temperature every 2 minutes for 14 minutes.",
         "Plot both cooling curves on the same temperature–time graph and compare their gradients.",
       ],
@@ -64,7 +64,7 @@ export const extras: TopicExtras = {
   <text x="200" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="var(--bad)">Hot Soup</text>
   <text x="200" y="174" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">(or Iced Water)</text>
   <!-- Neck & plastic stopper -->
-  <rect x="174" y="42" width="52" height="32" rx="6" fill="var(--brand)" stroke="var(--ink)" stroke-width="1.8" />
+  <rect x="174" y="42" width="52" height="46" rx="6" fill="var(--brand)" stroke="var(--ink)" stroke-width="1.8" />
   <text x="200" y="62" text-anchor="middle" font-size="10" font-weight="800" fill="var(--surface)">STOPPER</text>
   <!-- Insulating base pad -->
   <rect x="166" y="208" width="68" height="10" rx="3" fill="var(--ink-2)" />
@@ -132,6 +132,6 @@ export const extras: TopicExtras = {
   history: {
     title: "James Joule's Paddle-Wheel & the Birth of the Joule",
     story:
-      "In the 1840s, most scientists believed heat was an invisible weightless fluid called 'caloric' that had nothing to do with mechanical motion. James Prescott Joule — a young brewer's son from Salford, England — disagreed. Using ultra-precise thermometers from his family's brewery, he built a brass paddle wheel submerged inside an insulated tub of water and spun it with falling lead weights on pulleys. By measuring the exact gravitational potential energy lost by the falling weights and the tiny fraction-of-a-degree rise in the water's temperature, Joule proved that mechanical work and thermal energy are two faces of the **exact same conserved quantity**. He even packed a thermometer on his 1847 Alpine honeymoon to check whether water at the bottom of a waterfall was warmer than at the top! Today, every single joule (J) you calculate carries his name.",
+      "In the 1840s, most scientists believed heat was an invisible weightless fluid called 'caloric' that had nothing to do with mechanical motion. James Prescott Joule — a young brewer's son from Salford, England — disagreed. Using ultra-precise thermometers from the instrument maker John Benjamin Dancer, and the careful measuring he had learned in his family's brewery, he built a brass paddle wheel submerged inside an insulated tub of water and spun it with falling lead weights on pulleys. By measuring the exact gravitational potential energy lost by the falling weights and the tiny fraction-of-a-degree rise in the water's temperature, Joule proved that mechanical work and thermal energy are two faces of the **exact same conserved quantity**. He even packed a thermometer on his 1847 Alpine honeymoon to check whether water at the bottom of a waterfall was warmer than at the top! Today, every single joule (J) you calculate carries his name.",
   },
 };

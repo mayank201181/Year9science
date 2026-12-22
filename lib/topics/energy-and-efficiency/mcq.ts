@@ -488,7 +488,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "sankey-efficiency",
-        question: "A small wind generator receives 2.5 kW of kinetic power from the wind and operates at an efficiency of 0.64. What is its useful electrical power output?",
+        question: "A small hydroelectric generator receives 2.5 kW of power from falling water and operates at an efficiency of 0.64. What is its useful electrical power output?",
         options: ["1.6 kW", "0.9 kW", "3.9 kW", "16.0 kW"],
         answerIndex: 0,
         explanation:
@@ -688,7 +688,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "stores-transfers-conservation",
-        question: "A smartphone battery discharges **2.5 MJ** of chemical energy over a busy day. How many **kilojoules (kJ)** of energy is this?",
+        question: "An electric bike's battery transfers **2.5 MJ** from its chemical store on a long ride. How many **kilojoules (kJ)** of energy is this?",
         options: ["2500 kJ", "250 kJ", "25 000 kJ", "0.0025 kJ"],
         answerIndex: 0,
         explanation:
@@ -949,7 +949,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Weight = {{50 * 10 = 500 \"N\"}}. Useful work = {{500 * 18 = 9000 \"J\"}}. Useful power = {{9000 / 15 = 600 \"W\"}}. Since efficiency is 0.60, electrical input power = {{600 / 0.60 = 1000 \"W\"}}. Choosing 600 W stops at useful power; 360 W multiplies by 0.60 instead of dividing.",
         hints: [
-          "First find the beam's weight ({{W = mg}}) and useful work done ({{F * d}}).",
+          "First find the beam's weight ({{W = m g}}) and useful work done ({{F * d}}).",
           "Divide useful work by 15 s to get useful power.",
           "Finally divide useful power by 0.60 to find total electrical input power.",
         ],
@@ -1487,14 +1487,14 @@ export const mcqPapers: Paper[] = [
         guideRef: "work-power-resources",
         question: "Which pairing accurately states a key **advantage** and a key **limitation** of **geothermal** power?",
         options: [
-          "Advantage: reliable 24/7 baseload output; Limitation: only viable in volcanically active regions",
+          "Advantage: reliable 24/7 baseload output; Limitation: few suitable sites, mostly in volcanic regions",
           "Advantage: works cheaply on any flat coast; Limitation: emits huge quantities of carbon dioxide",
           "Advantage: needs no turbines or generators; Limitation: stops generating electricity every night",
           "Advantage: uses finite uranium fuel rods; Limitation: leaves long-lived radioactive waste behind",
         ],
         answerIndex: 0,
         explanation:
-          "Geothermal stations tap underground heat to supply **reliable 24/7 renewable baseload electricity** with very low/no {{CO_2}}, but they are **only viable in volcanically active regions**. Confusing geothermal with solar (stops at night) or nuclear (uranium/radioactive waste) mixes up distinct resources.",
+          "Geothermal stations tap underground heat to supply **reliable 24/7 renewable baseload electricity** with very low/no {{CO_2}}, but there are **few suitable sites, mostly in volcanically active regions**. Confusing geothermal with solar (stops at night) or nuclear (uranium/radioactive waste) mixes up distinct resources.",
         hints: [
           "Where does geothermal energy come from — sunlight, wind, or hot rocks deep underground?",
           "Can geothermal power run day and night, and can it be built anywhere on Earth?",
@@ -1956,7 +1956,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "stores-transfers-conservation",
-        question: "A **50 kg** skier starts from rest at the top of a **20 m** vertical slope (take {{g = 10 \"N/kg\"}}). During the descent, **2800 J** dissipates into the thermal store of the snow and air. What is the skier's **kinetic energy** at the bottom?",
+        question: "A **50 kg** skier starts from rest at the top of a slope **20 m** high (take {{g = 10 \"N/kg\"}}). During the descent, **2800 J** dissipates into the thermal store of the snow and air. What is the skier's **kinetic energy** at the bottom?",
         options: ["10 000 J", "7200 J", "12 800 J", "2800 J"],
         answerIndex: 1,
         explanation:
