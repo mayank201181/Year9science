@@ -37,11 +37,7 @@ export const paper: ExamPaper = {
       topicId: "dna-and-evolution",
       guideRef: "dna-genes-chromosomes",
       question: "A short section of one strand of a DNA double helix has the base sequence A T G C C A. Write the complementary base sequence on the opposite strand (using letters A, T, C, G).",
-      answer: {
-        type: "text",
-        accept: ["TACGGT", "T A C G G T", "T-A-C-G-G-T"],
-        display: "TACGGT",
-      },
+      answer: {"type":"text","accept":["TACGGT","T A C G G T","T-A-C-G-G-T","T–A–C–G–G–T","T, A, C, G, G, T","T,A,C,G,G,T","TAC GGT","TAC-GGT","T/A/C/G/G/T"],"exact":false,"display":"TACGGT"},
       traps: [
         { spec: { type: "text", accept: ["ATGCCA", "A T G C C A"] }, feedback: "That copies the original strand—pair each base with its complementary partner (A with T, C with G)." },
         { spec: { type: "text", accept: ["UACGGU", "U A C G G U"] }, feedback: "DNA uses thymine (T), not uracil (U)." },
@@ -221,8 +217,8 @@ export const paper: ExamPaper = {
       modelAnswer:
         "Two causes of extinction are habitat loss (such as deforestation) and rapid climate change (or new predators, diseases, and overhunting). Seed banks dry and freeze seeds from thousands of wild plant species in secure storage, preserving their genetic diversity so endangered or extinct-in-the-wild plants can be regrown and reintroduced to habitats in the future.",
       markScheme: [
-        { point: "States a first cause: habitat loss / habitat destruction / deforestation.", keywords: ["habitat", "deforestation"] },
-        { point: "States a second distinct cause: climate change, new predator, disease, pollution, overhunting, or catastrophe.", keywords: ["climate", "predator", "disease", "overhunting", "poaching", "pollution", "invasive", "catastroph", "asteroid"] },
+        { point: "One valid cause of extinction, e.g. habitat loss / habitat destruction / deforestation.", keywords: ["habitat","forest","cutting down","cut down","predator","disease","hunt","fishing","poach","killed by","compet","pollut","invasive"] },
+        { point: "A second, different cause, e.g. climate change, a new predator, disease, a stronger competitor, pollution, overhunting or a catastrophe.", keywords: ["climate","global warming","predator","disease","hunt","fishing","poach","killed by","compet","pollut","invasive","catastroph","asteroid","meteor","volcan","natural disaster","drought"] },
         { point: "Explains that seed banks store/freeze viable seeds (genetic material) long-term so species can be regrown/reintroduced.", keywords: ["freeze", "frozen", "store", "stored", "storage", "genetic", "reintroduc", "regrow"] },
       ],
     },
@@ -350,11 +346,7 @@ export const paper: ExamPaper = {
       ],
       modelAnswer:
         "In the rising section, light intensity is the limiting factor, so increasing light supplies more energy and increases the rate of photosynthesis. Once the graph flattens out, light is no longer the limiting factor because another factor restricts the rate—such as low carbon dioxide concentration or an unsuitable temperature.",
-      markScheme: [
-        { point: "States that initially light intensity is the limiting factor so more light increases rate.", keywords: ["limiting factor", "limiting"] },
-        { point: "States that on the plateau light is no longer limiting because another factor restricts the rate.", keywords: ["no longer", "another factor", "other factor", "different factor"] },
-        { point: "Names carbon dioxide concentration or temperature (or chlorophyll amount).", keywords: ["carbon dioxide", "co2", "temperature"] },
-      ],
+      markScheme: [{"point":"States that at first light intensity is the limiting factor, so more light increases the rate.","keywords":["light is the limiting","light intensity is the limiting","light is limiting","light intensity is limiting","light was limiting","light was the limiting","factor is light","factor is the light","is light intensity","limited by light","limited by the light","light limits","light intensity limits","light is what limits","not enough light","n't enough light","lack of light","the more light","more light means","more light gives","more light increases","more light makes it","light increases the rate","light intensity increases the rate"]},{"point":"States that on the plateau light is no longer the limiting factor (more light makes no difference to the rate).","keywords":["no longer","not limiting","n't limiting","not the limiting","n't the limiting","no difference","any difference","no effect","not affect","n't affect","not increase","n't increase"]},{"point":"States that something else is now limiting the rate, e.g. carbon dioxide concentration or temperature (or the amount of chlorophyll).","keywords":["carbon dioxide","co2","temperature","chlorophyll","other factor","different factor","something else","another limiting","different limiting"]}],
     },
     {
       id: "exam-bio-q17",
@@ -427,10 +419,7 @@ export const paper: ExamPaper = {
       strategy: "Find density per square metre first, then multiply by total habitat area",
       question: "During Year 9 bushland fieldwork in a rectangular clearing measuring 20 m by 15 m, students place 10 random quadrats of area 0.5 m² each and count a total of 35 ferns across all 10 quadrats. Calculate the estimated total fern population in the entire clearing.",
       answer: { type: "number", value: 2100, display: "2100" },
-      traps: [
-        { spec: { type: "number", value: 1050 }, feedback: "Each quadrat is only 0.5 m² (half a square metre), so multiply density per quadrat by 2 to get ferns per m²!" },
-        { spec: { type: "number", value: 350 }, feedback: "Check the total area of the 20 m × 15 m clearing (300 m²) and total sampled area (5 m²)." },
-      ],
+      traps: [{"spec":{"type":"number","value":1050},"feedback":"Each quadrat is only 0.5 m² (half a square metre), so multiply density per quadrat by 2 to get ferns per m²!"},{"spec":{"type":"number","value":350},"feedback":"Check the total area of the 20 m × 15 m clearing (300 m²) and total sampled area (5 m²)."},{"spec":{"type":"number","value":4200},"feedback":"4200 is right for 0.5 m × 0.5 m quadrats (0.25 m² each). Read again: here the area of each quadrat is 0.5 m²."}],
       hints: [
         "Calculate the total area of the clearing: 20 m × 15 m.",
         "Calculate the total area sampled by 10 quadrats of 0.5 m² each (10 × 0.5 m²).",
@@ -522,7 +511,7 @@ export const paper: ExamPaper = {
         "Think about water vapour around the leaf stomata and the concentration gradient for diffusion.",
       ],
       modelAnswer:
-        "Plot a line graph (or scatter graph with a straight line of best fit) because both variables are continuous. As wind speed increases steadily from 0 to 6 m/s, water uptake rises linearly from 0.4 to 2.5 mm/min (increasing by 0.7 mm/min for every 2 m/s rise). Moving air blows humid water vapour away from around the stomata, maintaining a steep concentration gradient so water evaporates and diffuses out of the leaf faster.",
+        "Plot a line graph (or scatter graph with a straight line of best fit) because both variables are continuous. As wind speed increases steadily from 0 to 6 m/s, water uptake rises linearly from 0.4 to 2.5 mm/min (increasing by 0.7 mm/min for every 2 m/s rise). Moving air blows the humid air away from around the stomata, maintaining a steep concentration gradient so water evaporates and diffuses out of the leaf faster.",
       markScheme: [
         { point: "Chooses a line graph / scatter graph with a line of best fit (both variables continuous).", keywords: ["line graph", "scatter", "line of best fit"] },
         { point: "Describes the positive/linear increase citing specific data values (0.4 to 2.5 mm/min).", keywords: ["0.4", "2.5", "linear", "steadily", "increases from"] },
@@ -536,7 +525,7 @@ export const paper: ExamPaper = {
       topicId: "scientific-skills",
       guideRef: "evaluating-techniques",
       marks: 3,
-      question: "To estimate clover density on a sports field, a student throws a quadrat twice toward the greenest patches and counts individual leaves rather than whole plants. Identify two flaws in this technique and suggest a specific improvement to make the estimate unbiased and reliable.",
+      question: "To estimate clover density on a sports field, a student throws a quadrat twice toward the greenest patches and counts individual leaves rather than whole plants. Identify two flaws in this technique and suggest one specific improvement that would make the estimate less biased or more reliable.",
       hints: [
         "Why is aiming at the greenest patches scientifically invalid?",
         "What is wrong with taking only two throws (and counting leaves instead of whole plants)?",
@@ -544,11 +533,7 @@ export const paper: ExamPaper = {
       ],
       modelAnswer:
         "First, aiming toward green patches introduces severe sampling bias that overestimates the true population. Second, taking only two throws is far too small a sample size to be reliable (and counting separate leaves instead of whole plants distorts plant numbers). To improve the investigation, lay out tape measures as a grid, use a random number generator to pick coordinates, take at least 10 quadrats across the field, and count whole clover plants consistently.",
-      markScheme: [
-        { point: "Identifies sampling bias from aiming at green patches instead of random placement.", keywords: ["bias", "biased", "overestimate", "not random", "unrepresentative"] },
-        { point: "Identifies tiny sample size (only 2 quadrats / unreliable) OR inconsistent counting of leaves instead of whole plants.", keywords: ["sample size", "too few", "two is", "reliable", "unreliable", "whole plants"] },
-        { point: "Gives a concrete improvement: use random coordinates / random number generator AND increase the number of quadrats (e.g. 10+).", keywords: ["random number", "coordinates", "grid", "more quadrats", "10 quadrats", "larger sample"] },
-      ],
+      markScheme: [{"point":"Identifies one flaw, e.g. aiming at the greenest patches is not random, so the sample is biased.","keywords":["is biased","are biased","be biased","was biased","biased because","biased sample","biased result","sampling bias","causes bias","not random","n't random","not a random","n't a random","not thrown randomly","n't thrown randomly","not placed randomly","n't placed randomly","not throw it randomly","n't throw it randomly","unrepresentative","not representative","n't representative","not a fair","overestimat","aimed","they chose","he chose","student chose","they picked","he picked","student picked","greenest","green patch","counts leaves","counting leaves","counts the leaves","counting the leaves","counted","flaw is counting"]},{"point":"Identifies a second, different flaw, e.g. two quadrats is far too small a sample to be reliable, or leaves were counted instead of whole plants.","keywords":["sample size","small sample","small a sample","too small","too few","two is","two quadrats","2 quadrats","two throws","2 throws","two times","2 times","only two","only 2","twice","not enough","n't enough","do enough","take enough","use enough","enough repeats","enough quadrats","unreliable","not reliable","n't reliable","counts leaves","counting leaves","counts the leaves","counting the leaves","counted","flaw is counting"]},{"point":"Gives one concrete improvement, e.g. place the quadrats at random coordinates (tape-measure grid and random numbers), or use many more quadrats (10 or more), or count whole plants.","keywords":["random number","coordinates","grid","randomly","at random","more quadrats","10 quadrats","more times","more samples","larger sample","bigger sample","count whole","counting whole","count the whole","count the plants"]}],
     },
   ],
 };

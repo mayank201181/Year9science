@@ -261,7 +261,7 @@ export const morePapers: Paper[] = [
             keywords: ["oil", "moisture", "water vapour", "keep air"],
           },
           {
-            point: "Soft enough to cut easily with a knife, showing a shiny silvery freshly cut surface",
+            point: "Soft, so a knife cuts it easily / the freshly cut surface is shiny and silvery",
             keywords: ["soft", "shiny", "silvery", "knife"],
           },
           {
@@ -289,11 +289,11 @@ export const morePapers: Paper[] = [
           "All three alkali metals float on the surface, fizz as hydrogen gas is evolved, and turn universal indicator purple/blue because alkaline metal hydroxide forms. Lithium stays solid, moves slowly, and fizzes steadily, whereas sodium melts into a silvery ball, whizzes rapidly, and fizzes vigorously. Potassium reacts most violently, melting instantly and igniting with a lilac flame. Balanced symbol equation: 2Na + 2H₂O → 2NaOH + H₂.",
         markScheme: [
           {
-            point: "All three float, fizz (hydrogen), and turn universal indicator purple/blue (alkaline hydroxide)",
+            point: "What all three do, any two of: float / fizz or bubble (hydrogen) / turn universal indicator purple or blue (alkaline hydroxide)",
             keywords: ["float", "purple", "blue", "hydroxide"],
           },
           {
-            point: "Lithium stays solid/fizzes steadily while sodium melts into a silvery ball and whizzes rapidly",
+            point: "Sodium is more vigorous than lithium: sodium melts into a silvery ball or whizzes about, while lithium stays solid or moves and fizzes steadily",
             keywords: ["silvery ball", "melts", "steadily", "whizzes"],
           },
           {
@@ -314,7 +314,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "group1-alkali-metals",
         question:
-          "A student drops 2.3 g of sodium into 100.0 g of cold water in an open beaker on a digital balance. After fizzing finishes, the balance reads 102.2 g. Explain why the reading fell despite conservation of mass, calculate the mass of gas lost, and explain why sodium melts on water whereas lithium (m.p. 181 °C) remains solid. [4 marks]",
+          "Suppose 2.3 g of sodium reacts with 100.0 g of cold water in an open beaker on a digital balance. After fizzing finishes, the balance reads 102.2 g. Explain why the reading fell despite conservation of mass, calculate the mass of gas lost, and explain why sodium melts on water whereas lithium (m.p. 181 °C) remains solid. [4 marks]",
         marks: 4,
         hints: [
           "Sum the initial reactant masses (2.3 + 100.0) and subtract 102.2 g.",
@@ -540,10 +540,10 @@ export const morePapers: Paper[] = [
           "Now use chlorine water on fresh samples of the remaining two bottles to separate KBr from KCl.",
         ],
         modelAnswer:
-          "First, pour small separate samples of each unknown liquid into three clean test tubes and add a few drops of bromine water to each. The bottle whose sample turns brown must be KI because bromine displaces iodine (Br₂ + 2KI → 2KBr + I₂), while the other two show no reaction. Next, take fresh samples of the two remaining unknowns and add pale green chlorine water to each. The bottle turning orange-brown is KBr because chlorine displaces bromine (Cl₂ + 2KBr → 2KCl + Br₂), whereas the bottle showing no reaction (staying colourless/pale) must be KCl.",
+          "First, pour small separate samples of each unknown liquid into three clean test tubes and add a few drops of bromine water to each. The bottle whose sample turns brown must be KI because bromine displaces iodine (Br₂ + 2KI → 2KBr + I₂). The other two show no reaction: they just go the pale orange of the bromine water itself. Next, take fresh samples of the two remaining unknowns and add pale green chlorine water to each. The bottle turning orange-brown is KBr because chlorine displaces bromine (Cl₂ + 2KBr → 2KCl + Br₂), whereas the bottle showing no reaction (staying colourless or very pale green) must be KCl. (Testing with chlorine water first works too: it picks out KCl, and bromine water then tells KBr from KI.)",
         markScheme: [
           {
-            point: "Test separate samples of all three unknowns with bromine water first",
+            point: "Tests separate samples of the unknowns with bromine water (or with chlorine water first, which works too)",
             keywords: ["separate samples", "test tubes", "add a few drops of bromine"],
           },
           {
@@ -551,7 +551,7 @@ export const morePapers: Paper[] = [
             keywords: ["brown", "ki", "displaces iodine"],
           },
           {
-            point: "Test fresh samples of the remaining two unknowns with chlorine water",
+            point: "Tests fresh samples of the bottles still unknown with the other halogen water",
             keywords: ["fresh samples", "remaining two", "chlorine water"],
           },
           {
@@ -636,7 +636,7 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         guideRef: "group7-group0",
         question:
-          "State how boiling point and density change moving down Group 0 from helium (−269 °C) through neon (−246 °C) to argon (−186 °C), explain why the boiling point changes in this way, and explain why helium is used instead of hydrogen in weather balloons and airships. [3 marks]",
+          "State how boiling point and density change moving down Group 0 from helium (−269 °C) through neon (−246 °C) to argon (−186 °C), explain why the boiling point changes in this way, and explain why helium is used instead of hydrogen in party balloons and airships. [3 marks]",
         marks: 3,
         hints: [
           "Check both boiling point (−269 → −246 → −186 is rising!) and density down Group 0.",
@@ -644,7 +644,7 @@ export const morePapers: Paper[] = [
           "Compare helium and hydrogen on BOTH density/buoyancy AND flammability/inertness.",
         ],
         modelAnswer:
-          "Both boiling points and densities increase going down Group 0 from helium to argon. Boiling points rise because larger, heavier noble gas atoms experience stronger intermolecular attractions between neighbouring atoms, needing more heat energy to separate into a gas. Helium is chosen over hydrogen for airships and weather balloons because helium has low density (less dense than air so it floats) and is completely non-flammable and inert thanks to its full outer shell, whereas hydrogen is explosively flammable.",
+          "Both boiling points and densities increase going down Group 0 from helium to argon. Boiling points rise because larger, heavier noble gas atoms experience stronger intermolecular attractions between neighbouring atoms, needing more heat energy to separate into a gas. Helium is chosen over hydrogen for airships and party balloons because helium has low density (less dense than air so it floats) and is completely non-flammable and inert thanks to its full outer shell, whereas hydrogen is explosively flammable.",
         markScheme: [
           {
             point: "Both boiling points and densities increase going down Group 0",
@@ -655,8 +655,8 @@ export const morePapers: Paper[] = [
             keywords: ["intermolecular", "stronger", "heavier", "larger", "energy"],
           },
           {
-            point: "Helium has low density (floats in air) and is non-flammable/inert (unlike explosive hydrogen)",
-            keywords: ["low density", "non-flammable", "inert", "flammable", "explosive"],
+            point: "Helium is non-flammable / inert, whereas hydrogen is flammable / explosive (low density on its own does not score, because hydrogen's is even lower)",
+            keywords: ["non-flammable","not flammable","inert","flammable","explosive","explode","burn","catch fire"],
           },
         ],
         commonError:

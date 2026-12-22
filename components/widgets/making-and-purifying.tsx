@@ -36,7 +36,7 @@ const SAMPLES: Record<
     label: "Mystery Ink X",
     dyes: [REF_DYES.red, REF_DYES.yellow],
     noteWater:
-      "Mystery Ink X splits into 2 spots matching Red (Rf = 0.75) and Yellow (Rf = 0.25), proving it is a mixture of R and Y.",
+      "Mystery Ink X splits into 2 spots at the same heights as Red (Rf = 0.75) and Yellow (Rf = 0.25), so it is a mixture, probably of R and Y. Check by switching the solvent.",
     noteEthanol:
       "In ethanol, every Rf value changes! Yet Mystery Ink X still lines up with Red (0.45) and Yellow (0.60), confirming the match.",
   },
@@ -88,7 +88,8 @@ function ChromatographyLab() {
     { x: 336, tag: "Sample", dyes: sample.dyes },
   ];
 
-  const primaryDye = sample.dyes[0];
+  // The highest spot in the solvent now in use (in ethanol, Yellow climbs above Red).
+  const primaryDye = sample.dyes.reduce((top, d) => (getRf(d) > getRf(top) ? d : top));
   const primaryRf = getRf(primaryDye);
   const primaryDist = Number((primaryRf * solventDist).toFixed(2));
 
@@ -136,7 +137,7 @@ function ChromatographyLab() {
           value={solventDist}
           min={4}
           max={12}
-          step={0.5}
+          step={2}
           onChange={setSolventDist}
           format={(v) => `${v.toFixed(1)} cm`}
         />
@@ -167,7 +168,7 @@ function ChromatographyLab() {
             />
             <text
               x="388"
-              y="244"
+              y="249"
               textAnchor="end"
               fontSize="9.5"
               fontWeight="700"
@@ -242,9 +243,8 @@ function ChromatographyLab() {
               strokeDasharray="4 3"
             />
             <text
-              x="375"
+              x="92"
               y={baselineY - 4}
-              textAnchor="end"
               fontSize="8.5"
               fill="var(--ink-2)"
             >
@@ -296,7 +296,7 @@ function ChromatographyLab() {
                 <circle cx={lane.x} cy={baselineY} r="2.2" fill="var(--ink-2)" />
                 <text
                   x={lane.x}
-                  y={baselineY + 13}
+                  y={baselineY + 17}
                   textAnchor="middle"
                   fontSize="10"
                   fontWeight="700"
@@ -321,7 +321,7 @@ function ChromatographyLab() {
                       {lane.tag === "Sample" ? (
                         <text
                           x={lane.x + 12}
-                          y={cy + 3}
+                          y={cm === 0 ? cy - 5 : cy + 3}
                           fontSize="9"
                           fontWeight="700"
                           fill="var(--ink)"
@@ -432,6 +432,13 @@ const SOLID_INFO: Record<
   },
 };
 
+// Lower-case the first letter only, so "Copper(II) oxide" keeps its Roman numeral.
+const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+
+// Nitric acid does not follow "metal + acid → salt + hydrogen": it reacts with metals, even copper,
+// to give nitrogen oxides. So metals are only offered with hydrochloric and sulfuric acid.
+const isMetal = (id: SolidId) => id === "cu" || id === "zn";
+
 function SaltAndGasBench() {
   const [acidId, setAcidId] = useState<AcidId>("h2so4");
   const [solidId, setSolidId] = useState<SolidId>("cuco3");
@@ -467,7 +474,7 @@ function SaltAndGasBench() {
               : "No positive match for this gas — choose the matching chemical test!";
 
   const equation = solid.reacts
-    ? `${acid.name} + ${solid.name.toLowerCase()} → ${saltName.toLowerCase()} + ${solid.otherProducts}`
+    ? `${acid.name} + ${lowerFirst(solid.name)} → ${lowerFirst(saltName)} + ${solid.otherProducts}`
     : `${acid.name} + copper metal → NO REACTION (choose copper(II) oxide or carbonate instead!)`;
 
   return (
@@ -492,7 +499,10 @@ function SaltAndGasBench() {
           <Segmented<AcidId>
             label="Dilute acid"
             value={acidId}
-            onChange={setAcidId}
+            onChange={(a) => {
+              setAcidId(a);
+              if (a === "hno3" && isMetal(solidId)) setSolidId("cuo");
+            }}
             options={[
               { value: "hcl", label: "HCl (Hydrochloric)" },
               { value: "h2so4", label: "H₂SO₄ (Sulfuric)" },
@@ -502,6 +512,7 @@ function SaltAndGasBench() {
 
           <div className="text-xs font-bold uppercase tracking-wide text-ink-2">
             2. Choose insoluble solid reactant (added in excess)
+            {acidId === "hno3" ? " — no metals here: with nitric acid they do not give hydrogen" : ""}
           </div>
           <Segmented<SolidId>
             label="Solid reactant"
@@ -513,7 +524,7 @@ function SaltAndGasBench() {
               { value: "cu", label: "Copper metal" },
               { value: "zn", label: "Zinc metal" },
               { value: "mgco3", label: "Magnesium carbonate" },
-            ]}
+            ].filter((o) => acidId !== "hno3" || !isMetal(o.value as SolidId)) as { value: SolidId; label: string }[]}
           />
 
           <div className="text-xs font-bold uppercase tracking-wide text-ink-2">

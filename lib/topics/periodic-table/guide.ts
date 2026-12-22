@@ -22,7 +22,7 @@ export const guide: TopicGuide = {
           "Electrons are arranged in layered **energy levels (shells)** around the nucleus holding up to **2, 8, 8, 2** electrons for the first 20 elements. Lithium (2,1), sodium (2,8,1), and potassium (2,8,8,1) ALL end with **1 outer-shell electron**, while neon (2,8) and argon (2,8,8) both end with a **full outer shell of 8**!",
       },
       body:
-        "Every atom consists of a tiny, dense central **nucleus** containing **protons** and **neutrons**, surrounded by **electrons** orbiting in shells (energy levels).\n\n" +
+        "Every atom consists of a tiny, dense central **nucleus** containing **protons** and **neutrons** (the common hydrogen atom, hydrogen-1, is the exception: one proton and no neutrons), surrounded by **electrons** orbiting in shells (energy levels).\n\n" +
         "| Subatomic particle | Location | Relative mass | Relative charge |\n" +
         "| --- | --- | --- | --- |\n" +
         "| **Proton (p⁺)** | Nucleus | **1** | **+1** |\n" +
@@ -33,14 +33,14 @@ export const guide: TopicGuide = {
         "- **Atomic number (proton number)** = number of **protons** in the nucleus. This uniquely identifies the element! In a **neutral atom**, `number of electrons = number of protons` so total positive and negative charges cancel to zero.\n" +
         "- **Mass number** = total number of **protons + neutrons** in the nucleus.\n" +
         "- **Number of neutrons** = `mass number − atomic number` (e.g., sodium has `23 − 11 = 12` neutrons).\n" +
-        "- **Isotopes** are atoms of the **same element** with the **same number of protons** (same atomic number) but a **different number of neutrons** (different mass number) — for example, chlorine-35 (17 p, 18 n) and chlorine-37 (17 p, 20 n). Because isotopes have identical electron arrangements, they have the **same chemical properties**.\n\n" +
+        "- **Isotopes** are atoms of the **same element** with the **same number of protons** (same atomic number) but a **different number of neutrons** (different mass number) — for example, chlorine-35 (17 p, 18 n) and chlorine-37 (17 p, 20 n). Because isotopes have identical electron arrangements, they have the **same chemical properties**.\n- **Relative atomic mass (Aᵣ)** = the average mass of an element's atoms, allowing for how common each isotope is. On most Periodic Tables this is really the larger number on the tile, so it is not always a whole number (chlorine's is 35.5).\n\n" +
         "### Writing Electronic Configurations (Elements 1 to 20)\n\n" +
         "Fill electron shells strictly from the **inside outwards**, obeying the shell capacities **2, 8, 8, 2** (up to calcium, Z = 20):\n\n" +
         "- 1st shell holds at most **2** electrons.\n" +
         "- 2nd shell holds at most **8** electrons.\n" +
         "- 3rd shell holds **8** electrons before the 4th shell starts filling (for potassium `2,8,8,1` and calcium `2,8,8,2`).\n\n" +
         "### The Golden Link to the Periodic Table\n\n" +
-        "- **Number of electrons in the outer shell** = **Group number** (e.g., magnesium `2,8,2` → Group 2; chlorine `2,8,7` → Group 7). **Important exception:** helium (`2`) has a full 1st shell so it sits in **Group 0**, not Group 2!\n" +
+        "- **Number of electrons in the outer shell** = **Group number** for Groups 1 to 7 (e.g., magnesium `2,8,2` → Group 2; chlorine `2,8,7` → Group 7). **Important exception:** atoms with a **full outer shell** are in **Group 0** (some tables call it Group 8). That means neon (`2,8`) and argon (`2,8,8`), and helium (`2`) too: its 1st shell is full, so it is not in Group 2!\n" +
         "- **Number of occupied electron shells** = **Period (row) number** (e.g., chlorine `2,8,7` has 3 shells → Period 3; calcium `2,8,8,2` has 4 shells → Period 4).",
       diagram:
         '<svg viewBox="0 0 560 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bohr electron shell diagrams for Lithium (2,1), Chlorine (2,8,7), and Calcium (2,8,8,2) linking outer electrons to group number and shell count to period number">' +
@@ -84,23 +84,23 @@ export const guide: TopicGuide = {
         '<circle cx="0" cy="0" r="50" fill="none" stroke="var(--line)" stroke-width="1.2" />' +
         '<circle cx="0" cy="0" r="63" fill="none" stroke="var(--brand)" stroke-width="1.6" stroke-dasharray="4 3" />' +
         '<circle cx="0" cy="-63" r="4.2" fill="var(--bad)" /><circle cx="0" cy="63" r="4.2" fill="var(--bad)" />' +
-        '<text x="0" y="-27" font-size="8.5" text-anchor="middle" fill="var(--ink-2)">2</text>' +
-        '<text x="0" y="-40" font-size="8.5" text-anchor="middle" fill="var(--ink-2)">8</text>' +
-        '<text x="0" y="-53" font-size="8.5" text-anchor="middle" fill="var(--ink-2)">8</text>' +
+        '<g fill="var(--ink-2)"><circle cx="0" cy="-24" r="2.8" /><circle cx="0" cy="24" r="2.8" /></g>' +
+        '<g fill="var(--ink-2)"><circle cx="0" cy="-37" r="2.8" /><circle cx="26.2" cy="-26.2" r="2.8" /><circle cx="37" cy="0" r="2.8" /><circle cx="26.2" cy="26.2" r="2.8" /><circle cx="0" cy="37" r="2.8" /><circle cx="-26.2" cy="26.2" r="2.8" /><circle cx="-37" cy="0" r="2.8" /><circle cx="-26.2" cy="-26.2" r="2.8" /></g>' +
+        '<g fill="var(--ink-2)"><circle cx="0" cy="-50" r="2.8" /><circle cx="35.4" cy="-35.4" r="2.8" /><circle cx="50" cy="0" r="2.8" /><circle cx="35.4" cy="35.4" r="2.8" /><circle cx="0" cy="50" r="2.8" /><circle cx="-35.4" cy="35.4" r="2.8" /><circle cx="-50" cy="0" r="2.8" /><circle cx="-35.4" cy="-35.4" r="2.8" /></g>' +
         '<text x="0" y="78" font-size="11" font-weight="700" text-anchor="middle" fill="var(--ink)">Calcium (Z = 20): 2,8,8,2</text>' +
         '<text x="0" y="93" font-size="10" text-anchor="middle" fill="var(--ink-2)">4 shells → Period 4</text>' +
         '<text x="0" y="107" font-size="10" font-weight="700" text-anchor="middle" fill="var(--bad)">2 outer e⁻ → Group 2</text>' +
         '</g>' +
         '</svg>',
-      diagramCaption: "Counting occupied shells gives the Period number; counting outer-shell electrons gives the Group number (with helium in Group 0 as the full-1st-shell exception).",
+      diagramCaption: "Counting occupied shells gives the Period number; counting outer-shell electrons gives the Group number for Groups 1 to 7 (atoms with a full outer shell, such as helium, neon and argon, are in Group 0).",
       whyItWorks:
-        "Chemical reactions only involve electrons in the **outermost shell** because inner shells are buried deep inside and tightly held by the nucleus. That is why every element in the same vertical group shares the same outer-electron count and reacts in the same family pattern.",
+        "Chemical reactions only involve electrons in the **outermost shell** because inner shells are buried deep inside and tightly held by the nucleus. Elements in the same vertical group have the same number of outer electrons, and that is why they react in the same family pattern.",
       keyPoints: [
         "Protons (+1, mass 1) and neutrons (0, mass 1) sit in the nucleus; electrons (−1, negligible mass) orbit in shells.",
         "Atomic number = protons (= electrons in a neutral atom); Mass number = protons + neutrons; Neutrons = mass number − atomic number.",
         "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons.",
         "Up to calcium (Z = 20), shells fill in the order 2, 8, 8, 2.",
-        "Number of occupied shells = Period number; number of outer-shell electrons = Group number (except helium, 2, which has a full first shell in Group 0).",
+        "Number of occupied shells = Period number; number of outer-shell electrons = Group number for Groups 1 to 7. A full outer shell (helium 2, neon 2,8, argon 2,8,8) means Group 0.",
       ],
       strategies: [
         "Always check **larger number = mass number (p + n)** and **smaller number = atomic number (p)** — do not rely on top vs bottom, as different exam boards print them either way!",
@@ -163,7 +163,7 @@ export const guide: TopicGuide = {
         problem:
           "In 1869, scientists did not yet know about protons, neutrons, or electrons — they could only weigh atoms (atomic mass) and watch how they reacted. When Dmitri Mendeleev lined up the 63 known elements by atomic mass, tellurium (mass 128) landed in Group 7 with the halogens while iodine (mass 127) landed in Group 6 with oxygen and sulfur, even though iodine clearly behaved like a halogen! What bold move did Mendeleev make?",
         idea:
-          "Mendeleev trusted **chemical properties** over strict mass order: he **swapped** tellurium and iodine into their proper chemical families, AND he boldly **left empty gaps** for elements not yet discovered — predicting their exact densities and melting points before anyone ever found them!",
+          "Mendeleev trusted **chemical properties** over strict mass order: he **swapped** tellurium and iodine into their proper chemical families, AND he boldly **left empty gaps** for elements not yet discovered — predicting details such as their atomic masses and densities years before anyone found them!",
       },
       body:
         "### From Mendeleev (1869) to the Modern Periodic Table\n\n" +
@@ -172,7 +172,7 @@ export const guide: TopicGuide = {
         "2. **He swapped a few pairs out of mass order** (such as tellurium and iodine) so every element sat in the vertical group matching its chemical reactions.\n\n" +
         "Decades later, the discovery of **protons** and **isotopes** proved why Mendeleev's swaps worked: tellurium (52 protons) happens to have heavier common isotopes than iodine (53 protons). The **modern Periodic Table** is ordered strictly by **increasing atomic (proton) number**, placing elements with the same outer-shell electron count into vertical **groups** and the same number of shells into horizontal **periods**.\n\n" +
         "### Metals vs Non-Metals Across the Stepped Line\n\n" +
-        "A diagonal staircase running between boron/aluminium down to astatine separates **metals** (about three-quarters of all elements, on the **left and centre**) from **non-metals** (clustered at the **top right**):\n\n" +
+        "A diagonal staircase running between boron/aluminium down to astatine separates **metals** (about three-quarters of all elements, on the **left and centre**) from **non-metals** (clustered at the **top right**, plus hydrogen on the left):\n\n" +
         "| Property | Metals (left & centre) | Non-Metals (top right) |\n" +
         "| --- | --- | --- |\n" +
         "| **Electrical & thermal conductivity** | Good conductors | Poor conductors / insulators (**except graphite** carbon) |\n" +
@@ -181,11 +181,11 @@ export const guide: TopicGuide = {
         "| **Ion formation** | **Lose** outer electrons → form **positive ions** (cations) | **Gain** electrons (→ negative ions) or **share** electrons |\n" +
         "| **Oxide pH in water** | Form **basic / alkaline oxides** (pH > 7 if soluble, e.g. Na₂O, MgO) | Form **acidic oxides** (pH < 7, e.g. CO₂, SO₂, NO₂) |",
       diagram:
-        '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simplified Periodic Table showing metals on the left, non-metals on the top right separated by a stepped line, Mendeleev gap for Gallium, and Group and Period axes">' +
+        '<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simplified Periodic Table showing metals on the left, non-metals on the top right separated by a stepped line, Mendeleev\'s gaps for gallium and germanium, and the Group and Period numbers">' +
         '<rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)" />' +
         '<text x="280" y="22" font-size="13" font-weight="700" text-anchor="middle" fill="var(--ink)">Periodic Table Map: Metals, Non-Metals &amp; Mendeleev\'s Gaps</text>' +
-        '<text x="22" y="138" font-size="10.5" font-weight="700" fill="var(--ink-2)" transform="rotate(-90 22 138)" text-anchor="middle">Periods (1 → 4)</text>' +
-        '<text x="280" y="42" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--ink-2)">Groups: 1 · 2 · Transition Metals · 3 · 4 · 5 · 6 · 7 · 0</text>' +
+        '<g font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--ink-2)"><text x="24" y="47">Period</text><text x="28" y="74">1</text><text x="28" y="110">2</text><text x="28" y="146">3</text><text x="28" y="182">4</text></g>' +
+        '<g font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--ink-2)"><text x="63" y="47">1</text><text x="105" y="47">2</text><text x="201" y="47">← Group →</text><text x="296" y="47">3</text><text x="336" y="47">4</text><text x="376" y="47">5</text><text x="416" y="47">6</text><text x="456" y="47">7</text><text x="497" y="47">0</text></g>' +
         '<g stroke="var(--line)" stroke-width="1.2">' +
         '<rect x="44" y="54" width="38" height="32" rx="4" fill="var(--brand-soft)" />' +
         '<rect x="478" y="54" width="38" height="32" rx="4" fill="var(--info-soft)" />' +
@@ -207,9 +207,9 @@ export const guide: TopicGuide = {
         '<rect x="478" y="126" width="38" height="32" rx="4" fill="var(--info-soft)" />' +
         '<rect x="44" y="162" width="38" height="32" rx="4" fill="var(--bad-soft)" />' +
         '<rect x="86" y="162" width="38" height="32" rx="4" fill="var(--surface-2)" />' +
-        '<rect x="128" y="126" width="146" height="68" rx="6" fill="var(--surface-2)" />' +
+        '<rect x="128" y="162" width="146" height="32" rx="4" fill="var(--surface-2)" />' +
         '<rect x="278" y="162" width="36" height="32" rx="4" fill="var(--warn-soft)" stroke="var(--bad)" stroke-width="2" stroke-dasharray="3 2" />' +
-        '<rect x="318" y="162" width="36" height="32" rx="4" fill="var(--surface-2)" />' +
+        '<rect x="318" y="162" width="36" height="32" rx="4" fill="var(--warn-soft)" stroke="var(--bad)" stroke-width="2" stroke-dasharray="3 2" />' +
         '<rect x="358" y="162" width="36" height="32" rx="4" fill="var(--brand-soft)" />' +
         '<rect x="398" y="162" width="36" height="32" rx="4" fill="var(--brand-soft)" />' +
         '<rect x="438" y="162" width="36" height="32" rx="4" fill="var(--brand-soft)" />' +
@@ -220,12 +220,12 @@ export const guide: TopicGuide = {
         '<text x="63" y="74">H</text><text x="497" y="74">He</text>' +
         '<text x="63" y="110">Li</text><text x="105" y="110">Be</text><text x="296" y="110">B</text><text x="336" y="110">C</text><text x="376" y="110">N</text><text x="416" y="110">O</text><text x="456" y="110">F</text><text x="497" y="110">Ne</text>' +
         '<text x="63" y="146">Na</text><text x="105" y="146">Mg</text><text x="296" y="146">Al</text><text x="336" y="146">Si</text><text x="376" y="146">P</text><text x="416" y="146">S</text><text x="456" y="146">Cl</text><text x="497" y="146">Ar</text>' +
-        '<text x="63" y="182">K</text><text x="105" y="182">Ca</text><text x="201" y="164" fill="var(--ink-2)">Transition Metals</text><text x="296" y="182" fill="var(--bad)">Ga?</text><text x="336" y="182">Ge</text><text x="376" y="182">As</text><text x="416" y="182">Se</text><text x="456" y="182">Br</text><text x="497" y="182">Kr</text>' +
+        '<text x="63" y="182">K</text><text x="105" y="182">Ca</text><text x="201" y="182" fill="var(--ink-2)">Transition Metals</text><text x="296" y="182" fill="var(--bad)">Ga?</text><text x="336" y="182" fill="var(--bad)">Ge?</text><text x="376" y="182">As</text><text x="416" y="182">Se</text><text x="456" y="182">Br</text><text x="497" y="182">Kr</text>' +
         '</g>' +
         '<g font-size="10" font-weight="600">' +
         '<text x="155" y="218" text-anchor="middle" fill="var(--ink)">← METALS (lose e⁻, basic oxides)</text>' +
         '<text x="418" y="218" text-anchor="middle" fill="var(--good)">NON-METALS (gain/share e⁻, acidic oxides) →</text>' +
-        '<text x="296" y="236" text-anchor="middle" fill="var(--bad)">Dashed box = Mendeleev predicted gap (Gallium, 1875)</text>' +
+        '<text x="296" y="236" text-anchor="middle" fill="var(--bad)">Dashed boxes = gaps Mendeleev left (gallium found 1875, germanium 1886)</text>' +
         '</g>' +
         '</svg>',
       diagramCaption: "The bold stepped line divides metals (left/centre) from non-metals (top right); Mendeleev's predicted gaps (like gallium) confirmed his table's power.",
@@ -249,7 +249,7 @@ export const guide: TopicGuide = {
         {
           title: "Predicting Properties of an Undiscovered Element Like Mendeleev",
           problem:
-            "Mendeleev knew aluminium (just above his empty gap) had atomic mass 27 and density 2.7 g/cm³, while indium (just below the gap) had atomic mass 115 and density 7.3 g/cm³. Estimate the atomic mass of the missing element (gallium) using the midpoint of its two neighbours.",
+            "Aluminium (just above Mendeleev's empty gap) has atomic mass 27 and density 2.7 g/cm³, while indium (just below the gap) has atomic mass 115 and density 7.3 g/cm³. Estimate the atomic mass of the missing element (gallium) using the midpoint of its two neighbours.",
           steps: [
             "Take the mean of the atomic masses directly above (Al = 27) and below (In = 115).",
             "Midpoint = {{(27 + 115) / 2 = 142 / 2 = 71}}.",
@@ -278,7 +278,7 @@ export const guide: TopicGuide = {
               "What type of oxide (acidic or basic) is formed when a Group 1 or Group 2 metal burns in oxygen?",
             answer: {
               type: "text",
-              accept: ["basic", "basic oxide", "alkaline", "alkaline oxide"],
+              accept: ["basic","basic oxide","alkaline","alkaline oxide","base","alkali","basic alkaline","alkaline basic"],
               display: "basic",
             },
             solution: "Metals form basic oxides (soluble metal oxides dissolve in water to form alkaline solutions with pH > 7).",
@@ -295,7 +295,7 @@ export const guide: TopicGuide = {
       heading: "Group 1: The Alkali Metals",
       discovery: {
         problem:
-          "Drop a pea-sized cube of lithium into water and it fizzes gently across the surface. Drop the exact same size cube of potassium into water and it instantly melts, shoots sparks, and erupts in a lilac flame! Both atoms have just 1 electron in their outer shell — so why is potassium so much more reactive than lithium?",
+          "When a teacher drops a rice-grain-sized piece of lithium into water, it fizzes gently across the surface. A piece of potassium the same size instantly melts, shoots sparks, and erupts in a lilac flame! Both atoms have just 1 electron in their outer shell — so why is potassium so much more reactive than lithium?",
         idea:
           "Potassium has **4 electron shells** (`2,8,8,1`) compared to lithium's **2 shells** (`2,1`). Its single outer electron sits much further from the positively charged nucleus and is shielded by more inner shells, so the nucleus holds it far more weakly — letting potassium **lose** that electron much more easily!",
       },
@@ -365,7 +365,7 @@ export const guide: TopicGuide = {
         '<polygon points="472,234 462,229 462,239" fill="var(--bad)" />' +
         '<text x="280" y="246" font-size="10" font-weight="700" text-anchor="middle" fill="var(--bad)">More shells → greater distance &amp; shielding → outer e⁻ lost MORE easily → Reactivity ↑</text>' +
         '</svg>',
-      diagramCaption: "Going down Group 1, more occupied shells put the single outer electron further from the nucleus, weakening attraction so it is lost much more easily.",
+      diagramCaption: "Going down Group 1, more occupied shells put the single outer electron further from the nucleus, weakening attraction so it is lost much more easily. (Only the outer electron is drawn here; the inner shells are full.)",
       whyItWorks:
         "Electrostatic attraction between the positive nucleus and negative outer electron weakens sharply as distance grows, and inner electron shells also repel/shield the outer electron. Removing 1 electron from potassium takes significantly less energy than removing 1 electron from lithium.",
       keyPoints: [
@@ -386,7 +386,7 @@ export const guide: TopicGuide = {
         {
           title: "Balancing & Conservation of Mass in a Sodium + Water Reaction",
           problem:
-            "A student drops 2.3 g of sodium into 100.0 g of water in an open beaker on a digital balance. The balanced equation is `2Na + 2H₂O → 2NaOH + H₂`. After fizzing stops, the balance reads 102.2 g. Calculate the mass of hydrogen gas that escaped.",
+            "Suppose 2.3 g of sodium reacts with 100.0 g of water in an open beaker on a digital balance. (This is a calculation, not something to try: that much sodium could explode. Teachers use a piece the size of a grain of rice.) The balanced equation is `2Na + 2H₂O → 2NaOH + H₂`. After fizzing stops, the balance reads 102.2 g. Calculate the mass of hydrogen gas that escaped.",
           steps: [
             "Calculate the total starting mass of reactants: {{2.3 + 100.0 = 102.3}} g.",
             "By conservation of mass, total products must also weigh 102.3 g.",
@@ -414,7 +414,7 @@ export const guide: TopicGuide = {
               "What colour flame is seen when potassium reacts vigorously with cold water?",
             answer: {
               type: "text",
-              accept: ["lilac", "lilac flame", "purple", "light purple", "violet"],
+              accept: ["lilac","lilac flame","purple","light purple","violet","pale purple","lilac purple","purple lilac","lilac or purple","purple or lilac","purple flame","violet flame","pale lilac","light violet","pale violet","lilac coloured"],
               display: "lilac",
             },
             solution: "Potassium produces enough heat to ignite the hydrogen gas and excite potassium ions, burning with a characteristic **lilac** flame.",
@@ -454,10 +454,10 @@ export const guide: TopicGuide = {
         "### Group 0: The Noble Gases\n\n" +
         "**Helium (He)**, **neon (Ne)**, **argon (Ar)**, krypton (Kr), and xenon (Xe) are colourless, odourless, **monatomic** (single-atom) gases.\n\n" +
         "- **Why are they unreactive (inert)?** Every noble gas already has a **full outer shell of electrons** (`He: 2`, `Ne: 2,8`, `Ar: 2,8,8`), so their atoms are energetically stable and do not easily lose, gain, or share electrons.\n" +
-        "- **Trends down Group 0:** Boiling points and densities **INCREASE** down the group (He −269 °C → Ne −246 °C → Ar −186 °C → Kr −153 °C) because heavier atoms have stronger intermolecular attractions.\n" +
+        "- **Trends down Group 0:** Boiling points and densities **INCREASE** down the group (boiling points: He −269 °C → Ne −246 °C → Ar −186 °C → Kr −153 °C). The atoms get heavier, so the gas gets denser. The attractions between the atoms also get stronger, so more energy is needed to separate them and the boiling point is higher.\n" +
         "- **Everyday uses:** **Helium** in party balloons & airships (low density + non-flammable, unlike hydrogen!); **neon** in glowing signs; **argon** inside filament bulbs & arc welding (inert atmosphere stops hot metal reacting with oxygen).",
       diagram:
-        '<svg viewBox="0 0 560 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: Group 7 Halogens showing physical states from yellow gas F2 to grey solid I2, rising boiling points, and falling reactivity with displacement arrows. Right: Group 0 Noble Gases with full outer shells and rising boiling points">' +
+        '<svg viewBox="0 0 560 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: Group 7 Halogens showing physical states from yellow gas F2 to grey solid I2, rising boiling points, and an arrow showing reactivity increasing up the group. Right: Group 0 Noble Gases with full outer shells and rising boiling points">' +
         '<rect x="0" y="0" width="560" height="255" rx="12" fill="var(--surface)" />' +
         '<text x="155" y="22" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Group 7: Halogens (Diatomic X₂)</text>' +
         '<text x="435" y="22" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Group 0: Noble Gases</text>' +
@@ -476,10 +476,10 @@ export const guide: TopicGuide = {
         '</g>' +
         '<path d="M234 206 L234 48" stroke="var(--good)" stroke-width="2.2" />' +
         '<polygon points="234,40 229,50 239,50" fill="var(--good)" />' +
-        '<text x="225" y="128" font-size="9.5" font-weight="700" fill="var(--good)" transform="rotate(-90 225 128)" text-anchor="middle">Reactivity ↑</text>' +
+        '<text x="225" y="128" font-size="9.5" font-weight="700" fill="var(--good)" transform="rotate(-90 225 128)" text-anchor="middle">Reactivity increases</text>' +
         '<path d="M282 48 L282 206" stroke="var(--bad)" stroke-width="2.2" />' +
         '<polygon points="282,214 277,204 287,204" fill="var(--bad)" />' +
-        '<text x="294" y="128" font-size="9.5" font-weight="700" fill="var(--bad)" transform="rotate(90 294 128)" text-anchor="middle">Boiling point ↑</text>' +
+        '<text x="294" y="128" font-size="9.5" font-weight="700" fill="var(--bad)" transform="rotate(90 294 128)" text-anchor="middle">Boiling point increases</text>' +
         '<text x="155" y="236" font-size="10" font-weight="700" text-anchor="middle" fill="var(--brand)">Cl₂ displaces Br⁻ &amp; I⁻ · Br₂ displaces I⁻</text>' +
         '<g transform="translate(382,76)">' +
         '<circle cx="0" cy="0" r="11" fill="var(--info-soft)" stroke="var(--brand)" stroke-width="1.3" />' +
@@ -494,7 +494,7 @@ export const guide: TopicGuide = {
         '<text x="0" y="4" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--ink)">Ne</text>' +
         '<circle cx="0" cy="0" r="19" fill="none" stroke="var(--line)" stroke-width="1.2" />' +
         '<circle cx="0" cy="0" r="28" fill="none" stroke="var(--brand)" stroke-width="1.5" />' +
-        '<text x="38" y="-3" font-size="10.5" font-weight="700" fill="var(--ink)">Ne (2,8)</text>' +
+        '<text x="38" y="-3" font-size="10.5" font-weight="700" fill="var(--ink)">Ne (2,8)</text><g fill="var(--ink-2)"><circle cx="0" cy="-19" r="2.4" /><circle cx="0" cy="19" r="2.4" /></g><g fill="var(--brand)"><circle cx="10.7" cy="-25.9" r="2.6" /><circle cx="25.9" cy="-10.7" r="2.6" /><circle cx="25.9" cy="10.7" r="2.6" /><circle cx="10.7" cy="25.9" r="2.6" /><circle cx="-10.7" cy="25.9" r="2.6" /><circle cx="-25.9" cy="10.7" r="2.6" /><circle cx="-25.9" cy="-10.7" r="2.6" /><circle cx="-10.7" cy="-25.9" r="2.6" /></g>' +
         '<text x="38" y="11" font-size="9.5" fill="var(--ink-2)">b.p. −246 °C · glow signs</text>' +
         '</g>' +
         '<g transform="translate(382,200)">' +
@@ -503,7 +503,7 @@ export const guide: TopicGuide = {
         '<circle cx="0" cy="0" r="16" fill="none" stroke="var(--line)" stroke-width="1.1" />' +
         '<circle cx="0" cy="0" r="23" fill="none" stroke="var(--line)" stroke-width="1.1" />' +
         '<circle cx="0" cy="0" r="30" fill="none" stroke="var(--brand)" stroke-width="1.5" />' +
-        '<text x="38" y="-3" font-size="10.5" font-weight="700" fill="var(--ink)">Ar (2,8,8)</text>' +
+        '<text x="38" y="-3" font-size="10.5" font-weight="700" fill="var(--ink)">Ar (2,8,8)</text><g fill="var(--ink-2)"><circle cx="0" cy="-16" r="2" /><circle cx="0" cy="16" r="2" /><circle cx="8.8" cy="-21.2" r="2" /><circle cx="21.2" cy="-8.8" r="2" /><circle cx="21.2" cy="8.8" r="2" /><circle cx="8.8" cy="21.2" r="2" /><circle cx="-8.8" cy="21.2" r="2" /><circle cx="-21.2" cy="8.8" r="2" /><circle cx="-21.2" cy="-8.8" r="2" /><circle cx="-8.8" cy="-21.2" r="2" /></g><g fill="var(--brand)"><circle cx="11.5" cy="-27.7" r="2.4" /><circle cx="27.7" cy="-11.5" r="2.4" /><circle cx="27.7" cy="11.5" r="2.4" /><circle cx="11.5" cy="27.7" r="2.4" /><circle cx="-11.5" cy="27.7" r="2.4" /><circle cx="-27.7" cy="11.5" r="2.4" /><circle cx="-27.7" cy="-11.5" r="2.4" /><circle cx="-11.5" cy="-27.7" r="2.4" /></g>' +
         '<text x="38" y="11" font-size="9.5" fill="var(--ink-2)">b.p. −186 °C · inert bulbs</text>' +
         '</g>' +
         '<text x="435" y="246" font-size="9.8" font-weight="700" text-anchor="middle" fill="var(--good)">Full outer shell → Monatomic &amp; Inert</text>' +
@@ -521,7 +521,7 @@ export const guide: TopicGuide = {
       strategies: [
         "To predict physical state at temperature T: if **T < m.p. → solid**; if **m.p. < T < b.p. → liquid**; if **T > b.p. → gas**.",
         "Never forget the `₂` subscript when writing symbol equations for halogens (`Cl₂`, `Br₂`, `I₂`) — they are **diatomic** molecules, whereas noble gases (`He`, `Ne`, `Ar`) are **monatomic**!",
-        "Check displacement direction fast: **higher in Group 7 wins** (`Cl₂` beats `Br⁻` and `I⁻`; `Br₂` beats `I⁻` only; `I₂` beats neither).",
+        "Check displacement direction fast: **higher in Group 7 wins** (chlorine beats bromine and iodine; bromine beats only iodine; iodine beats neither).",
       ],
       thinkDeeper:
         "Astatine (At₂) sits directly beneath iodine in Group 7. Predict its physical state at room temperature (20 °C), its colour, and whether iodine solution could displace astatine from aqueous potassium astatide (KAt).",
@@ -563,7 +563,7 @@ export const guide: TopicGuide = {
               "Name the element displaced (produced) when aqueous bromine is added to colourless potassium iodide solution.",
             answer: {
               type: "text", exact: true,
-              accept: ["iodine", "i2"],
+              accept: ["iodine","i2","i₂","iodine (i2)","iodine (i₂)","aqueous iodine"],
               display: "iodine",
             },
             solution: "Bromine is more reactive than iodine, so Br₂ + 2KI → 2KBr + I₂ displaces **iodine** (turning the solution brown).",
@@ -578,7 +578,7 @@ export const guide: TopicGuide = {
       { front: "How do you calculate the number of neutrons in an atom?", back: "Neutrons = mass number − atomic number." },
       { front: "Define the term 'isotope'.", back: "Atoms of the same element with the same number of protons (atomic number) but different numbers of neutrons (mass number)." },
       { front: "What are the shell capacities for the first 20 elements (up to calcium)?", back: "2, 8, 8, 2 (filled from the innermost shell outwards)." },
-      { front: "How do electronic configurations link to Group and Period?", back: "Outer-shell electrons = Group number (except helium, 2, in Group 0); number of occupied shells = Period number." },
+      { front: "How do electronic configurations link to Group and Period?", back: "Outer-shell electrons = Group number for Groups 1 to 7 (a full outer shell, as in He, Ne and Ar, means Group 0); number of occupied shells = Period number." },
       { front: "Give two key things Mendeleev did that made his 1869 Periodic Table succeed.", back: "He left gaps for undiscovered elements (predicting properties of gallium & germanium) and swapped pairs (like Te & I) so similar chemical properties lined up in groups." },
       { front: "How is the modern Periodic Table ordered, and why?", back: "Strictly by increasing atomic (proton) number, which resolves mass-order anomalies caused by isotopes." },
       { front: "Compare metal oxides and non-metal oxides in water.", back: "Metals form basic/alkaline oxides (pH > 7 if soluble); non-metals form acidic oxides (pH < 7)." },
@@ -644,7 +644,7 @@ export const guide: TopicGuide = {
       },
       {
         topic: "Group 1 vs Group 7 Reactivity",
-        device: "Group 1: Bigger atom = Better Loser (Reactivity ↑); Group 7: Smaller atom = Stronger Grabber (Reactivity ↓)",
+        device: "Group 1: Bigger atom = Better Loser (reactivity ↑ down the group); Group 7: Smaller atom = Stronger Grabber (reactivity ↓ down the group)",
         explanation: "Connects atomic size directly to losing 1 electron (easier when larger) vs gaining 1 electron (easier when smaller).",
       },
       {
@@ -662,12 +662,12 @@ export const guide: TopicGuide = {
       {
         emoji: "🏊",
         title: "Halogens Keeping Water & Teeth Safe",
-        detail: "Fluoride ions (F⁻) strengthen tooth enamel against decay, trace chlorine (Cl₂) disinfects Singapore's tap water and swimming pools, and iodine solutions sterilise hospital wounds.",
+        detail: "Fluoride ions (F⁻) strengthen tooth enamel against decay, trace chlorine (Cl₂) disinfects Singapore's tap water and swimming pools, and iodine solutions are used as antiseptics on wounds.",
       },
       {
         emoji: "🎈",
         title: "Why Airships Switched from Hydrogen to Helium",
-        detail: "Hydrogen is even less dense than helium (about half its density), but it is explosively flammable. Helium has a full outer shell (Group 0), giving low density with total chemical inertness.",
+        detail: "Hydrogen is even less dense than helium (about half its density), but it is explosively flammable. Helium has a full outer shell (Group 0), so it does not burn, and it is still far less dense than air.",
       },
       {
         emoji: "💡",
@@ -684,12 +684,12 @@ export const guide: TopicGuide = {
     formulas: [
       { name: "Number of Protons", formula: "Protons = Atomic Number (Z)", note: "Defines the element; equals electrons in a neutral atom." },
       { name: "Number of Neutrons", formula: "Neutrons = Mass Number (A) − Atomic Number (Z)", note: "Isotopes differ ONLY in neutron number." },
-      { name: "Shell Capacity Rule (Z ≤ 20)", formula: "2, 8, 8, 2", note: "Occupied shells = Period; outer electrons = Group (except He in Group 0)." },
-      { name: "Relative Atomic Mass (2 isotopes)", formula: "{{A_r = ((%1 * m1) + (%2 * m2)) / 100}}", note: "Explains why chlorine has Aᵣ = 35.5." },
+      { name: "Shell Capacity Rule (Z ≤ 20)", formula: "2, 8, 8, 2", note: "Occupied shells = Period; outer electrons = Group (Groups 1 to 7). Full outer shell = Group 0." },
+      { name: "Relative Atomic Mass (2 isotopes)", formula: "{{A_r = ((\"%₁\" * \"mass₁\") + (\"%₂\" * \"mass₂\")) / 100}}", note: "Explains why chlorine has Aᵣ = 35.5." },
       { name: "Group 1 + Water (Word)", formula: "alkali metal + water → metal hydroxide + hydrogen", note: "Forms an alkaline solution (pH > 7)." },
       { name: "Sodium + Water (Symbol)", formula: "2Na + 2H₂O → 2NaOH + H₂", note: "Same balanced 2 : 2 : 2 : 1 ratio for Li and K." },
       { name: "Group 1 + Chlorine", formula: "2Na + Cl₂ → 2NaCl", note: "Produces a white ionic solid (metal chloride)." },
-      { name: "Halogen Displacement", formula: "Cl₂ + 2KBr → 2KCl + Br₂", note: "More reactive halogen displaces less reactive halide ion." },
+      { name: "Halogen Displacement", formula: "Cl₂ + 2KBr → 2KCl + Br₂", note: "A more reactive halogen displaces a less reactive halogen from its salt." },
       { name: "State at Temperature T", formula: "T < m.p. → solid · m.p. < T < b.p. → liquid · T > b.p. → gas", note: "Works for predicting halogen and noble gas states." },
       { name: "Group 0 Electron Stability", formula: "Full outer shell (He: 2; Ne: 2,8; Ar: 2,8,8)", note: "Causes monatomic, inert behaviour." },
     ],

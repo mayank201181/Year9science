@@ -178,7 +178,7 @@ export const drills: Drill[] = [
         const trueVal = clean(rng.int(12, 85) + rng.pick([0, 0.2, 0.4, 0.5, 0.8]), 1);
         const measured = clean(trueVal + zeroErr, 1);
         return {
-          prompt: `A ${kit.name} has a zero error of **+${zeroErr.toFixed(1)} ${kit.unit}** when unloaded. It displays **${measured.toFixed(1)} ${kit.unit}**. What is the true ${kit.qty} (in ${kit.unit})?`,
+          prompt: `A ${kit.name} has a zero error of **+${zeroErr.toFixed(1)} ${kit.unit}**. It reads **${measured.toFixed(1)} ${kit.unit}**. What is the true ${kit.qty} (in ${kit.unit})?`,
           answer: { type: "number", value: trueVal, display: `${trueVal} ${kit.unit}` },
           traps: [
             { spec: { type: "number", value: clean(measured + zeroErr, 1) }, feedback: "You added the positive zero error instead of subtracting it." },
@@ -195,9 +195,9 @@ export const drills: Drill[] = [
         if (rng.bool()) {
           // Negative or positive zero error
           const kits = [
-            { name: "top-pan balance", qty: "mass", unit: "g" },
-            { name: "alcohol thermometer", qty: "temperature", unit: "°C" },
-            { name: "measuring scale", qty: "length", unit: "cm" },
+            { name: "top-pan balance", qty: "mass", unit: "g", zero: "with nothing on the pan", use: "With an object on the pan" },
+            { name: "alcohol thermometer", qty: "temperature", unit: "°C", zero: "in pure melting ice, when it should read 0.0 °C", use: "In a beaker of water" },
+            { name: "measuring scale", qty: "length", unit: "cm", zero: "when it should read zero", use: "When measuring an object" },
           ] as const;
           const kit = rng.pick(kits);
           const sign = rng.bool(0.65) ? -1 : 1;
@@ -206,7 +206,7 @@ export const drills: Drill[] = [
           const measured = clean(trueVal + sign * mag, 1);
           const signStr = sign > 0 ? `+${mag.toFixed(1)}` : `−${mag.toFixed(1)}`;
           return {
-            prompt: `An uncalibrated ${kit.name} reads **${signStr} ${kit.unit}** at zero load. When measuring an object, it reads **${measured.toFixed(1)} ${kit.unit}**. Calculate the true ${kit.qty} (in ${kit.unit}).`,
+            prompt: `An uncalibrated ${kit.name} reads **${signStr} ${kit.unit}** ${kit.zero}. ${kit.use}, it reads **${measured.toFixed(1)} ${kit.unit}**. Calculate the true ${kit.qty} (in ${kit.unit}).`,
             answer: { type: "number", value: trueVal, display: `${trueVal} ${kit.unit}` },
             traps: [
               { spec: { type: "number", value: clean(measured + sign * mag, 1) }, feedback: sign < 0 ? "Watch the negative zero error: subtracting a negative ADDS its size!" : "Subtract a positive zero error rather than adding it." },
@@ -288,7 +288,7 @@ export const drills: Drill[] = [
         const acceptMap = {
           independent: ["independent", "independent variable", "iv"],
           dependent: ["dependent", "dependent variable", "dv"],
-          control: ["control", "control variable", "cv"],
+          control: ["control", "control variable", "cv", "controlled", "controlled variable"],
         };
         return {
           prompt: `In an experiment ${exp.context}, a student changes the **${exp.iv}**, measures the **${exp.dv}**, and keeps the **${exp.cv}** constant. Which type of variable is the **${targetFactor}**? (One word: independent, dependent, or control)`,
@@ -308,7 +308,7 @@ export const drills: Drill[] = [
             prompt: `A student investigates ${exp.context}, changing the **${exp.iv}** and measuring the **${exp.dv}**. Should they plot a **bar chart** or a **line graph**?`,
             answer: isBar
               ? { type: "text", accept: ["bar chart", "bar graph", "bar"], display: "bar chart" }
-              : { type: "text", accept: ["line graph", "scatter graph", "line", "scatter"], display: "line graph" },
+              : { type: "text", accept: ["line graph", "scatter graph", "line", "scatter", "line chart", "scatter plot"], display: "line graph" },
             traps: [
               isBar
                 ? { spec: { type: "text", accept: ["line graph", "scatter graph", "line"] }, feedback: `${exp.iv} is categoric (named groups), not continuous numbers — use a bar chart.` }
@@ -325,8 +325,8 @@ export const drills: Drill[] = [
         return {
           prompt: `When graphing results from ${exp.context} (changing **${exp.iv}**, measuring **${exp.dv}**), on which axis (**x-axis** or **y-axis**) should **${factor}** be plotted?`,
           answer: askX
-            ? { type: "text", accept: ["x-axis", "x", "x axis", "horizontal"], display: "x-axis" }
-            : { type: "text", accept: ["y-axis", "y", "y axis", "vertical"], display: "y-axis" },
+            ? { type: "text", accept: ["x-axis", "x", "x axis", "horizontal", "horizontal axis", "on the x-axis"], display: "x-axis" }
+            : { type: "text", accept: ["y-axis", "y", "y axis", "vertical", "vertical axis", "on the y-axis"], display: "y-axis" },
           hint: "Remember DRY MIX: Dependent on Y-axis, Independent on X-axis.",
           solution: [
             `${factor} is the **${askX ? "independent" : "dependent"}** variable, so it belongs on the **${askX ? "x-axis" : "y-axis"}**.`,
@@ -343,7 +343,7 @@ export const drills: Drill[] = [
         const b = clean(trueMass + offset, 1);
         const c = clean(trueMass + offset + 0.1, 1);
         return {
-          prompt: `A standard mass is **${trueMass}.0 g**. Three trials give **${a} g, ${b} g, ${c} g** because the balance was not zeroed. Is this a **systematic** or **random** error?`,
+          prompt: `A standard mass is **${trueMass}.0 g**. Three trials give **${a.toFixed(1)} g, ${b.toFixed(1)} g, ${c.toFixed(1)} g** because the balance was not zeroed. Is this a **systematic** or **random** error?`,
           answer: { type: "text", accept: ["systematic", "systematic error", "zero error"], display: "systematic" },
           hint: "Every trial shifted by the exact same amount in one direction.",
           solution: ["A consistent shift in one direction caused by an unzeroed balance is a **systematic** error."],
@@ -353,7 +353,7 @@ export const drills: Drill[] = [
         const t = rng.int(10, 40);
         const d = clean(rng.int(8, 22) * 0.1, 1);
         return {
-          prompt: `Hand-timed repeats of a **${t}.0 s** process vary unpredictably between **${clean(t - d, 1)} s** and **${clean(t + d, 1)} s** due to reaction time. Is this a **systematic** or **random** error?`,
+          prompt: `Hand-timed repeats of a **${t}.0 s** process vary unpredictably between **${(t - d).toFixed(1)} s** and **${(t + d).toFixed(1)} s** due to reaction time. Is this a **systematic** or **random** error?`,
           answer: { type: "text", accept: ["random", "random error"], display: "random" },
           hint: "Values fluctuate unpredictably both above and below the true value.",
           solution: ["Unpredictable scatter above and below the true value (like reaction time) is a **random** error."],
@@ -364,7 +364,7 @@ export const drills: Drill[] = [
         const val = clean(rng.int(15, 85) + 0.4, 1);
         return {
           prompt: `A class in Singapore and a partner lab in ${school} use different equipment to measure a constant and both obtain **${val}**. Are these results **repeatable** or **reproducible**?`,
-          answer: { type: "text", accept: ["reproducible"], display: "reproducible" },
+          answer: { type: "text", accept: ["reproducible", "reproducibility"], display: "reproducible" },
           hint: "Different people and different apparatus obtained the same finding.",
           solution: ["Independent confirmation by a different person or apparatus means the result is **reproducible**."],
         };
@@ -375,7 +375,7 @@ export const drills: Drill[] = [
         const val = clean(rng.int(12, 55) + 0.2, 1);
         return {
           prompt: `${student} runs the exact same method **${trials} times** with the same beaker and timer and gets values tightly clustered around **${val} s**. Are these results **repeatable** or **reproducible**?`,
-          answer: { type: "text", accept: ["repeatable"], display: "repeatable" },
+          answer: { type: "text", accept: ["repeatable", "repeatability"], display: "repeatable" },
           hint: "Same person + same equipment + same method.",
           solution: ["Similar results obtained by the **same person** using the **same equipment and method** are **repeatable**."],
         };
@@ -484,17 +484,17 @@ export const drills: Drill[] = [
       const inc = rng.bool();
       const delta = clean((init * pct) / 100, 2);
       const fin = clean(inc ? init + delta : init - delta, 2);
-      const item = rng.pick(["potato cylinder", "carrot strip", "gummy bear", "hydrated crystal"]);
+      const item = rng.pick(["potato cylinder", "carrot strip", "gummy bear", "cucumber slice"]);
       return {
-        prompt: `A ${item} starts at **${init.toFixed(1)} g** and finishes at **${fin} g**. Calculate the percentage ${inc ? "increase" : "decrease"} in mass (enter a positive percentage).`,
+        prompt: `A ${item} starts at **${init.toFixed(2)} g** and finishes at **${fin.toFixed(2)} g**. Calculate the percentage ${inc ? "increase" : "decrease"} in mass (enter a positive percentage).`,
         answer: { type: "number", value: pct, display: `${pct}%` },
         traps: [
-          { spec: { type: "number", value: delta }, feedback: `${delta} g is the mass change — divide by the initial mass (${init.toFixed(1)} g) and multiply by 100.` },
+          { spec: { type: "number", value: delta }, feedback: `${delta.toFixed(2)} g is the mass change — divide by the initial mass (${init.toFixed(2)} g) and multiply by 100.` },
         ],
         hint: "Percentage change = (|final − initial| ÷ initial) × 100%.",
         solution: [
-          `Mass change = |${fin} − ${init.toFixed(1)}| = ${delta} g.`,
-          `Percentage ${inc ? "increase" : "decrease"} = (${delta} ÷ ${init.toFixed(1)}) × 100% = **${pct}%**.`,
+          `Mass change = |${fin.toFixed(2)} − ${init.toFixed(2)}| = ${delta.toFixed(2)} g.`,
+          `Percentage ${inc ? "increase" : "decrease"} = (${delta.toFixed(2)} ÷ ${init.toFixed(2)}) × 100% = **${pct}%**.`,
         ],
       };
     },

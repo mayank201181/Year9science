@@ -38,7 +38,7 @@ export const mcqPapers: Paper[] = [
         options: ["CH₄", "C₃H₈", "C₃H₆", "C₄H₁₀"],
         answerIndex: 1,
         explanation:
-          "Propane has **3** carbon atoms (Monkeys Eat **Peeled** Bananas). Using the alkane general formula {{C_nH_{2n+2}}} with {{n = 3}} gives {{2(3) + 2 = 8}} hydrogens → **{{C_3H_8}}**. {{C_3H_6}} is propene (an alkene).",
+          "Propane has **3** carbon atoms (Monkeys Eat **Peeled** Bananas). Using the alkane general formula {{C_{n}H_{2n+2}}} with {{n = 3}} gives {{2(3) + 2 = 8}} hydrogens → **{{C_3H_8}}**. {{C_3H_6}} is propene (an alkene).",
         hints: [
           "Use 'Monkeys Eat Peeled Bananas' to find how many carbons are in propane.",
           "Substitute n = 3 into CₙH₂ₙ₊₂.",
@@ -134,7 +134,7 @@ export const mcqPapers: Paper[] = [
         options: ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙHₙ"],
         answerIndex: 1,
         explanation:
-          "Alkenes contain one {{C=C}} double bond, giving them 2 fewer hydrogens than the matching alkane: general formula **{{C_nH_{2n}}}** (such as ethene {{C_2H_4}} and propene {{C_3H_6}}).",
+          "Alkenes contain one {{C=C}} double bond, giving them 2 fewer hydrogens than the matching alkane: general formula **{{C_{n}H_{2n}}}** (such as ethene {{C_2H_4}} and propene {{C_3H_6}}).",
         hints: [
           "Check the formula of ethene (C₂H₄) and propene (C₃H₆).",
         ],
@@ -352,7 +352,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Alkenes such as ethene ({{C_2H_4}}) and propene ({{C_3H_6}}) are joined together in polymerisation to manufacture **plastics (polymers)** like poly(ethene) bags, pipes, and syringes. A common misconception is assuming cracking only makes transport fuels and forgetting its vital role supplying plastic monomers.",
+          "Alkenes such as ethene ({{C_2H_4}}) and propene ({{C_3H_6}}) are joined together in polymerisation to manufacture **plastics (polymers)** like poly(ethene) bags and pipes, and poly(propene) syringes. A common misconception is assuming cracking only makes transport fuels and forgetting its vital role supplying plastic monomers.",
         hints: [
           "Think about what 'poly(ethene)' is named after.",
           "Recall the second economic reason oil refineries perform cracking besides making petrol.",
@@ -593,7 +593,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Airborne soot particulates scatter and reflect incoming sunlight back to space (**global dimming**) and lodge deep inside human lungs, worsening **asthma and respiratory/cardiovascular disease**.",
+          "Airborne soot particulates absorb and scatter incoming sunlight, so less of it reaches the ground (**global dimming**), and they lodge deep inside human lungs, worsening **asthma and respiratory/cardiovascular disease**.",
         hints: [
           "Think about what dark particles floating in the atmosphere do to incoming sunlight.",
           "Think about what inhaling microscopic soot particles does to human lungs.",
@@ -654,7 +654,7 @@ export const mcqPapers: Paper[] = [
           "'Clear' simply means transparent (you can see through it). Orange bromine water is **already clear** before the test! The correct colour change is **orange to colourless**.",
         hints: [
           "Think about the exact difference in science between 'clear' (transparent) and 'colourless' (no colour).",
-          "Can you see through a clean glass of orange squash?",
+          "Can you see through a glass of clear apple juice, even though it has a colour?",
         ],
       },
       {
@@ -793,7 +793,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Five carbon atoms uses the prefix **pent-**, and an alkane obeys {{C_nH_{2n+2}}}: {{2(5) + 2 = 12}} hydrogens → **pentane, {{C_5H_{12}}}**. A classic trap is picking pentene ({{C_5H_{10}}}), which is an unsaturated alkene obeying {{C_nH_{2n}}} rather than a saturated alkane.",
+          "Five carbon atoms uses the prefix **pent-**, and an alkane obeys {{C_{n}H_{2n+2}}}: {{2(5) + 2 = 12}} hydrogens → **pentane, {{C_5H_{12}}}**. A classic trap is picking pentene ({{C_5H_{10}}}), which is an unsaturated alkene obeying {{C_{n}H_{2n}}} rather than a saturated alkane.",
         hints: [
           "Remember the 5-carbon prefix (think of a 5-sided pentagon).",
           "Substitute n = 5 into the alkane formula CₙH₂ₙ₊₂, not CₙH₂ₙ.",
@@ -903,7 +903,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Only **alkenes** (general formula {{C_nH_{2n}}}) decolourise orange bromine water. Check each formula: {{C_3H_6}} (Gas 2: {{2 * 3 = 6}}) and {{C_4H_8}} (Gas 4: {{2 * 4 = 8}}) are alkenes; {{C_2H_6}} and {{C_4H_{10}}} follow {{C_nH_{2n+2}}} so they are saturated alkanes.",
+          "Only **alkenes** (general formula {{C_{n}H_{2n}}}) decolourise orange bromine water. Check each formula: {{C_3H_6}} (Gas 2: {{2 * 3 = 6}}) and {{C_4H_8}} (Gas 4: {{2 * 4 = 8}}) are alkenes; {{C_2H_6}} and {{C_4H_{10}}} follow {{C_{n}H_{2n+2}}} so they are saturated alkanes.",
         hints: [
           "Check each formula against CₙH₂ₙ (alkene) vs CₙH₂ₙ₊₂ (alkane).",
           "Only unsaturated alkenes react with orange bromine water.",
@@ -1066,7 +1066,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Check {{C_5H_{10}}} against the general formulas: {{2(5) = 10}}, so it matches **{{C_nH_{2n}}}** → **pentene**, an **unsaturated alkene** with a {{C=C}} double bond that turns orange bromine water **colourless**.",
+          "Check {{C_5H_{10}}} against the general formulas: {{2(5) = 10}}, so it matches **{{C_{n}H_{2n}}}** → **pentene**, an **unsaturated alkene** with a {{C=C}} double bond that turns orange bromine water **colourless**.",
         hints: [
           "Compare the ratio of H to C in C₅H₁₀: is H equal to 2n or 2n + 2?",
           "Now match alkene to saturated/unsaturated and the bromine water observation.",
@@ -1225,11 +1225,11 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "cracking-alkenes",
         question:
-          "An unsaturated **alkene** ({{C_nH_{2n}}}) has a relative molecular mass ({{M_r}}) of **70** (using {{A_r(C) = 12}}, {{A_r(H) = 1}}). What is its molecular formula?",
+          "An unsaturated **alkene** ({{C_{n}H_{2n}}}) has a relative molecular mass ({{M_r}}) of **70** (using {{A_r(C) = 12}}, {{A_r(H) = 1}}). What is its molecular formula?",
         options: ["C₄H₈", "C₅H₁₂", "C₅H₁₀", "C₆H₁₂"],
         answerIndex: 2,
         explanation:
-          "For an alkene {{C_nH_{2n}}}, {{M_r = 12n + 2n = 14n}}. Solving {{14n = 70}} gives {{n = 70 / 14 = 5}}, so the formula is **{{C_5H_{10}}}** (pentene). Check: {{5(12) + 10(1) = 60 + 10 = 70}} ✓. A frequent error is picking {{C_5H_{12}}} (pentane, an alkane whose {{M_r}} is 72, not 70) or {{C_6H_{12}}} ({{M_r = 84}}).",
+          "For an alkene {{C_{n}H_{2n}}}, {{M_r = 12n + 2n = 14n}}. Solving {{14n = 70}} gives {{n = 70 / 14 = 5}}, so the formula is **{{C_5H_{10}}}** (pentene). Check: {{5(12) + 10(1) = 60 + 10 = 70}} ✓. A frequent error is picking {{C_5H_{12}}} (pentane, an alkane whose {{M_r}} is 72, not 70) or {{C_6H_{12}}} ({{M_r = 84}}).",
         hints: [
           "Write an expression for Mr of an alkene CₙH₂ₙ in terms of n: 12n + 1(2n) = 14n.",
           "Solve 14n = 70 to find n, then check that your formula obeys CₙH₂ₙ.",
@@ -1300,7 +1300,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Alkenes obey {{C_nH_{2n}}} and start at {{n = 2}} because a {{C=C}} double bond requires at least two carbons: **ethene ({{C_2H_4}})**, **propene ({{C_3H_6}})**, and **butene ({{C_4H_8}})**. A classic trap is starting at {{CH_2}} ('methene'), which cannot exist, or listing alkanes ({{C_nH_{2n+2}}}) instead.",
+          "Alkenes obey {{C_{n}H_{2n}}} and start at {{n = 2}} because a {{C=C}} double bond requires at least two carbons: **ethene ({{C_2H_4}})**, **propene ({{C_3H_6}})**, and **butene ({{C_4H_8}})**. A classic trap is starting at {{CH_2}} ('methene'), which cannot exist, or listing alkanes ({{C_{n}H_{2n+2}}}) instead.",
         hints: [
           "Check the general formula CₙH₂ₙ and remember there is NO 1-carbon alkene.",
         ],
@@ -1486,7 +1486,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Bitumen contains huge hydrocarbon chains (**>35 carbons**) with extremely strong intermolecular forces and a boiling point **above 350 °C**, so it never vapourises in the furnace and drains off as thick liquid residue at the bottom. Students sometimes wrongly claim bitumen freezes at the bottom, forgetting the base is the *hottest* part of the tower.",
+          "Bitumen contains huge hydrocarbon chains (**>35 carbons**) with extremely strong intermolecular forces and a boiling point **above 350 °C**, so it never vaporises in the furnace and drains off as thick liquid residue at the bottom. Students sometimes wrongly claim bitumen freezes at the bottom, forgetting the base is the *hottest* part of the tower.",
         hints: [
           "Compare bitumen's boiling point above 350 °C with the furnace temperature.",
           "Remember the base of the column is very hot, not cold.",
@@ -1531,7 +1531,7 @@ export const mcqPapers: Paper[] = [
           "**Nitrogen oxides ({{NO_x}})** from hot car engines trigger **photochemical smog** (as well as acid rain and asthma), while airborne solid **carbon soot particulates** scatter sunlight to cause **global dimming**. Students often wrongly blame {{CO_2}} for smog or dimming, when {{CO_2}} is an invisible greenhouse gas.",
         hints: [
           "Recall which engine-exhaust gas triggers urban photochemical smog and breathing issues.",
-          "Recall which solid particle reflects incoming sunlight back into space.",
+          "Recall which solid particles in the air stop some sunlight from reaching the ground.",
         ],
       },
       {
@@ -1586,7 +1586,7 @@ export const mcqPapers: Paper[] = [
         options: ["C₆H₂₀", "C₇H₁₉", "C₈H₁₈", "C₉H₁₇"],
         answerIndex: 2,
         explanation:
-          "An alkane {{C_nH_{2n+2}}} has {{n + (2n + 2) = 3n + 2}} atoms in total. Setting {{3n + 2 = 26}} gives {{3n = 24}} → {{n = 8}}, so the formula is **{{C_8H_{18}}}** (octane: {{8 + 18 = 26}} atoms ✓). Watch the trap of picking any pair adding to 26 without checking that the formula actually obeys {{C_nH_{2n+2}}}!",
+          "An alkane {{C_{n}H_{2n+2}}} has {{n + (2n + 2) = 3n + 2}} atoms in total. Setting {{3n + 2 = 26}} gives {{3n = 24}} → {{n = 8}}, so the formula is **{{C_8H_{18}}}** (octane: {{8 + 18 = 26}} atoms ✓). Watch the trap of picking any pair adding to 26 without checking that the formula actually obeys {{C_{n}H_{2n+2}}}!",
         hints: [
           "Write an expression for TOTAL atoms in CₙH₂ₙ₊₂: n + (2n + 2) = 3n + 2.",
           "Solve 3n + 2 = 26 for n, then check H = 2n + 2.",
@@ -1708,7 +1708,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Which solid catalyst is commonly used during industrial **catalytic cracking** of vaporised long-chain alkanes?",
         options: [
-          "Hot aluminium oxide or zeolite porous pot",
+          "Hot aluminium oxide or zeolite",
           "Cold powdered limestone mixed with rainwater",
           "Liquid orange bromine dissolved in distilled water",
           "Solid sulfur blocks cooled inside an ice bath",
@@ -1797,7 +1797,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Rapidly decolourising orange bromine water proves **M** is an unsaturated **alkene** obeying {{C_nH_{2n}}}. With 4 carbon atoms (prefix **but-**), {{2(4) = 8}} hydrogens → **butene, {{C_4H_8}}**. A classic exam error is writing the alkane formula {{C_4H_{10}}} alongside the name 'butene' or picking saturated butane.",
+          "Rapidly decolourising orange bromine water proves **M** is an unsaturated **alkene** obeying {{C_{n}H_{2n}}}. With 4 carbon atoms (prefix **but-**), {{2(4) = 8}} hydrogens → **butene, {{C_4H_8}}**. A classic exam error is writing the alkane formula {{C_4H_{10}}} alongside the name 'butene' or picking saturated butane.",
         hints: [
           "Decolourising bromine water tells you whether M is an alkane (-ane) or an alkene (-ene).",
           "Substitute n = 4 into CₙH₂ₙ.",
@@ -1876,7 +1876,7 @@ export const mcqPapers: Paper[] = [
         options: ["C₅H₁₀", "C₆H₁₂", "C₇H₁₆", "C₇H₁₄"],
         answerIndex: 2,
         explanation:
-          "Because bromine water **stays orange**, the hydrocarbon must be a **saturated alkane** obeying {{C_nH_{2n+2}}}. Check each choice: **{{C_7H_{16}}}** (heptane) satisfies {{2(7) + 2 = 16}} ✓ (and is a liquid at room temp since {{n >= 5}}). {{C_5H_{10}}}, {{C_6H_{12}}}, and {{C_7H_{14}}} all satisfy {{C_nH_{2n}}} (alkenes) and would turn bromine water colourless!",
+          "Because bromine water **stays orange**, the hydrocarbon must be a **saturated alkane** obeying {{C_{n}H_{2n+2}}}. Check each choice: **{{C_7H_{16}}}** (heptane) satisfies {{2(7) + 2 = 16}} ✓ (and is a liquid at room temp since {{n >= 5}}). {{C_5H_{10}}}, {{C_6H_{12}}}, and {{C_7H_{14}}} all satisfy {{C_{n}H_{2n}}} (alkenes) and would turn bromine water colourless!",
         hints: [
           "If bromine water stays orange, is the sample an alkane (CₙH₂ₙ₊₂) or an alkene (CₙH₂ₙ)?",
           "Check each formula's H:C ratio against 2n + 2.",
@@ -1918,7 +1918,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "For {{n = 12}}, the alkane **dodecane** follows {{C_nH_{2n+2}}} → {{2(12) + 2 = 26}} H atoms ({{C_{12}H_{26}}}), whereas the alkene **dodecene** follows {{C_nH_{2n}}} → {{2(12) = 24}} H atoms ({{C_{12}H_{24}}}). A very common trap is reversing the two formulas and thinking alkenes have 2 more hydrogens than alkanes.",
+          "For {{n = 12}}, the alkane **dodecane** follows {{C_{n}H_{2n+2}}} → {{2(12) + 2 = 26}} H atoms ({{C_{12}H_{26}}}), whereas the alkene **dodecene** follows {{C_{n}H_{2n}}} → {{2(12) = 24}} H atoms ({{C_{12}H_{24}}}). A very common trap is reversing the two formulas and thinking alkenes have 2 more hydrogens than alkanes.",
         hints: [
           "Substitute n = 12 into CₙH₂ₙ₊₂ for dodecane and into CₙH₂ₙ for dodecene.",
           "Remember: an alkene ALWAYS has 2 fewer hydrogens than the matching alkane.",
@@ -1960,7 +1960,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Conserve atoms: remaining carbons = {{17 - 9 - 3 = 5}}; remaining hydrogens = {{36 - 20 - 6 = 10}} → **{{C_5H_{10}}}** (**pentene**, an alkene matching {{C_nH_{2n}}}). Check totals: C = {{9 + 3 + 5 = 17}} ✓; H = {{20 + 6 + 10 = 36}} ✓. A frequent error is subtracting only carbon atoms and guessing pentane ({{C_5H_{12}}}) without checking hydrogen conservation.",
+          "Conserve atoms: remaining carbons = {{17 - 9 - 3 = 5}}; remaining hydrogens = {{36 - 20 - 6 = 10}} → **{{C_5H_{10}}}** (**pentene**, an alkene matching {{C_{n}H_{2n}}}). Check totals: C = {{9 + 3 + 5 = 17}} ✓; H = {{20 + 6 + 10 = 36}} ✓. A frequent error is subtracting only carbon atoms and guessing pentane ({{C_5H_{12}}}) without checking hydrogen conservation.",
         hints: [
           "Add the C atoms in C₉H₂₀ and C₃H₆, then subtract from 17.",
           "Do the same for H atoms: subtract (20 + 6) from 36 to see whether X is an alkane or alkene.",
@@ -1993,7 +1993,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "hydrocarbons-alkanes",
         question:
-          "An unknown **alkane** ({{C_nH_{2n+2}}}) has a relative molecular mass ({{M_r}}) of **170** (using {{A_r(C) = 12}}, {{A_r(H) = 1}}). Which crude oil fraction does this alkane unambiguously belong to?",
+          "An unknown **alkane** ({{C_{n}H_{2n+2}}}) has a relative molecular mass ({{M_r}}) of **170** (using {{A_r(C) = 12}}, {{A_r(H) = 1}}). Which crude oil fraction does this alkane unambiguously belong to?",
         options: [
           "Kerosene (C₁₀–C₁₆)",
           "Refinery gases (C₁–C₄)",
@@ -2002,7 +2002,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "For an alkane {{C_nH_{2n+2}}}, {{M_r = 12n + (2n + 2) = 14n + 2}}. Solve {{14n + 2 = 170}} → {{14n = 168}} → {{n = 12}} (dodecane, {{C_{12}H_{26}}}; check: {{12(12) + 26 = 144 + 26 = 170}} ✓). Twelve carbons sits squarely inside **kerosene ({{C_{10}}}–{{C_{16}}})**. Dividing 170 by 12 alone (ignoring H atoms) traps students into guessing {{n = 14}} or higher!",
+          "For an alkane {{C_{n}H_{2n+2}}}, {{M_r = 12n + (2n + 2) = 14n + 2}}. Solve {{14n + 2 = 170}} → {{14n = 168}} → {{n = 12}} (dodecane, {{C_{12}H_{26}}}; check: {{12(12) + 26 = 144 + 26 = 170}} ✓). Twelve carbons sits squarely inside **kerosene ({{C_{10}}}–{{C_{16}}})**. Dividing 170 by 12 alone (ignoring H atoms) traps students into guessing {{n = 14}} or higher!",
         hints: [
           "Set up 14n + 2 = 170 to find the number of carbon atoms n.",
           "Match your calculated value of n to the chain-length ranges of the fractions.",
@@ -2044,7 +2044,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Count atoms on both sides: carbon balances ({{8 = 4 * 2}} ✓), but hydrogen does **NOT** balance — the left side has **18 H** while {{4C_2H_4}} has only **{{4 * 4 = 16}} H**, leaving 2 hydrogen atoms missing! That is why cracking an alkane ({{C_nH_{2n+2}}}) normally produces a shorter alkane alongside alkenes (or would have to release {{H_2}} gas). Students often check only carbon atoms and miss the hydrogen mismatch!",
+          "Count atoms on both sides: carbon balances ({{8 = 4 * 2}} ✓), but hydrogen does **NOT** balance — the left side has **18 H** while {{4C_2H_4}} has only **{{4 * 4 = 16}} H**, leaving 2 hydrogen atoms missing! That is why cracking an alkane ({{C_{n}H_{2n+2}}}) normally produces a shorter alkane alongside alkenes (or would have to release {{H_2}} gas). Students often check only carbon atoms and miss the hydrogen mismatch!",
         hints: [
           "Check total carbon atoms AND total hydrogen atoms on both sides of the arrow.",
           "Multiply 4 × 4 to count total H atoms in 4C₂H₄ and compare with 18.",
@@ -2177,7 +2177,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Test {{n = 9}} in {{C_nH_{2n+2}}}: {{2(9) + 2 = 18 + 2 = 20}} ✓ — matching **{{C_9H_{20}}}** (nonane), a **saturated alkane** with only single C–C bonds. Having an odd number of carbons never makes a molecule an alkene; students must always check the exact H-to-C formula rather than guessing from odd/even carbon counts.",
+          "Test {{n = 9}} in {{C_{n}H_{2n+2}}}: {{2(9) + 2 = 18 + 2 = 20}} ✓ — matching **{{C_9H_{20}}}** (nonane), a **saturated alkane** with only single C–C bonds. Having an odd number of carbons never makes a molecule an alkene; students must always check the exact H-to-C formula rather than guessing from odd/even carbon counts.",
         hints: [
           "Test n = 9 in both CₙH₂ₙ₊₂ (alkanes) and CₙH₂ₙ (alkenes).",
           "Does 20 equal 2(9) or 2(9) + 2?",
@@ -2282,7 +2282,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Both **{{C_3H_6}}** (propene: {{2 * 3 = 6}}) and **{{C_6H_{12}}}** (hexene: {{2 * 6 = 12}}) obey the alkene general formula **{{C_nH_{2n}}}**, so both are unsaturated alkenes. Every other pair includes at least one saturated alkane ({{C_3H_8}}, {{C_6H_{14}}}, {{C_2H_6}}, or {{CH_4}}) obeying {{C_nH_{2n+2}}}.",
+          "Both **{{C_3H_6}}** (propene: {{2 * 3 = 6}}) and **{{C_6H_{12}}}** (hexene: {{2 * 6 = 12}}) obey the alkene general formula **{{C_{n}H_{2n}}}**, so both are unsaturated alkenes. Every other pair includes at least one saturated alkane ({{C_3H_8}}, {{C_6H_{14}}}, {{C_2H_6}}, or {{CH_4}}) obeying {{C_{n}H_{2n+2}}}.",
         hints: [
           "Check BOTH formulas in every pair against the alkene rule H = 2n.",
           "Eliminate any pair that contains an alkane (where H = 2n + 2).",
@@ -2382,7 +2382,7 @@ export const mcqPapers: Paper[] = [
         options: ["C₈H₁₈", "C₁₂H₂₆", "C₁₂H₂₄", "C₁₀H₂₂"],
         answerIndex: 1,
         explanation:
-          "Because cracking conserves every carbon and hydrogen atom, add up all product atoms: total C = {{6 + 3(2) = 6 + 6 = 12}}; total H = {{14 + 3(4) = 14 + 12 = 26}} → **{{C_{12}H_{26}}}** (dodecane, matching {{C_nH_{2n+2}}} ✓). Two tempting traps are forgetting to multiply ethene by 3 (giving {{C_8H_{18}}}) or writing the alkene formula {{C_{12}H_{24}}}.",
+          "Because cracking conserves every carbon and hydrogen atom, add up all product atoms: total C = {{6 + 3(2) = 6 + 6 = 12}}; total H = {{14 + 3(4) = 14 + 12 = 26}} → **{{C_{12}H_{26}}}** (dodecane, matching {{C_{n}H_{2n+2}}} ✓). Two tempting traps are forgetting to multiply ethene by 3 (giving {{C_8H_{18}}}) or writing the alkene formula {{C_{12}H_{24}}}.",
         hints: [
           "Atoms are conserved in cracking, so sum ALL carbon atoms and ALL hydrogen atoms on the product side.",
           "Remember to multiply both subscripts of C₂H₄ by 3 before adding to C₆H₁₄.",
@@ -2396,14 +2396,14 @@ export const mcqPapers: Paper[] = [
         question:
           "During continuous refinery operation, a fault drops the **furnace** temperature from **380 °C** down to **210 °C**. What is the immediate effect inside the fractionating column?",
         options: [
-          "Diesel oil and heavy fuel oil fail to vapourise and drain out mixed with bitumen",
+          "Diesel oil and heavy fuel oil fail to vaporise and drain out mixed with bitumen",
           "Refinery gases and petrol freeze solid inside the furnace pipes",
           "Bitumen evaporates faster and shoots straight out of the top gas pipe",
           "All six fractions still separate identically because furnace heat does not matter",
         ],
         answerIndex: 0,
         explanation:
-          "Diesel oil at 250–300 °C and heavy fuel oil at 300–350 °C have boiling points well above 210 °C, so at 210 °C they **never evaporate** in the furnace and remain trapped as liquid mixed with bitumen at the base, while lower-boiling refinery gases, petrol, and light kerosene still vapourise and rise. A common misconception is assuming the trays themselves boil the crude oil rather than the furnace.",
+          "Diesel oil at 250–300 °C and heavy fuel oil at 300–350 °C have boiling points well above 210 °C, so at 210 °C they **never evaporate** in the furnace and remain trapped as liquid mixed with bitumen at the base, while lower-boiling refinery gases, petrol, and light kerosene still vaporise and rise. A common misconception is assuming the trays themselves boil the crude oil rather than the furnace.",
         hints: [
           "Compare 210 °C against the boiling-point zones of all six fractions.",
           "Which fractions require temperatures ABOVE 210 °C just to turn into vapour?",

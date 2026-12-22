@@ -3,11 +3,11 @@ import type { TopicExtras } from "../types.ts";
 export const extras: TopicExtras = {
   hook: "In 1999, NASA lost a $125 million Mars spacecraft because one engineering team used metric newtons while another used imperial pounds — proving that scientific units and checking data can literally make or break a mission.",
   didYouKnow: [
-    "Alexander Fleming discovered penicillin in 1928 because he refused to throw away an 'anomalous' Petri dish contaminated by a mould ring that killed nearby bacteria!",
-    "The SI kilogram was originally a platinum-iridium cylinder locked under three glass bell jars in Paris — until 2019, when scientists redefined it using Planck's constant so its true value could never drift by a microgram.",
-    "At CERN's Large Hadron Collider, physicists refuse to announce a new particle discovery until the probability of a random error drops below 1 in 3.5 million ('five sigma').",
-    "Every Year 9 science practical you do uses the exact same peer-review logic professional journals demand: a clear method so another team across the world can test reproducibility.",
-    "Digital displays showing five decimal places do NOT guarantee high accuracy — an uncalibrated digital balance reading 52.438 g for a 50.000 g mass has high resolution, high precision, and terrible accuracy!",
+    "Alexander Fleming discovered penicillin in 1928 because he looked closely at an 'anomalous' Petri dish instead of just throwing it away: around a patch of mould was a clear ring where the bacteria had died!",
+    "The SI kilogram was originally a platinum-iridium cylinder locked under three glass bell jars near Paris — until 2019, when scientists redefined it using Planck's constant so its true value could never drift by a microgram.",
+    "At CERN's Large Hadron Collider, physicists don't announce a new particle until the chance of random fluctuations alone giving a signal that strong is below about 1 in 3.5 million ('five sigma').",
+    "Every Year 9 practical write-up follows the same rule as a paper in a scientific journal: a method clear enough for another team across the world to repeat it and check that the results are reproducible.",
+    "Lots of decimal places do NOT guarantee high accuracy — an uncalibrated digital balance reading 52.438 g for a 50.000 g mass has high resolution but terrible accuracy (and one reading on its own tells you nothing about precision)!",
   ],
   activities: [
     {
@@ -21,7 +21,7 @@ export const extras: TopicExtras = {
         "Hold the ruler vertically so the 0 cm mark sits exactly between your partner's open thumb and forefinger.",
         "Drop the ruler without warning and record the centimetre mark where they catch it (to 1 decimal place, e.g. 14.5 cm).",
         "Take 5 repeat trials, deliberately creating 1 distraction trial (e.g. talking) to see how an anomaly looks in raw data.",
-        "Circle the anomaly, exclude it, calculate the concordant mean and ± uncertainty (half the range), then swap roles and compare reproducibility.",
+        "Circle the anomaly, exclude it, calculate the concordant mean and ± uncertainty (half the range), then swap roles and compare your two reaction times. (To test reproducibility, get someone else to drop the ruler for the same catcher.)",
       ],
       maths: "Converting catch distance d (in m) to reaction time uses t = √(2d ÷ 9.8). A 15 cm drop equals roughly 0.17 s — showing why hand-timing short falls creates huge random percentage error!",
     },
@@ -30,7 +30,7 @@ export const extras: TopicExtras = {
       emoji: "🚁",
       materials: [
         "A4 scrap paper, scissors, ruler, 3 paperclips",
-        "Phone stopwatch and a safe 2.0 m drop mark",
+        "Phone stopwatch and a 2.0 m drop mark you can reach with both feet on the floor (use a lower one if you can't: never climb on furniture)",
       ],
       steps: [
         "Cut a standard paper spinner (two rotor blades folded opposite ways, paperclip weighted at the base).",
@@ -142,6 +142,6 @@ export const extras: TopicExtras = {
   ],
   history: {
     title: "The $125 Million Unit Mistake: Mars Climate Orbiter (1999)",
-    story: "In September 1999, NASA's Mars Climate Orbiter reached Mars after a 9-month voyage — and burned up in the Martian atmosphere instead of entering orbit. The investigation uncovered a classic systematic unit error: spacecraft software written by Lockheed Martin output thruster impulse in imperial pound-force seconds, while NASA's navigation software assumed SI newton-seconds (a factor of 4.45 difference!). Every single course-correction calculation was systematically shifted in one direction, sending the probe 100 km too low. Today, strict unit labelling in headers and independent verification checks are mandatory on every mission — and in every Tanglin lab notebook.",
+    story: "In September 1999, NASA's Mars Climate Orbiter reached Mars after a 9-month voyage — and burned up in the Martian atmosphere instead of entering orbit. The investigation uncovered a classic systematic unit error: ground software written by Lockheed Martin gave thruster impulse in imperial pound-force seconds, while NASA's navigation software assumed SI newton-seconds (a factor of 4.45 difference!). NASA's calculations therefore underestimated the effect of every small thruster firing by the same factor, and the errors added up: the probe came within about 57 km of Mars instead of the planned 226 km. Today, strict unit labelling in headers and independent verification checks are mandatory on every mission — and in every Tanglin lab notebook.",
   },
 };

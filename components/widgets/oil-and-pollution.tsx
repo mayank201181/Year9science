@@ -47,7 +47,7 @@ const FRACTION_BANDS: FractionBand[] = [
     id: "petrol",
     name: "Petrol",
     cMin: 5,
-    cMax: 10,
+    cMax: 9,
     tempLabel: "40–110 °C",
     use: "Cars & motorbikes",
     y: 62,
@@ -56,8 +56,8 @@ const FRACTION_BANDS: FractionBand[] = [
   {
     id: "kerosene",
     name: "Kerosene",
-    cMin: 11,
-    cMax: 15,
+    cMin: 10,
+    cMax: 13,
     tempLabel: "150–250 °C",
     use: "Aviation jet fuel",
     y: 98,
@@ -66,7 +66,7 @@ const FRACTION_BANDS: FractionBand[] = [
   {
     id: "diesel",
     name: "Diesel oil",
-    cMin: 16,
+    cMin: 14,
     cMax: 20,
     tempLabel: "250–300 °C",
     use: "Lorries, buses & trains",
@@ -77,7 +77,7 @@ const FRACTION_BANDS: FractionBand[] = [
     id: "fuel-oil",
     name: "Heavy fuel oil",
     cMin: 21,
-    cMax: 34,
+    cMax: 35,
     tempLabel: "300–350 °C",
     use: "Cargo ships & power plants",
     y: 170,
@@ -86,7 +86,7 @@ const FRACTION_BANDS: FractionBand[] = [
   {
     id: "bitumen",
     name: "Bitumen",
-    cMin: 35,
+    cMin: 36,
     cMax: 40,
     tempLabel: "> 350 °C (residue)",
     use: "Road surfacing & roofs",
@@ -95,17 +95,16 @@ const FRACTION_BANDS: FractionBand[] = [
   },
 ];
 
+// Boiling points of the straight-chain alkanes C1 to C40 at normal pressure (°C)
+const ALKANE_BP = [
+  -162, -89, -42, -0.5, 36, 69, 98, 126, 151, 174,
+  196, 216, 235, 254, 271, 287, 302, 316, 330, 343,
+  356, 369, 380, 391, 402, 412, 422, 431, 440, 449,
+  458, 466, 474, 481, 489, 496, 503, 509, 516, 522,
+];
+
 function approxBoilingPoint(n: number): number {
-  // Smooth realistic normal-alkane b.p. curve from CH4 (-162 °C) to C40 (~525 °C)
-  if (n === 1) return -162;
-  if (n === 2) return -89;
-  if (n === 3) return -42;
-  if (n === 4) return 0;
-  if (n === 5) return 36;
-  if (n === 6) return 69;
-  if (n === 7) return 98;
-  if (n === 8) return 126;
-  return Math.round(126 + (n - 8) * 12.2);
+  return ALKANE_BP[n - 1];
 }
 
 function FractionatingColumnExplorer() {
@@ -134,9 +133,11 @@ function FractionatingColumnExplorer() {
           <strong>Why it condenses here:</strong> {formula} has{" "}
           {n <= 4
             ? "very weak intermolecular forces, so its boiling point is below 25 °C and it exits the top as a gas."
-            : n >= 35
+            : n > 35
               ? "extremely strong intermolecular forces between giant chains, so it stays a sticky liquid residue at the 350 °C base."
-              : `boiling point ≈ ${bp} °C. Rising vapour cools until it hits the ${active.name.toLowerCase()} zone (${active.tempLabel}), where it condenses back into liquid.`}
+              : n > 20
+                ? `a very high boiling point (about ${bp} °C on its own). Carried up by the lighter vapours, it is one of the first to condense, low down in the ${active.name.toLowerCase()} zone (${active.tempLabel}).`
+                : `a boiling point of about ${bp} °C. Its vapour rises until the column is cooler than that, then condenses back into liquid: it is collected in the ${active.name.toLowerCase()} fraction (${active.tempLabel}).`}
         </span>
       }
     >
@@ -524,7 +525,7 @@ function CrackingAndBromineLab() {
             <text x="246" y="189" textAnchor="middle" fontSize="9" fill="var(--ink-2)">
               {isDecolourised
                 ? "Unsaturated C=C bond reacts with bromine (decolourised)"
-                : "Saturated single C–C bonds cannot react with bromine"}
+                : "No C=C bond, so it does not react with bromine water"}
             </text>
           </svg>
         </div>

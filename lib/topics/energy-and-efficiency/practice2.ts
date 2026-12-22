@@ -584,19 +584,19 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Foam traps air in tiny pockets so it cannot circulate, which stops (or greatly reduces) convection across the cavity",
-            keywords: ["tiny","pockets","preventing convection"],
+            keywords: ["tiny","pocket","bubble","traps air","traps the air","trapping air","foam stops air","foam stops the air","foam stops convection","foam prevents air","foam prevents convection","foam reduces convection","circulate","stops the air moving","stops air moving","air cannot move","air can't move","can't move around","preventing convection"],
           },
           {
             point: "Trapped air and foam are poor conductors, so conduction across the cavity is reduced",
-            keywords: ["poor conductor","poor conductors"],
+            keywords: ["poor conductor","bad conductor","insulator","foam does not conduct","foam doesn't conduct","foam reduces conduction","conduction through the foam"],
           },
           {
             point: "Double glazing: the sealed layer of dry air or argon conducts very poorly (gas particles are far apart), so conduction is reduced",
-            keywords: ["far apart","conduction across the window"],
+            keywords: ["far apart","spread out","argon","layer of air","layer of gas","layer of dry air","air between","gas between","between the panes","gas is a poor","conduction across the window"],
           },
           {
             point: "Double glazing: the narrow, sealed gap restricts convection between the panes",
-            keywords: ["narrow","restricts convection"],
+            keywords: ["narrow","thin gap","small gap","gap is thin","gap is small","gap is so small","gap is too","too small for","restricts convection"],
           },
         ],
         commonError:
@@ -624,15 +624,15 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Advantage over coal: no CO₂ released while generating, so it does not add to global warming (accept: no acid rain from SO₂; huge, reliable output from very little fuel)",
-            keywords: ["reliable", "baseload", "global warming"],
+            keywords: ["co2","carbon dioxide","greenhouse","global warming","climate change","acid rain","reliable","baseload","less fuel","little fuel"],
           },
           {
-            point: "Limitation 1: generates hazardous radioactive waste",
-            keywords: ["radioactive waste"],
+            point: "One major limitation, e.g. it produces hazardous radioactive waste",
+            keywords: ["waste","accident","meltdown","radiation leak","leak radiation","radiation could leak","chernobyl","fukushima"],
           },
           {
-            point: "Limitation 2: high decommissioning (and construction) costs",
-            keywords: ["decommissioning", "high"],
+            point: "A second, different limitation, e.g. high decommissioning (and construction) costs, or the risk of a serious accident",
+            keywords: ["decommission","expensive","costs a lot","high cost","accident","meltdown","radiation leak","leak radiation","radiation could leak","chernobyl","fukushima"],
           },
         ],
         commonError:
@@ -656,19 +656,19 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Floating solar exploits abundant sunlight without using scarce land (and water cools panels)",
-            keywords: ["sunlight", "cooler", "scarce"],
+            keywords: ["sunlight","sunshine","sunny","cooler","scarce","take up","taking up","use up","using up","any land","no land is","needs no land","uses no land","using land","saves land","save land"],
           },
           {
             point: "Imported low-carbon electricity gets round the land shortage and/or the intermittency of solar",
-            keywords: ["neighbouring", "intermittency", "hydroelectric"],
+            keywords: ["neighbour","intermitten","hydroelectric","hydropower","at night","cloudy","other countries","lack of land","need land","more land","more space"],
           },
           {
             point: "Geothermal is not practical yet: no volcanic activity, so there are no hot rocks close to the surface (accept: deep heat is still being studied)",
-            keywords: ["volcanically", "hot underground"],
+            keywords: ["volcan","hot rock","near the surface","close to the surface","deep underground","too deep","still being studied"],
           },
           {
             point: "Large onshore wind fails due to lack of steady strong winds and/or open space",
-            keywords: ["steady strong winds", "open spaces"],
+            keywords: ["strong wind","steady wind","steady strong","weak wind","wind is weak","winds are weak","too weak","not windy","n't windy","enough wind","open space","lots of space","enough space","space for wind","room for wind","land for wind","land for a wind","land for large wind"],
           },
         ],
         commonError:

@@ -55,16 +55,16 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
   <text x="75" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="var(--brand)">1. Warm &amp; Excess</text>
   <!-- Beaker -->
   <path d="M44 96 L44 156 Q44 162 50 162 L100 162 Q106 162 106 156 L106 96" fill="none" stroke="var(--ink)" stroke-width="2"/>
-  <rect x="46" y="122" width="58" height="38" rx="3" fill="var(--info-soft)" stroke="none"/>
+  <rect x="46" y="122" width="58" height="38" rx="3" fill="#7dd3fc" stroke="none"/>
   <!-- Excess CuO dots -->
-  <circle cx="58" cy="156" r="3" fill="var(--ink)"/>
-  <circle cx="67" cy="157" r="3" fill="var(--ink)"/>
-  <circle cx="77" cy="156" r="3" fill="var(--ink)"/>
-  <circle cx="87" cy="157" r="3" fill="var(--ink)"/>
+  <circle cx="58" cy="156" r="3" fill="#1f2937" stroke="#94a3b8" stroke-width="0.8"/>
+  <circle cx="67" cy="157" r="3" fill="#1f2937" stroke="#94a3b8" stroke-width="0.8"/>
+  <circle cx="77" cy="156" r="3" fill="#1f2937" stroke="#94a3b8" stroke-width="0.8"/>
+  <circle cx="87" cy="157" r="3" fill="#1f2937" stroke="#94a3b8" stroke-width="0.8"/>
   <!-- Spatula pouring -->
   <line x1="88" y1="68" x2="72" y2="92" stroke="var(--ink-2)" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="72" cy="100" r="2" fill="var(--ink)"/>
-  <circle cx="75" cy="108" r="2" fill="var(--ink)"/>
+  <circle cx="72" cy="100" r="2" fill="#1f2937" stroke="#94a3b8" stroke-width="0.8"/>
+  <circle cx="75" cy="108" r="2" fill="#1f2937" stroke="#94a3b8" stroke-width="0.8"/>
   <!-- Gentle heat wave -->
   <path d="M58 174 Q64 168 70 174 T82 174 T94 174" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
   <text x="75" y="194" text-anchor="middle" font-size="10" fill="var(--ink)">Warm acid + excess</text>
@@ -81,12 +81,12 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
   <!-- Funnel -->
   <polygon points="191,74 243,74 221,108 221,126 213,126 213,108" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.8"/>
   <!-- Residue in funnel -->
-  <path d="M207 95 L227 95 L217 107 Z" fill="var(--ink)"/>
+  <path d="M207 95 L227 95 L217 107 Z" fill="#1f2937" stroke="#94a3b8" stroke-width="0.8"/>
   <!-- Drip -->
   <circle cx="217" cy="133" r="2.2" fill="var(--info)"/>
   <!-- Conical flask -->
   <path d="M209 124 L209 138 L191 168 Q189 172 194 172 L240 172 Q245 172 243 168 L225 138 L225 124" fill="none" stroke="var(--ink)" stroke-width="2"/>
-  <path d="M196 158 L238 158 L242 170 L192 170 Z" fill="var(--info-soft)"/>
+  <path d="M196 158 L238 158 L242 170 L192 170 Z" fill="#7dd3fc"/>
   <text x="217" y="194" text-anchor="middle" font-size="10" fill="var(--ink)">Residue: excess CuO</text>
   <text x="217" y="207" text-anchor="middle" font-size="10" fill="var(--ink)">Filtrate: pure blue</text>
   <text x="217" y="220" text-anchor="middle" font-size="10" fill="var(--ink-2)">salt solution</text>
@@ -103,10 +103,10 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
   <path d="M359 94 Q363 86 359 78" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
   <path d="M376 96 Q380 88 376 80" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>
   <!-- Evaporating dish -->
-  <path d="M327 104 Q327 128 359 128 Q391 128 391 104 Z" fill="var(--info-soft)" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M327 104 Q327 128 359 128 Q391 128 391 104 Z" fill="#7dd3fc" stroke="var(--ink)" stroke-width="2"/>
   <!-- Water bath beaker -->
   <path d="M332 128 L332 162 L386 162 L386 128" fill="none" stroke="var(--ink)" stroke-width="1.8"/>
-  <rect x="334" y="142" width="50" height="18" fill="var(--brand-soft)"/>
+  <rect x="334" y="142" width="50" height="18" fill="var(--info-soft)"/>
   <path d="M342 173 Q348 168 354 173 T366 173 T378 173" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
   <text x="359" y="194" text-anchor="middle" font-size="10" fill="var(--ink)">Heat over water bath</text>
   <text x="359" y="207" text-anchor="middle" font-size="10" fill="var(--ink)">to crystallisation</text>
@@ -124,7 +124,7 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
   <!-- Diamond crystals -->
   <polygon points="476,126 483,118 490,126 483,134" fill="var(--info)" stroke="var(--ink)" stroke-width="1.2"/>
   <polygon points="494,122 503,112 512,122 503,132" fill="var(--info)" stroke="var(--ink)" stroke-width="1.2"/>
-  <polygon points="484,135 492,128 500,135 492,142" fill="var(--brand)" stroke="var(--ink)" stroke-width="1.2"/>
+  <polygon points="484,135 492,128 500,135 492,142" fill="var(--info)" stroke="var(--ink)" stroke-width="1.2"/>
   <text x="493" y="194" text-anchor="middle" font-size="10" fill="var(--ink)">Cool slowly so</text>
   <text x="493" y="207" text-anchor="middle" font-size="10" fill="var(--ink)">crystals grow; pat</text>
   <text x="493" y="220" text-anchor="middle" font-size="10" fill="var(--ink-2)">dry on filter paper</text>
@@ -132,7 +132,7 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
       diagramCaption:
         "The four stages of making a pure, dry soluble salt from an acid and an insoluble base: react with excess solid, filter, gently evaporate to crystallisation point, then cool and dry.",
       whyItWorks:
-        "Adding excess insoluble base solves a stoichiometric problem without needing exact weighing: any base left over does not dissolve in water, so filtration removes it completely. Gentle evaporation removes just enough water to saturate the hot solution; because salts are much less soluble in cold water than hot water, cooling forces pure salt ions to arrange neatly into crystals while keeping their water of crystallisation intact.",
+        "Adding excess insoluble base solves a stoichiometric problem without needing exact weighing: any base left over does not dissolve in water, so filtration removes it completely. Gentle evaporation removes just enough water to saturate the hot solution; because most salts are much less soluble in cold water than in hot water, cooling forces pure salt ions to arrange neatly into crystals while keeping their water of crystallisation intact.",
       keyPoints: [
         "Hydrochloric acid forms chlorides, sulfuric acid forms sulfates, and nitric acid forms nitrates.",
         "Acid + metal oxide/hydroxide → salt + water; Acid + metal carbonate → salt + water + CO₂; Acid + metal → salt + H₂.",
@@ -141,7 +141,7 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
       ],
       strategies: [
         "Name-building split: grab the metal from the base/carbonate/metal first, then convert the acid name (hydrochloric → chloride, sulfuric → sulfate, nitric → nitrate).",
-        "Check metal reactivity before choosing reactants: unreactive copper will NOT react with dilute acid, so always pick copper(II) oxide or copper(II) carbonate instead.",
+        "Check metal reactivity before choosing reactants: unreactive copper will NOT react with dilute hydrochloric or sulfuric acid, so always pick copper(II) oxide or copper(II) carbonate instead.",
         "Spot the 'why' for every practical step: warm = faster reaction; excess = use up all acid; filter = remove excess solid; cool slowly = grow large crystals.",
       ],
       thinkDeeper:
@@ -177,17 +177,17 @@ To prepare a soluble salt such as copper(II) sulfate from dilute sulfuric acid a
             "Jayden reacts dilute sulfuric acid with excess magnesium carbonate, filters the mixture, and then heats the clear, colourless filtrate fiercely on a roaring Bunsen flame until all the water boils away completely. Explain two problems with boiling the solution completely to dryness.",
           steps: [
             "Check what happens when a salt solution is heated fiercely to complete dryness: hydrated salt crystals lose their water of crystallisation and turn into a dull, anhydrous powder (and some salts thermally decompose).",
-            "Check the safety hazard: as the last liquid evaporates rapidly, hot concentrated salt spits out of the evaporating basin.",
+            "Check the safety hazard: as the last liquid evaporates rapidly, hot, concentrated salt solution spits out of the evaporating basin.",
             "State the correct technique: evaporate gently over a water bath until the crystallisation point, then turn off the heat and leave to cool slowly.",
           ],
           answer:
-            "1. Heating fiercely to dryness causes spitting (safety hazard) and produces fine anhydrous powder instead of hydrated crystals (or decomposes the salt). 2. Instead, evaporate gently to crystallisation point and cool slowly.",
+            "1. Hot, concentrated salt solution spits out of the basin as the last of the water boils away (safety hazard). 2. The crystals lose their water of crystallisation, leaving a dull anhydrous powder instead of hydrated crystals (and some salts decompose). Correct method: evaporate gently to the crystallisation point, then leave to cool slowly.",
           yourTurn: {
             question:
               "In the insoluble base method, what separation technique removes the unreacted excess solid from the salt solution?",
             answer: {
               type: "text",
-              accept: ["filtration", "filtering"],
+              accept: ["filtration","filtering","filter","by filtration"],
               display: "filtration",
             },
             solution:
@@ -239,7 +239,7 @@ Examples of everyday formulations:
   <line x1="56" y1="202" x2="322" y2="202" stroke="var(--ink)" stroke-width="1.8"/>
   <line x1="56" y1="202" x2="56" y2="48" stroke="var(--ink)" stroke-width="1.8"/>
   <text x="190" y="224" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--ink-2)">Time heated →</text>
-  <text x="34" y="130" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--ink-2)" transform="rotate(-90 34 130)">Temp (°C)</text>
+  <text x="26" y="130" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--ink-2)" transform="rotate(-90 26 130)">Temp (°C)</text>
 
   <!-- Fixed mp dashed reference -->
   <line x1="56" y1="112" x2="318" y2="112" stroke="var(--line)" stroke-width="1.2" stroke-dasharray="4 3"/>
@@ -259,24 +259,24 @@ Examples of everyday formulations:
   <text x="448" y="54" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink-2)">Measured Mixture by Mass</text>
 
   <!-- Stacked vertical/horizontal bars -->
-  <rect x="368" y="68" width="160" height="28" rx="6" fill="var(--brand)" opacity="0.9"/>
-  <text x="448" y="86" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Solvent (45%) — spreads</text>
+  <text x="368" y="72" font-size="10.5" font-weight="700" fill="var(--ink)">Solvent (45%) — spreads</text>
+  <rect x="368" y="77" width="160" height="12" rx="3" fill="var(--brand)" opacity="0.9"/>
 
-  <rect x="368" y="104" width="160" height="28" rx="6" fill="var(--info)" opacity="0.9"/>
-  <text x="448" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Binder (30%) — holds film</text>
+  <text x="368" y="107" font-size="10.5" font-weight="700" fill="var(--ink)">Binder (30%) — holds film</text>
+  <rect x="368" y="112" width="107" height="12" rx="3" fill="var(--info)" opacity="0.9"/>
 
-  <rect x="368" y="140" width="160" height="28" rx="6" fill="var(--bad)" opacity="0.9"/>
-  <text x="448" y="158" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Pigment (20%) — colour</text>
+  <text x="368" y="142" font-size="10.5" font-weight="700" fill="var(--ink)">Pigment (20%) — colour</text>
+  <rect x="368" y="147" width="71" height="12" rx="3" fill="var(--bad)" opacity="0.9"/>
 
-  <rect x="368" y="176" width="160" height="24" rx="6" fill="var(--accent)" opacity="0.95"/>
-  <text x="448" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#171a2f">Additives (5%) — anti-mould</text>
+  <text x="368" y="177" font-size="10.5" font-weight="700" fill="var(--ink)">Additives (5%) — anti-mould</text>
+  <rect x="368" y="182" width="18" height="12" rx="3" fill="var(--accent)" opacity="0.95"/>
 
   <text x="448" y="220" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">Exact ratios → reliable product</text>
 </svg>`,
       diagramCaption:
         "Left: A pure substance melts at a fixed sharp temperature (flat plateau), whereas impurities lower and broaden the melting range. Right: Paint is a formulation whose components each perform a specific role.",
       whyItWorks:
-        "In a pure solid, particles pack in a uniform, repeating crystal lattice where every bond breaks at the exact same thermal energy — creating a sharp melting point. Impurity particles disrupt that neat packing, weakening forces in some places so the solid begins melting earlier and over a spread of temperatures. When boiling, dissolved non-volatile impurity particles sit at the liquid surface and obstruct solvent molecules escaping into the gas phase, raising the boiling point.",
+        "In a pure solid, particles pack in a uniform, repeating crystal lattice, so the forces between the particles are all overcome at the same temperature — creating a sharp melting point. Impurity particles disrupt that neat packing, weakening forces in some places so the solid begins melting earlier and over a spread of temperatures. When boiling, dissolved non-volatile impurity particles sit at the liquid surface and obstruct solvent molecules escaping into the gas phase, raising the boiling point.",
       keyPoints: [
         "Scientifically, a pure substance is a single element or a single compound, not mixed with anything else.",
         "Pure substances have sharp, exact melting and boiling points (flat plateau on a heating curve).",
@@ -339,7 +339,7 @@ Examples of everyday formulations:
       discovery: {
         problem:
           "You accidentally spill ethanol (boiling point **78 °C**) into a beaker of water (boiling point **100 °C**). The two liquids mix completely into a single clear liquid, so filtration and a separating funnel are useless. How can you separate pure ethanol back out — and why is a simple distillation flask alone not quite sharp enough?",
-        idea: "Because ethanol and water have **different boiling points**, you use **fractional distillation**! Heating the mixture vapourises both liquids slightly, but passing the vapour up a tall glass-bead **fractionating column** lets the higher-boiling water vapour condense back into the flask while the lower-boiling ethanol vapour reaches the top at 78 °C and enters the cold condenser first.",
+        idea: "Because ethanol and water have **different boiling points**, you use **fractional distillation**! Heating the mixture vaporises both liquids slightly, but passing the vapour up a tall glass-bead **fractionating column** lets the higher-boiling water vapour condense back into the flask while the lower-boiling ethanol vapour reaches the top at 78 °C and enters the cold condenser first.",
       },
       body: `### 1. Simple Distillation vs Fractional Distillation
 - **Simple distillation** separates a **pure liquid solvent from a solution** (e.g. pure water from salty seawater or ink). The solution is heated until the solvent boils; vapour rises into a **Liebig condenser** cooled by circulating cold water (**cold water enters at the bottom and leaves at the top** so the jacket stays completely full and gives counter-current cooling), condenses back to liquid, and drips into the receiving flask as the **distillate**.
@@ -411,7 +411,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
   <text x="415" y="224" text-anchor="middle" font-size="9.5" fill="var(--info)">Solvent below baseline</text>
   <!-- Pencil baseline -->
   <line x1="358" y1="180" x2="472" y2="180" stroke="var(--ink-2)" stroke-width="1.4" stroke-dasharray="3 2"/>
-  <text x="352" y="183" text-anchor="end" font-size="9" fill="var(--ink-2)">Pencil</text>
+  <text x="478" y="194" font-size="9" fill="var(--ink-2)">Pencil baseline</text>
   <!-- Solvent front -->
   <line x1="358" y1="68" x2="472" y2="68" stroke="var(--info)" stroke-width="1.6" stroke-dasharray="4 3"/>
   <text x="478" y="71" font-size="9" font-weight="700" fill="var(--info)">Solvent front</text>
@@ -428,17 +428,18 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
   <text x="440" y="198" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">B</text>
 
   <!-- Measurement arrows -->
-  <line x1="340" y1="180" x2="340" y2="68" stroke="var(--info)" stroke-width="1.4"/>
-  <text x="336" y="126" text-anchor="end" font-size="9" font-weight="700" fill="var(--info)">d_sol</text>
+  <line x1="348" y1="180" x2="348" y2="68" stroke="var(--info)" stroke-width="1.4"/>
+  <text x="344" y="126" text-anchor="end" font-size="9" font-weight="700" fill="var(--info)">d_sol</text>
 
   <line x1="484" y1="180" x2="484" y2="116" stroke="var(--brand)" stroke-width="1.4"/>
   <text x="490" y="152" font-size="9" font-weight="700" fill="var(--brand)">d_spot</text>
-  <text x="512" y="176" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink)">Rf = d_spot/d_sol</text>
+  <text x="478" y="92" font-size="9.5" font-weight="700" fill="var(--ink)">Rf =</text>
+  <text x="478" y="104" font-size="9.5" font-weight="700" fill="var(--ink)">d_spot ÷ d_sol</text>
 </svg>`,
       diagramCaption:
         "Left: Simple distillation condenses vapour using a water-cooled Liebig condenser (water IN at the bottom). Right: Paper chromatography separates ink A (pure, 1 spot) and ink B (mixture, 2 spots) above a pencil baseline.",
       whyItWorks:
-        "Every substance in chromatography constantly partitions between sticking to the stationary phase and dissolving in the moving solvent. Because the balance between those two attractions is a fixed ratio at a given temperature, a dye moves at a constant fraction of the solvent's speed — so doubling the run time doubles both distances, leaving {{R_f}} unchanged!",
+        "Every substance in chromatography constantly partitions between sticking to the stationary phase and dissolving in the moving solvent. Because the balance between those two attractions is a fixed ratio at a given temperature, a dye moves at a constant fraction of the solvent's speed — so when the solvent front has travelled twice as far, the spot has too, leaving {{R_f}} unchanged!",
       keyPoints: [
         "Simple distillation recovers a solvent from a solution; fractional distillation separates miscible liquids with different boiling points (lowest boiling point distils first).",
         "In a Liebig condenser, cold water enters at the BOTTOM and leaves at the TOP to keep the cooling jacket full.",
@@ -491,7 +492,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
               display: "ethanol",
             },
             solution:
-              "**Ethanol** has the lower boiling point (78 °C < 100 °C), so it vapourises and reaches the top of the fractionating column first.",
+              "**Ethanol** has the lower boiling point (78 °C < 100 °C), so it vaporises and reaches the top of the fractionating column first.",
           },
         },
       ],
@@ -505,7 +506,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
       heading: "Chemical Tests for Common Gases",
       discovery: {
         problem:
-          "You react an unknown white powder with dilute hydrochloric acid and observe rapid fizzing. The escaping gas is completely colourless and odourless. Is it **hydrogen** (meaning the powder was a metal) or **carbon dioxide** (meaning the powder was a metal carbonate)? How can you tell in under ten seconds?",
+          "You react an unknown powder with dilute hydrochloric acid and observe rapid fizzing. The escaping gas is completely colourless and odourless. Is it **hydrogen** (meaning the powder was a metal) or **carbon dioxide** (meaning the powder was a metal carbonate)? How can you tell in under ten seconds?",
         idea: "Every common lab gas has a signature chemical test! Bubble the gas through clear **limewater**: if it turns **milky/cloudy**, it is **carbon dioxide** (confirming a carbonate). Hold a **lit splint** at the mouth of a collected tube: if you hear a sharp **squeaky pop**, it is **hydrogen** (confirming a reactive metal).",
       },
       body: `Because most common gases are colourless, chemists rely on four rapid, reliable chemical tests. Memorise **both** the exact **test method** AND the exact **positive result**!
@@ -557,12 +558,12 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
   <text x="349" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="var(--info)">Carbon Dioxide</text>
   <!-- Test tube with cloudy limewater -->
   <path d="M334 84 L334 152 Q334 164 349 164 Q364 164 364 152 L364 84" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
-  <path d="M336 122 L362 122 L362 152 Q362 162 349 162 Q336 162 336 152 Z" fill="var(--line)"/>
+  <path d="M336 122 L362 122 L362 152 Q362 162 349 162 Q336 162 336 152 Z" fill="#cbd5e1"/>
   <!-- Delivery tube + bubbles -->
-  <path d="M318 76 L346 76 L346 146" fill="none" stroke="var(--ink)" stroke-width="2"/>
-  <circle cx="348" cy="140" r="2.5" fill="var(--surface)"/>
-  <circle cx="353" cy="132" r="2.5" fill="var(--surface)"/>
-  <circle cx="344" cy="128" r="2" fill="var(--surface)"/>
+  <path d="M318 76 L346 76 L346 146" fill="none" stroke="#64748b" stroke-width="2"/>
+  <circle cx="348" cy="140" r="2.5" fill="#ffffff"/>
+  <circle cx="353" cy="132" r="2.5" fill="#ffffff"/>
+  <circle cx="344" cy="128" r="2" fill="#ffffff"/>
   <text x="349" y="186" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Bubble in limewater</text>
   <text x="349" y="201" text-anchor="middle" font-size="10" fill="var(--ink-2)">→ turns milky /</text>
   <text x="349" y="215" text-anchor="middle" font-size="10" font-weight="700" fill="var(--info)">cloudy white</text>
@@ -574,7 +575,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
   <path d="M469 84 L469 152 Q469 164 484 164 Q499 164 499 152 L499 84" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="2"/>
   <!-- Litmus strip: blue top, red mid, white bottom -->
   <rect x="479" y="66" width="10" height="22" fill="var(--info)" stroke="var(--ink)" stroke-width="1"/>
-  <rect x="479" y="88" width="10" height="16" fill="var(--bad)" stroke="var(--ink)" stroke-width="1"/>
+  <rect x="479" y="88" width="10" height="16" fill="#dc2626" stroke="var(--ink)" stroke-width="1"/>
   <rect x="479" y="104" width="10" height="26" fill="#ffffff" stroke="var(--ink)" stroke-width="1"/>
   <text x="484" y="186" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Damp blue litmus</text>
   <text x="484" y="201" text-anchor="middle" font-size="10" fill="var(--ink-2)">→ turns red, then</text>
@@ -583,7 +584,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
       diagramCaption:
         "Summary of the four chemical gas tests: always state both the exact apparatus/reagent and the exact positive observation.",
       whyItWorks:
-        "Each test triggers a specific chemical reaction unique to that gas: hydrogen reacts explosively with oxygen in air to form water vapour (producing a mini shockwave — the pop!); oxygen supplies concentrated O₂ so glowing carbon embers ignite back into flame; carbon dioxide reacts with dissolved calcium hydroxide to precipitate solid chalk (CaCO₃), scattering light so the clear liquid looks milky; and chlorine reacts with water on the damp litmus to make hydrochloric acid (red) and hypochlorous acid (which oxidises and destroys the dye, bleaching it white).",
+        "Each test triggers a specific chemical reaction unique to that gas: hydrogen reacts explosively with oxygen in air to form water vapour (a tiny explosion that sends out a sound wave — the pop!); oxygen supplies concentrated O₂ so glowing carbon embers ignite back into flame; carbon dioxide reacts with dissolved calcium hydroxide to precipitate solid chalk (CaCO₃), scattering light so the clear liquid looks milky; and chlorine reacts with water on the damp litmus to make hydrochloric acid (red) and hypochlorous acid (which oxidises and destroys the dye, bleaching it white).",
       keyPoints: [
         "Hydrogen (H₂): lit splint → burns with a squeaky pop.",
         "Oxygen (O₂): glowing splint → relights.",
@@ -709,7 +710,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
       },
       {
         front: "Chemical test and positive result for hydrogen (H₂)?",
-        back: "Insert a lit (burning) splint → burns with a squeaky pop.",
+        back: "Hold a lit (burning) splint at the mouth of the tube → burns with a squeaky pop.",
       },
       {
         front: "Chemical test and positive result for oxygen (O₂)?",
@@ -759,7 +760,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
       },
     ],
     examMistakes: [
-      "Choosing copper metal + dilute sulfuric acid to make copper(II) sulfate — copper is unreactive with dilute acids; always use copper(II) oxide or copper(II) carbonate.",
+      "Choosing copper metal + dilute sulfuric acid to make copper(II) sulfate — copper does not react with dilute sulfuric acid; always use copper(II) oxide or copper(II) carbonate.",
       "Forgetting to mention 'in excess' when describing how to add an insoluble base to an acid.",
       "Saying impurities simply 'change' the melting point instead of specifying that they LOWER the melting point and cause melting over a RANGE.",
       "Writing 'turns cloudy' for carbon dioxide without naming **limewater** as the reagent.",
@@ -792,7 +793,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
         title: "Singapore Desalination & NEWater",
         emoji: "💧",
         detail:
-          "Singapore produces ultra-pure drinking water from seawater and reclaimed water using advanced membrane filtration and distillation-style purification, tested continually for electrical conductivity and fixed physical constants.",
+          "Singapore makes very pure water from seawater (desalination) and from treated used water (NEWater) by reverse osmosis: water is forced through membranes so fine that dissolved salts are left behind, so no distillation is needed. NEWater is also filtered first and treated with ultraviolet light, and its purity is checked continually, for example by measuring its electrical conductivity.",
       },
       {
         title: "Pharmaceutical Tablet Formulations",
@@ -816,7 +817,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
         title: "Swimming Pool Chlorine Safety",
         emoji: "🏊",
         detail:
-          "Chlorine compounds disinfect Singapore swimming pools by killing bacteria, and pool water technicians monitor chemical levels carefully because excess free chlorine gas is toxic and bleaches fabrics.",
+          "Chlorine compounds disinfect Singapore swimming pools by killing bacteria, and pool water technicians monitor chemical levels carefully because too much chlorine irritates eyes and skin and bleaches swimwear, and pool chemicals mixed with acid can give off toxic chlorine gas.",
       },
     ],
     videos: [
@@ -845,7 +846,7 @@ The **retention factor ({{R_f}})** is the ratio of how far the spot travelled co
       {
         name: "Retention factor (Rf)",
         formula: '{{R_f = "distance moved by spot" / "distance moved by solvent"}}',
-        note: "Dimensionless ratio (0 < Rf < 1), measured from pencil baseline.",
+        note: "Dimensionless ratio (from 0 to 1), measured from the pencil baseline.",
       },
       {
         name: "Acid + Metal Oxide",

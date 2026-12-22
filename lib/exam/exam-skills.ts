@@ -11,7 +11,7 @@ const LEAF_SECTION_SVG = `<svg viewBox="0 0 560 260" xmlns="http://www.w3.org/20
     <line x1="340" y1="29" x2="340" y2="43"/>
     <polygon points="340,45 336,38 344,38" fill="var(--brand)"/>
   </g>
-  <text x="106" y="39" font-size="11" font-weight="600" fill="var(--brand)">Sunlight</text>
+  <text x="96" y="39" font-size="11" font-weight="600" fill="var(--brand)">Sunlight</text>
   <rect x="75" y="47" width="340" height="9" fill="var(--accent-soft)" stroke="var(--ink)" stroke-width="1.5"/>
   <g fill="var(--surface-2)" stroke="var(--ink)" stroke-width="1.4">
     <rect x="75" y="56" width="68" height="20"/>
@@ -31,14 +31,14 @@ const LEAF_SECTION_SVG = `<svg viewBox="0 0 560 260" xmlns="http://www.w3.org/20
     <rect x="375" y="76" width="34" height="62" rx="5"/>
   </g>
   <g fill="var(--good)">
-    <circle cx="94" cy="91" r="3.5"/><circle cx="107" cy="107" r="3.5"/><circle cx="95" cy="123" r="3.5"/>
-    <circle cx="136" cy="92" r="3.5"/><circle cx="149" cy="109" r="3.5"/><circle cx="137" cy="124" r="3.5"/>
-    <circle cx="178" cy="90" r="3.5"/><circle cx="191" cy="106" r="3.5"/><circle cx="179" cy="122" r="3.5"/>
-    <circle cx="220" cy="93" r="3.5"/><circle cx="233" cy="110" r="3.5"/><circle cx="221" cy="125" r="3.5"/>
-    <circle cx="262" cy="91" r="3.5"/><circle cx="275" cy="108" r="3.5"/><circle cx="263" cy="123" r="3.5"/>
-    <circle cx="304" cy="92" r="3.5"/><circle cx="317" cy="108" r="3.5"/><circle cx="305" cy="124" r="3.5"/>
-    <circle cx="346" cy="91" r="3.5"/><circle cx="359" cy="109" r="3.5"/><circle cx="347" cy="123" r="3.5"/>
-    <circle cx="388" cy="92" r="3.5"/><circle cx="397" cy="111" r="3.5"/><circle cx="389" cy="124" r="3.5"/>
+    <circle cx="88" cy="84" r="2.8"/><circle cx="112" cy="84" r="2.8"/><circle cx="88" cy="95" r="2.8"/><circle cx="112" cy="95" r="2.8"/><circle cx="88" cy="107" r="2.8"/><circle cx="112" cy="107" r="2.8"/><circle cx="88" cy="119" r="2.8"/><circle cx="112" cy="119" r="2.8"/><circle cx="88" cy="130" r="2.8"/><circle cx="112" cy="130" r="2.8"/>
+    <circle cx="130" cy="84" r="2.8"/><circle cx="154" cy="84" r="2.8"/><circle cx="130" cy="95" r="2.8"/><circle cx="154" cy="95" r="2.8"/><circle cx="130" cy="107" r="2.8"/><circle cx="154" cy="107" r="2.8"/><circle cx="130" cy="119" r="2.8"/><circle cx="154" cy="119" r="2.8"/><circle cx="130" cy="130" r="2.8"/><circle cx="154" cy="130" r="2.8"/>
+    <circle cx="172" cy="84" r="2.8"/><circle cx="196" cy="84" r="2.8"/><circle cx="172" cy="95" r="2.8"/><circle cx="196" cy="95" r="2.8"/><circle cx="172" cy="107" r="2.8"/><circle cx="196" cy="107" r="2.8"/><circle cx="172" cy="119" r="2.8"/><circle cx="196" cy="119" r="2.8"/><circle cx="172" cy="130" r="2.8"/><circle cx="196" cy="130" r="2.8"/>
+    <circle cx="214" cy="84" r="2.8"/><circle cx="238" cy="84" r="2.8"/><circle cx="214" cy="95" r="2.8"/><circle cx="238" cy="95" r="2.8"/><circle cx="214" cy="107" r="2.8"/><circle cx="238" cy="107" r="2.8"/><circle cx="214" cy="119" r="2.8"/><circle cx="238" cy="119" r="2.8"/><circle cx="214" cy="130" r="2.8"/><circle cx="238" cy="130" r="2.8"/>
+    <circle cx="256" cy="84" r="2.8"/><circle cx="280" cy="84" r="2.8"/><circle cx="256" cy="95" r="2.8"/><circle cx="280" cy="95" r="2.8"/><circle cx="256" cy="107" r="2.8"/><circle cx="280" cy="107" r="2.8"/><circle cx="256" cy="119" r="2.8"/><circle cx="280" cy="119" r="2.8"/><circle cx="256" cy="130" r="2.8"/><circle cx="280" cy="130" r="2.8"/>
+    <circle cx="298" cy="84" r="2.8"/><circle cx="322" cy="84" r="2.8"/><circle cx="298" cy="95" r="2.8"/><circle cx="322" cy="95" r="2.8"/><circle cx="298" cy="107" r="2.8"/><circle cx="322" cy="107" r="2.8"/><circle cx="298" cy="119" r="2.8"/><circle cx="322" cy="119" r="2.8"/><circle cx="298" cy="130" r="2.8"/><circle cx="322" cy="130" r="2.8"/>
+    <circle cx="340" cy="84" r="2.8"/><circle cx="364" cy="84" r="2.8"/><circle cx="340" cy="95" r="2.8"/><circle cx="364" cy="95" r="2.8"/><circle cx="340" cy="107" r="2.8"/><circle cx="364" cy="107" r="2.8"/><circle cx="340" cy="119" r="2.8"/><circle cx="364" cy="119" r="2.8"/><circle cx="340" cy="130" r="2.8"/><circle cx="364" cy="130" r="2.8"/>
+    <circle cx="382" cy="84" r="2.8"/><circle cx="402" cy="84" r="2.8"/><circle cx="382" cy="95" r="2.8"/><circle cx="402" cy="95" r="2.8"/><circle cx="382" cy="107" r="2.8"/><circle cx="402" cy="107" r="2.8"/><circle cx="382" cy="119" r="2.8"/><circle cx="402" cy="119" r="2.8"/><circle cx="382" cy="130" r="2.8"/><circle cx="402" cy="130" r="2.8"/>
   </g>
   <rect x="75" y="138" width="340" height="66" fill="var(--surface)" stroke="var(--line)" stroke-width="1"/>
   <g fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="1.5">
@@ -51,6 +51,15 @@ const LEAF_SECTION_SVG = `<svg viewBox="0 0 560 260" xmlns="http://www.w3.org/20
     <ellipse cx="378" cy="188" rx="19" ry="11"/>
   </g>
   <text x="245" y="191" text-anchor="middle" font-size="11" font-style="italic" fill="var(--ink-2)">Air spaces</text>
+  <g fill="var(--good)">
+    <circle cx="95" cy="159" r="2.8"/><circle cx="120" cy="158" r="2.8"/><circle cx="109" cy="171" r="2.8"/>
+    <circle cx="155" cy="173" r="2.8"/><circle cx="180" cy="172" r="2.8"/><circle cx="169" cy="185" r="2.8"/>
+    <circle cx="212" cy="155" r="2.8"/><circle cx="237" cy="154" r="2.8"/><circle cx="226" cy="167" r="2.8"/>
+    <circle cx="281" cy="172" r="2.8"/><circle cx="306" cy="171" r="2.8"/><circle cx="295" cy="184" r="2.8"/>
+    <circle cx="345" cy="158" r="2.8"/><circle cx="370" cy="157" r="2.8"/><circle cx="359" cy="170" r="2.8"/>
+    <circle cx="122" cy="186" r="2.4"/><circle cx="141" cy="186" r="2.4"/><circle cx="132" cy="194" r="2.4"/>
+    <circle cx="368" cy="186" r="2.4"/><circle cx="387" cy="186" r="2.4"/><circle cx="378" cy="194" r="2.4"/>
+  </g>
   <g fill="var(--surface-2)" stroke="var(--ink)" stroke-width="1.4">
     <rect x="75" y="204" width="74" height="20"/>
     <rect x="149" y="204" width="66" height="20"/>
@@ -59,18 +68,19 @@ const LEAF_SECTION_SVG = `<svg viewBox="0 0 560 260" xmlns="http://www.w3.org/20
   </g>
   <ellipse cx="229" cy="214" rx="12" ry="9" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="1.8"/>
   <ellipse cx="263" cy="214" rx="12" ry="9" fill="var(--brand-soft)" stroke="var(--ink)" stroke-width="1.8"/>
-  <text x="246" y="244" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink-2)">Lower surface</text>
+  <g fill="var(--good)"><circle cx="225" cy="212" r="2.3"/><circle cx="233" cy="216.5" r="2.3"/><circle cx="259" cy="212" r="2.3"/><circle cx="267" cy="216.5" r="2.3"/></g>
+  <text x="150" y="240" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink-2)">Lower surface</text>
   <g stroke="var(--ink)" stroke-width="1.5">
     <line x1="415" y1="51" x2="458" y2="51"/>
     <line x1="415" y1="107" x2="458" y2="107"/>
     <line x1="415" y1="170" x2="458" y2="170"/>
-    <polyline points="275,220 428,220 458,220" fill="none"/>
+    <polyline points="263,223 263,231 458,231" fill="none"/>
   </g>
   <g font-size="15" font-weight="700" fill="var(--brand)">
     <text x="468" y="56">P</text>
     <text x="468" y="112">Q</text>
     <text x="468" y="175">R</text>
-    <text x="468" y="225">S</text>
+    <text x="468" y="236">S</text>
   </g>
 </svg>`;
 
@@ -224,7 +234,7 @@ const COOLING_CURVES_SVG = `<svg viewBox="0 0 560 255" xmlns="http://www.w3.org/
   <circle cx="500" cy="98" r="4" fill="var(--info)"/>
   <circle cx="500" cy="162" r="4" fill="var(--bad)"/>
   <text x="438" y="83" font-size="12.5" font-weight="700" fill="var(--info)">Curve B</text>
-  <text x="438" y="148" font-size="12.5" font-weight="700" fill="var(--bad)">Curve A</text>
+  <text x="442" y="141" font-size="12.5" font-weight="700" fill="var(--bad)">Curve A</text>
   <g font-size="11" fill="var(--ink-2)" text-anchor="end">
     <text x="72" y="214">40</text>
     <text x="72" y="174">50</text>
@@ -530,16 +540,16 @@ export const paper: ExamPaper = {
       guideRef: "distillation-chromatography",
       diagram: CHROMATOGRAM_SVG,
       question:
-        "A student analyses food colouring Ink X alongside pure reference dyes A, B and C using paper chromatography, obtaining the chromatogram shown. Calculate the R_f value of Dye C (which moved 5.6 cm while the solvent front moved 8.0 cm). Give your answer as a decimal.",
+        "A student analyses food colouring Ink X alongside pure reference dyes A, B and C using paper chromatography, obtaining the chromatogram shown. Calculate the Rf value of Dye C (which moved 5.6 cm while the solvent front moved 8.0 cm). Give your answer as a decimal.",
       answer: { type: "number", value: 0.7, allowFraction: false, display: "0.7" },
       traps: [
         {
           spec: { type: "number", value: 1.43, tolerance: 0.02 },
-          feedback: "R_f values are always ≤ 1. Divide spot distance by solvent distance, not solvent ÷ spot.",
+          feedback: "Rf is always between 0 and 1. Divide spot distance by solvent distance, not solvent ÷ spot.",
         },
         {
           spec: { type: "number", value: 0.3 },
-          feedback: "0.3 is the R_f value of Dye A (2.4 ÷ 8.0). Use Dye C's distance (5.6 cm).",
+          feedback: "0.3 is the Rf value of Dye A (2.4 ÷ 8.0). Use Dye C's distance (5.6 cm).",
         },
       ],
       hints: [
@@ -597,7 +607,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 1,
       hints: [
-        "A more reactive halogen displaces a less reactive halide ion from its salt solution.",
+        "A more reactive halogen displaces a less reactive halogen from its salt solution.",
         "Count how many halide ions each added halogen successfully displaced in the table.",
       ],
       explanation:
@@ -624,7 +634,7 @@ export const paper: ExamPaper = {
         "Small, short-chain hydrocarbons have weak intermolecular forces, making them runny and easy to ignite.",
       ],
       explanation:
-        "Fraction **W** rises all the way to the cool top at roughly 25 °C before condensing, so its hydrocarbons have **shorter chains**, **lower boiling points**, **lower viscosity** (runnier) and are **more flammable** than heavy fraction Z.",
+        "Fraction **W** leaves at the cool top (about 25 °C), where only the shortest chains are still vapour, so its hydrocarbons have **shorter chains**, **lower boiling points**, **lower viscosity** (runnier) and are **more flammable** than heavy fraction Z.",
     },
     {
       id: "exam-skills-q14",
@@ -634,7 +644,7 @@ export const paper: ExamPaper = {
       guideRef: "thermal-transfer",
       diagram: COOLING_CURVES_SVG,
       question:
-        "Two identical metal cans—one painted matt black and one polished shiny silver—are filled with equal volumes of 80 °C water and left to cool in a draught-free room. Their cooling curves are shown above. Which statement correctly matches the curves and explains the difference?",
+        "Two identical metal cans—one painted matt black and one polished shiny silver—are filled with equal volumes of 80 °C water and left to cool in a draught-free room. Their cooling curves are shown below. Which statement correctly matches the curves and explains the difference?",
       options: [
         "Curve A is the matt black can because matt black is a better infrared emitter",
         "Curve A is the shiny silver can because shiny surfaces emit infrared faster",
@@ -728,7 +738,7 @@ export const paper: ExamPaper = {
         "Look for where the constant 3.0 cm step per 2 N suddenly breaks down.",
       ],
       explanation:
-        "From 0 N to 8 N, every extra 2 N increases extension by exactly **3.0 cm** (directly proportional, obeying Hooke's law). Between 8 N and 10 N, extension jumps by **5.5 cm**, showing the spring passed its **limit of proportionality** and began **plastic deformation**.",
+        "From 0 N to 8 N, every extra 2 N increases extension by exactly **3.0 cm** (directly proportional, obeying Hooke's law). Between 8 N and 10 N, extension jumps by **5.5 cm**, showing that the spring has passed its **limit of proportionality**. (Stretched further, past its elastic limit, it would not return to its original length.)",
     },
     {
       id: "exam-skills-q18",
@@ -779,20 +789,20 @@ export const paper: ExamPaper = {
         "Warm the acid gently and add copper(II) oxide in excess, stirring until unreacted solid remains so all the acid is neutralised. Filter the mixture using filter paper and a funnel to remove the excess solid and keep the blue filtrate. Evaporate about half the water by heating gently in an evaporating basin until the crystallisation point is reached. Leave the solution to cool so crystals form, then pat dry gently between filter papers.",
       markScheme: [
         {
-          point: "Warm the acid and add insoluble copper(II) oxide in excess until all acid is neutralised.",
-          keywords: ["excess", "warm", "neutralise", "neutralize"],
+          point: "Add copper(II) oxide to the acid until it is in excess, i.e. until no more will react (no need to mention warming, stirring or that this neutralises all the acid).",
+          keywords: ["excess","neutralis","neutraliz","all the acid","all of the acid","no more reacts","no more will react","no more dissolves","no more will dissolve","no more can","no more copper","stops reacting","stops dissolving","won't dissolve","won't react"],
         },
         {
           point: "Filter the mixture to remove unreacted excess solid and collect the blue filtrate.",
           keywords: ["filter", "filtration", "filtrate"],
         },
         {
-          point: "Heat gently to evaporate part of the water to the crystallisation point.",
+          point: "Heat gently to evaporate part of the water to the crystallisation point (accept: leave it somewhere warm so that the water evaporates slowly).",
           keywords: ["evaporat", "crystallisation point", "crystallization point", "heat gently"],
         },
         {
-          point: "Leave to cool so crystals form, then pat dry / blot between filter papers (or warm oven).",
-          keywords: ["cool", "pat dry", "blot", "warm oven", "desiccator"],
+          point: "Leave to cool (or to stand) so that crystals form, then pat them dry between filter papers (or dry them in a warm oven).",
+          keywords: ["cool","pat dry","pat the crystals","pat them","blot","warm oven","an oven","desiccator","dry the crystals","dry them","dry it","and dry","dried"],
         },
       ],
       commonError: "Heating the solution all the way to complete dryness (which produces anhydrous white powder instead of hydrated blue crystals) or forgetting to add the base in excess.",
@@ -808,7 +818,7 @@ export const paper: ExamPaper = {
       strategy: "Conserve every atom",
       question:
         "Long-chain dodecane (C₁₂H₂₆) is cracked using a hot catalyst to produce one molecule of octane (C₈H₁₈) and one molecule of an alkene. Write the chemical formula of the alkene produced (in plain text without subscripts, for example CH4 for methane).",
-      answer: { type: "text", accept: ["C4H8", "c4h8"], display: "C₄H₈" },
+      answer: { type: "text", accept: ["C4H8","c4h8","C4H8 (butene)","C4H8 butene","butene C4H8","butene, C4H8","butene (C4H8)"], display: "C₄H₈" },
       traps: [
         {
           spec: { type: "text", accept: ["C4H10", "c4h10"] },
@@ -882,19 +892,19 @@ export const paper: ExamPaper = {
       markScheme: [
         {
           point: "Random genetic mutations produce variation in the bacterial population.",
-          keywords: ["mutation", "variation"],
+          keywords: ["mutat","variation"],
         },
         {
-          point: "Non-resistant bacteria die / are killed while resistant individuals survive with less competition.",
-          keywords: ["die", "killed", "competition", "better adapted", "better-adapted"],
+          point: "Non-resistant bacteria are killed by the antibiotic while resistant ones survive (with less competition).",
+          keywords: ["kill","die","died","destroy","wipe","ones survive","bacteria survive","that survive","survive and","survive with","competition","better adapted","better-adapted"],
         },
         {
           point: "Surviving resistant bacteria reproduce / divide rapidly.",
-          keywords: ["reproduce", "reproducing", "divide", "dividing", "multiply"],
+          keywords: ["reproduc","divide","dividing","division","multiply","multipli"],
         },
         {
           point: "Resistance alleles / genes are inherited / passed on to offspring.",
-          keywords: ["alleles", "genes", "offspring", "passed on", "inherited"],
+          keywords: ["allele","genes","resistance gene","resistant gene","mutated gene","gene for","gene on","offspring","next generation","pass on","passes on","passing on","passed on","passed down","pass it on","pass this on","passed it on","inherit"],
         },
       ],
       commonError: "Writing that bacteria 'decide to adapt' or 'become immune' to antibiotics (mutations happen randomly first, and natural selection then favours resistant alleles).",
@@ -973,7 +983,7 @@ export const paper: ExamPaper = {
         "Reproducible means a different person or different equipment obtains the same result; resolution is the smallest scale interval.",
       ],
       explanation:
-        "Student 1's repeats agree tightly (**repeatable**), Student 2 obtains the same value with different equipment (**reproducible**), and the smallest readable change is **0.1 °C** (**resolution**). Since pure water boils at 100 °C, 78.3 °C is ethanol rather than water.",
+        "Student 1's repeats agree tightly (**repeatable**), Student 2 obtains the same value with different equipment (**reproducible**), and the smallest readable change is **0.1 °C** (**resolution**). Pure water boils at 100 °C, so a liquid that boils at about 78 °C is not water (it could be ethanol).",
     },
   ],
 };

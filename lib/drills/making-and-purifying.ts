@@ -62,12 +62,16 @@ function acidForMetal(rng: Rng, acid: Acid): Acid {
 }
 
 // Calcium sulfate is only sparingly soluble, so calcium bases are never paired with sulfuric acid
-// in questions about a soluble salt in the filtrate.
+// in questions about a soluble salt in the filtrate. Nitric acid oxidises iron(II) compounds to iron(III),
+// so iron(II) bases are never paired with nitric acid.
 function acidForBase(rng: Rng, acid: Acid, baseMetal: string): Acid {
-  return baseMetal === "calcium" && acid.saltEnd === "sulfate"
-    ? rng.pick(ACIDS.filter((a) => a.saltEnd !== "sulfate"))
-    : acid;
+  const avoid = baseMetal === "calcium" ? "sulfate" : baseMetal === "iron(II)" ? "nitrate" : null;
+  return acid.saltEnd === avoid ? rng.pick(ACIDS.filter((a) => a.saltEnd !== avoid)) : acid;
 }
+
+// Calcium hydroxide dissolves slightly (its solution is limewater) and calcium oxide turns into it in water,
+// so neither can be filtered off as an "insoluble excess" in a crystal-making question.
+const FILTERABLE_BASES = INSOLUBLE_BASES.filter((b) => b.metal !== "calcium" || b.baseType === "carbonate");
 
 // Iron reacting with a dilute acid forms the iron(II) salt.
 function metalSaltName(metal: string, ending: string): string {
@@ -90,6 +94,7 @@ export const drills: Drill[] = [
 
       if (tier === 1) {
         const base = rng.pick(INSOLUBLE_BASES);
+        if (base.metal === "iron(II)") acid = acidForBase(rng, pickedAcid, base.metal);
         const saltDisplay = `${base.metal} ${acid.saltEnd}`;
         const vol = rng.pick([20, 25, 30, 40, 50]);
         const style = rng.int(0, 1);
@@ -122,7 +127,7 @@ export const drills: Drill[] = [
             const saltDisplay = metalSaltName(metal, acid.saltEnd);
             const mass = rng.pick([0.5, 1.0, 1.5, 2.0, 2.5]);
             return {
-              prompt: `A student adds **${fmt1(mass)} g** of **${metal}** ribbon to dilute **${acid.name}**. Name the soluble salt produced alongside hydrogen gas.`,
+              prompt: `A student adds **${fmt1(mass)} g** of small **${metal}** pieces to dilute **${acid.name}**. Name the soluble salt produced alongside hydrogen gas.`,
               answer: {
                 type: "text",
                 accept: saltAccepts(metal, acid.saltEnd),
@@ -135,7 +140,7 @@ export const drills: Drill[] = [
               ],
             };
           }
-          const base = rng.pick(INSOLUBLE_BASES);
+          const base = rng.pick(FILTERABLE_BASES);
           acid = acidForBase(rng, pickedAcid, base.metal);
           const saltDisplay = `${base.metal} ${acid.saltEnd}`;
           return {
@@ -154,14 +159,14 @@ export const drills: Drill[] = [
           };
         }
         // Reverse: give target salt and base, ask for acid name
-        const base = rng.pick(INSOLUBLE_BASES);
+        const base = rng.pick(FILTERABLE_BASES);
         acid = acidForBase(rng, pickedAcid, base.metal);
         const saltDisplay = `${base.metal} ${acid.saltEnd}`;
         return {
           prompt: `Which **acid** must be reacted with **${base.solid}** to prepare pure crystals of **${saltDisplay}**?`,
           answer: {
             type: "text",
-            accept: [acid.name, acid.formula.toLowerCase(), acid.name.replace(" acid", "")],
+            accept: [acid.name, acid.formula.toLowerCase(), acid.name.replace(" acid", ""), `dilute ${acid.name}`],
             display: acid.name,
           },
           hint: `Look at the ending '-${acid.saltEnd}' to identify the acid.`,
@@ -173,7 +178,7 @@ export const drills: Drill[] = [
 
       // Tier 3: deduce acid OR by-product gas OR target salt in practical scenarios
       const mode = rng.int(0, 2);
-      const base = rng.pick(INSOLUBLE_BASES);
+      const base = rng.pick(FILTERABLE_BASES);
       const vol = rng.pick([25, 30, 40, 50, 75, 100]);
       if (mode === 0) {
         acid = acidForBase(rng, pickedAcid, base.metal);
@@ -182,7 +187,7 @@ export const drills: Drill[] = [
           prompt: `A technician needs **${saltDisplay}** crystals and already has solid **${base.solid}** and **${vol} cm³** of an unlabelled dilute acid. Name the exact **acid** required.`,
           answer: {
             type: "text",
-            accept: [acid.name, acid.formula.toLowerCase()],
+            accept: [acid.name, acid.formula.toLowerCase(), acid.name.replace(" acid", ""), `dilute ${acid.name}`],
             display: acid.name,
           },
           hint: `Match '-${acid.saltEnd}' to HCl, H₂SO₄ or HNO₃.`,
@@ -250,9 +255,9 @@ export const drills: Drill[] = [
       ] as const;
 
       const PRODUCTS = [
-        { item: "painkiller tablet", comp1: "active drug", comp2: "binder", comp3: "coating" },
+        { item: "painkiller tablet batch", comp1: "active drug", comp2: "binder", comp3: "coating" },
         { item: "wall paint tin", comp1: "solvent", comp2: "binder", comp3: "pigment" },
-        { item: "stainless-steel bar", comp1: "iron", comp2: "chromium", comp3: "nickel" },
+        { item: "gold-alloy jewellery bar", comp1: "gold", comp2: "copper", comp3: "silver" },
         { item: "fertiliser pack", comp1: "nitrogen compound", comp2: "phosphorus compound", comp3: "potassium compound" },
         { item: "sunscreen tube", comp1: "UV filter", comp2: "emulsifier", comp3: "water base" },
       ] as const;
@@ -552,7 +557,7 @@ export const drills: Drill[] = [
           // Identify gas from chemical reaction
           const rxns = [
             {
-              reactants: `${rng.pick(["magnesium", "zinc", "iron"])} ribbon + ${vol} cm³ of dilute ${rng.pick(["hydrochloric", "sulfuric"])} acid`,
+              reactants: `${rng.pick(["magnesium", "zinc", "iron"])} pieces + ${vol} cm³ of dilute ${rng.pick(["hydrochloric", "sulfuric"])} acid`,
               gas: "hydrogen",
               accept: ["hydrogen", "h2", "hydrogen gas"],
               test: "burns with a squeaky pop using a lit splint",
@@ -593,28 +598,28 @@ export const drills: Drill[] = [
           {
             gas: "carbon dioxide",
             ask: "Name the clear aqueous reagent you bubble the gas through to test for it.",
-            accept: ["limewater", "lime water", "calcium hydroxide", "calcium hydroxide solution"],
+            accept: ["limewater", "lime water", "clear limewater", "limewater solution", "calcium hydroxide", "calcium hydroxide solution", "aqueous calcium hydroxide", "ca(oh)2"],
             display: "limewater",
             sol: "Bubble carbon dioxide through **limewater** (aqueous calcium hydroxide) — it turns milky.",
           },
           {
             gas: "hydrogen",
             ask: "State the exact splint type needed to produce a squeaky pop.",
-            accept: ["lit splint", "a lit splint", "burning splint", "a burning splint", "lighted splint"],
+            accept: ["lit splint", "a lit splint", "burning splint", "a burning splint", "lighted splint", "lit wooden splint", "burning wooden splint", "lighted wooden splint", "flaming splint", "lit", "burning"],
             display: "lit splint",
             sol: "Hold a **lit splint** (burning splint) at the mouth of the test tube → squeaky pop.",
           },
           {
             gas: "oxygen",
             ask: "State the exact splint type that relights inside this gas.",
-            accept: ["glowing splint", "a glowing splint"],
+            accept: ["glowing splint", "a glowing splint", "glowing wooden splint", "glowing"],
             display: "glowing splint",
             sol: "Insert a **glowing splint** (ember only) into the tube → it relights.",
           },
           {
             gas: "chlorine",
             ask: "Name the damp indicator paper that turns red and then bleaches white in this gas.",
-            accept: ["damp blue litmus paper", "blue litmus paper", "damp blue litmus", "litmus paper", "damp litmus paper"],
+            accept: ["damp blue litmus paper", "blue litmus paper", "damp blue litmus", "litmus paper", "damp litmus paper", "blue litmus", "damp litmus", "litmus", "moist blue litmus paper", "moist litmus paper"],
             display: "damp blue litmus paper",
             sol: "Hold **damp blue litmus paper** in chlorine → turns red then bleaches white.",
           },
@@ -636,7 +641,7 @@ export const drills: Drill[] = [
           desc: `An unknown green powder in **${tube}** reacts with **${vol} cm³** of dilute **${acid.name}** to form a **blue** solution and vigorous fizzing that turns limewater milky.`,
           ask: "Name the exact **solid reactant** used.",
           display: "copper(II) carbonate",
-          accept: ["copper(ii) carbonate", "copper carbonate", "copper (ii) carbonate"],
+          accept: ["copper(ii) carbonate", "copper carbonate", "copper (ii) carbonate", "cuco3"],
           sol: [
             "Blue solution → contains **copper(II)** ions.",
             "Gas turns limewater milky → **CO₂** gas, proving a **carbonate**.",
@@ -647,7 +652,7 @@ export const drills: Drill[] = [
           desc: `An unknown black powder in **${tube}** reacts with warm **${vol} cm³** of dilute **${acid.name}** to form a **blue** solution with **zero fizzing** (no gas released).`,
           ask: "Name the insoluble **copper oxide** reactant used.",
           display: "copper(II) oxide",
-          accept: ["copper(ii) oxide", "copper oxide", "copper (ii) oxide"],
+          accept: ["copper(ii) oxide", "copper oxide", "copper (ii) oxide", "cuo"],
           sol: [
             "Blue solution → **copper(II)** compound.",
             "No fizzing/gas released → metal **oxide** (not a carbonate).",

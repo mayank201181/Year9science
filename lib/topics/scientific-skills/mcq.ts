@@ -207,7 +207,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "variables-fair-testing",
-        question: "A student plans to test how temperature affects dissolving speed using only two temperatures: 20 °C and 40 °C. What is the main weakness of this range?",
+        question: "A student plans to test how temperature affects dissolving speed using only two temperatures: 20 °C and 40 °C. What is the main weakness of this plan?",
         options: [
           "20 °C is too cold for water to stay liquid in a laboratory",
           "Two points cannot reveal whether the pattern is straight or curved",
@@ -353,7 +353,7 @@ export const mcqPapers: Paper[] = [
           "At 40° and 50°, two factors changed at once: ramp angle AND initial push force.",
           "Ask whether the speed increase is caused solely by the steeper angle anymore.",
         ],
-        explanation: "Pushing the trolley adds an extra uncontrolled force (initial speed), so two variables change simultaneously and **validity collapses** — you cannot tell how much speed came from ramp angle versus your push. Treating an unfair-test flaw as mere random error that repeats can fix is a classic misconception.",
+        explanation: "Pushing gives the trolley an extra, uncontrolled starting speed, so two variables change simultaneously and **validity collapses** — you cannot tell how much speed came from ramp angle versus your push. Treating an unfair-test flaw as mere random error that repeats can fix is a classic misconception.",
       },
       {
         id: "scientific-skills-m1-q20",
@@ -569,7 +569,7 @@ export const mcqPapers: Paper[] = [
         question: "Which x-axis scale is unacceptable on a science graph spanning values from `0` to `40` across 8 major grid squares?",
         options: [
           "0, 5, 10, 15, 20, 25, 30, 35, 40",
-          "0, 10, 20, 30, 40 (using 4 squares, 50% of grid)",
+          "0, 10, 20, 30, 40 (one label every two squares)",
           "0, 5, 10, 20, 25, 40 (uneven jumps matching table rows)",
           "0, 5, 10, 15, 20, 25, 30, 35, 40 with a labelled unit",
         ],
@@ -791,7 +791,7 @@ export const mcqPapers: Paper[] = [
           "Check the spread: how far apart are 104.1, 104.2, and 104.3?",
           "Check the mean (104.2 g) against the true value (100.0 g).",
         ],
-        explanation: "The three readings lie within `0.2 g` of each other (**high precision**), yet their mean `104.2 g` is `4.2 g` away from the true value `100.0 g` (**low accuracy**), indicating a systematic zero error of `+4.2 g`.",
+        explanation: "The three readings lie within `0.2 g` of each other (**high precision**), yet their mean `104.2 g` is `4.2 g` away from the true value `100.0 g` (**low accuracy**), indicating a **systematic error** of about `+4.2 g` (for example, the balance was not zeroed).",
       },
       {
         id: "scientific-skills-m3-q03",
@@ -845,7 +845,7 @@ export const mcqPapers: Paper[] = [
           "Use True value = Measured reading − Zero error.",
           "Because the needle starts 0.05 A too high, every reading is 0.05 A above the true current.",
         ],
-        explanation: "True current = `0.65 − (+0.05) =` **0.60 A**. Adding `0.05 A` instead of subtracting doubles the systematic error to `0.70 A`.",
+        explanation: "True current = `0.65 − (+0.05) =` **0.60 A**. Adding `0.05 A` instead of subtracting gives `0.70 A`, twice as far from the true current as the meter reading was.",
       },
       {
         id: "scientific-skills-m3-q06",
@@ -970,15 +970,15 @@ export const mcqPapers: Paper[] = [
         options: [
           "Carbon dioxide is heavier than iron so it sinks into water",
           "Gas syringes make the chemical reaction release double the gas",
-          "Carbon dioxide dissolves slightly in water and gas syringes give finer scale readings",
+          "Carbon dioxide dissolves slightly in water, so some of the gas would be lost",
           "Inverted measuring cylinders cannot be used with conical flasks",
         ],
         answerIndex: 2,
         hints: [
           "What happens when carbon dioxide bubbles through water (think fizzy drinks!)?",
-          "Compare both gas loss and scale resolution.",
+          "Where could some of the gas go before its volume is read?",
         ],
-        explanation: "Carbon dioxide is **moderately soluble in water**, so bubbling it through water loses some gas and systematically lowers the measured volume. A **gas syringe** collects dry gas with high resolution (typically 1 cm³).",
+        explanation: "Carbon dioxide is **slightly soluble in water**, so bubbling it through water loses some gas and systematically lowers the measured volume. A **gas syringe** collects the gas directly, so it never has to pass through water.",
       },
       {
         id: "scientific-skills-m3-q13",
@@ -1122,7 +1122,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Both resolution and accuracy improve automatically because burettes are finer",
           "Resolution decreases while accuracy stays unaffected by the trapped air bubble",
-          "Resolution increases, but accuracy drops due to a systematic error of −1.5 cm³",
+          "Resolution increases, but accuracy drops due to a systematic error of 1.5 cm³",
           "Resolution stays identical, while random error doubles on every repeat trial",
         ],
         answerIndex: 2,
@@ -1130,7 +1130,7 @@ export const mcqPapers: Paper[] = [
           "Compare the smallest scale division (`0.1 cm³` vs `1 cm³`) for resolution.",
           "Think about what a constant `1.5 cm³` shortfall on every delivery does to closeness to the true value.",
         ],
-        explanation: "The `0.1 cm³` scale gives much **higher resolution**, but the trapped air bubble shifts every delivery `1.5 cm³` below the true value — a **systematic error** that lowers **accuracy**. A very common misconception is assuming higher resolution automatically guarantees high accuracy.",
+        explanation: "The `0.1 cm³` scale gives much **higher resolution**, but the trapped air bubble makes every delivery `1.5 cm³` less than the burette says — a **systematic error** that lowers **accuracy**. A very common misconception is assuming higher resolution automatically guarantees high accuracy.",
       },
     ],
   },
@@ -1238,7 +1238,7 @@ export const mcqPapers: Paper[] = [
           "Look for at least 5 values spaced at equal intervals across a biologically sensible span.",
           "Yeast enzymes work best around 35–40 °C and denature at high temperatures.",
         ],
-        explanation: "`15, 25, 35, 45, 55 °C` provides **5 evenly spaced intervals** (`10 °C` steps) spanning below, across, and above yeast's optimum temperature. Using only two temperatures hides curves, tiny intervals (`20–22 °C`) miss the overall trend, and uneven jumps (`10, 12, 15, 42, 95 °C`) leave huge unmeasured gaps.",
+        explanation: "`15, 25, 35, 45, 55 °C` provides **5 evenly spaced values** (`10 °C` intervals) spanning below, across, and above yeast's optimum temperature. Using only two temperatures hides curves, tiny intervals (`20–22 °C`) miss the overall trend, and uneven jumps (`10, 12, 15, 42, 95 °C`) leave huge unmeasured gaps.",
       },
       {
         id: "scientific-skills-m4-q07",
@@ -1368,10 +1368,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Think of a recipe: could a stranger follow your steps identically without asking you a single question?",
+          "Think of a recipe: could you, or a stranger, follow the steps identically next week without guessing?",
           "Check which option removes all guesswork about equipment sizes and quantities.",
         ],
-        explanation: "A **repeatable method** reads like an exact recipe naming apparatus sizes (e.g. `100 cm³` measuring cylinder), numerical quantities for CVs, at least `5` IV values, and `3` repeats. Using vague words like *'some'* or *'a bit'* prevents anyone from reproducing the exact conditions.",
+        explanation: "A **repeatable method** reads like an exact recipe naming apparatus sizes (e.g. `100 cm³` measuring cylinder), numerical quantities for CVs, at least `5` IV values, and `3` repeats. Using vague words like *'some'* or *'a bit'* means that nobody, not even you, can set up exactly the same conditions again.",
       },
       {
         id: "scientific-skills-m4-q14",
@@ -1464,9 +1464,9 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Can 'one spatula' of zinc powder have a very different mass from 'one spatula' of large zinc granules?",
-          "Could another student copy 'half a beaker' and obtain identical starting conditions?",
+          "Could Student 2 pour out 'half a beaker' again tomorrow and get exactly the same volume?",
         ],
-        explanation: "'One spatula' of fine powder holds a different **mass** than large granules, and 'half a beaker' varies in **volume**, destroying **validity** (control variables are not constant) and **repeatability** (another student cannot replicate the exact quantities). Measuring by eye with spoons or beakers instead of balances and cylinders is a classic practical error.",
+        explanation: "'One spatula' of fine powder holds a different **mass** than large granules, and 'half a beaker' varies in **volume**, destroying **validity** (control variables are not constant) and **repeatability** (Student 2 could not measure out the same quantities again, and nobody else could copy them either). Measuring by eye with spoons or beakers instead of balances and cylinders is a classic practical error.",
       },
       {
         id: "scientific-skills-m4-q19",
@@ -1638,7 +1638,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "graphing-conclusions",
-        question: "Why do science mark schemes penalise joining plotted points **dot-to-dot** with short ruler segments on a continuous line graph?",
+        question: "A question asks for a **line of best fit**. Why would joining the plotted points **dot-to-dot** with short ruler segments lose the mark?",
         options: [
           "Because joining dot-to-dot makes the axes swap the IV and DV automatically",
           "Because rulers are banned when drawing any straight line on graph paper",
@@ -1650,7 +1650,7 @@ export const mcqPapers: Paper[] = [
           "Think about why real experimental data points rarely sit on a razor-sharp mathematical line.",
           "What does a smooth line or curve of best fit do to tiny random fluctuations?",
         ],
-        explanation: "Every real measurement contains small random scatter above and below the true law. Joining points dot-to-dot zig-zags through measurement **noise**, whereas a **line or curve of best fit** averages out random scatter to reveal the true relationship. Assuming every plotted dot is error-free is a major practical misconception.",
+        explanation: "Every real measurement contains small random scatter above and below the true law. Joining points dot-to-dot zig-zags through measurement **noise**, whereas a **line or curve of best fit** averages out random scatter to reveal the true relationship. Assuming every plotted dot is error-free is a major practical misconception. (If a question tells you to join the points with straight lines, as some IGCSE Biology questions do, follow the question.)",
       },
       {
         id: "scientific-skills-m5-q09",

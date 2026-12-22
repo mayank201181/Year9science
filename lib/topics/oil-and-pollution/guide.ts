@@ -18,17 +18,17 @@ export const guide: TopicGuide = {
       heading: "Crude Oil, Hydrocarbons & Alkanes",
       discovery: {
         problem:
-          "Cooking gas (propane, {{C_3H_8}}) flows effortlessly as a gas and ignites with a tiny spark, whereas heavy road bitumen ({{C_{35}H_{72}}}) is a thick, sticky black tar that refuses to catch fire at room temperature. Both molecules are made of **only carbon and hydrogen atoms**! Why do two molecules built from the exact same two elements behave so dramatically differently?",
+          "Cooking gas (propane, {{C_3H_8}}) flows effortlessly as a gas and ignites with a tiny spark, whereas heavy road bitumen (a mixture of huge molecules such as {{C_{40}H_{82}}}) is a thick, sticky black tar that refuses to catch fire at room temperature. Both are made of **only carbon and hydrogen atoms**! Why do two substances built from the exact same two elements behave so dramatically differently?",
         idea: "It all comes down to **carbon chain length** and **intermolecular forces**! Longer hydrocarbon chains have much larger surface areas, creating far stronger attractive forces between neighbouring molecules. Pulling those giant chains apart requires much more thermal energy — giving long chains higher boiling points, higher viscosity (thick and treacly), and much lower flammability!",
       },
       body: `### 1. Crude Oil & Hydrocarbons
 - **Crude oil** (petroleum) is a **finite** (non-renewable) fossil fuel formed over millions of years from the compressed remains of ancient marine plankton buried beneath mud and rock in the absence of oxygen.
-- Crude oil is a **mixture** of many different **hydrocarbons** — compounds containing **hydrogen and carbon atoms ONLY**. *(Never forget the word **ONLY** in exam definitions! Ethanol, {{C_2H_5OH}}, contains oxygen too, so it is NOT a hydrocarbon.)*
+- Crude oil is a **mixture** of many different **hydrocarbons** — compounds containing **hydrogen and carbon atoms ONLY**. (Never forget the word **ONLY** in exam definitions! Ethanol, {{C_2H_5OH}}, contains oxygen too, so it is NOT a hydrocarbon.)
 
 ### 2. The Alkanes — Saturated Hydrocarbons
 Most molecules in crude oil belong to a homologous series called the **alkanes**:
 - Alkanes are **saturated hydrocarbons** because every carbon–carbon link is a **single covalent bond** ({{C-C}}) — each carbon atom forms 4 single bonds, holding the maximum possible number of hydrogen atoms.
-- Every alkane obeys the general formula: **{{C_nH_{2n+2}}}** (where {{n}} is the number of carbon atoms).
+- Every alkane obeys the general formula: **{{C_{n}H_{2n+2}}}** (where {{n}} is the number of carbon atoms).
 
 | Alkane | Carbons ({{n}}) | Molecular formula | Boiling point (°C) | State at room temp (25 °C) |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Most molecules in crude oil belong to a homologous series called the **alkanes**
 As the carbon chain length **increases** (more carbon atoms per molecule):
 - **Boiling point INCREASES** — stronger intermolecular forces between longer molecules need more energy to overcome.
 - **Viscosity INCREASES** — longer chains tangle together easily, making the liquid thicker and slower to pour (compare runny petrol vs sticky bitumen).
-- **Flammability DECREASES** — longer molecules do not vapourise easily, so they are much harder to ignite and burn with dirtier, smokier flames.
+- **Flammability DECREASES** — longer molecules do not vaporise easily, so they are much harder to ignite and burn with dirtier, smokier flames.
 - **Volatility DECREASES** — short chains evaporate readily; long chains barely evaporate at all.`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="First four alkanes methane, ethane, propane, and butane with single C-C bonds and arrows showing boiling point and viscosity increasing while flammability decreases with chain length">
   <rect width="560" height="250" rx="12" fill="var(--surface)"/>
@@ -158,7 +158,7 @@ As the carbon chain length **increases** (more carbon atoms per molecule):
       strategies: [
         "Remember the first four alkane prefixes with 'Monkeys Eat Peeled Bananas': Meth- (1), Eth- (2), Prop- (3), But- (4).",
         "When explaining WHY longer alkanes have higher boiling points, ALWAYS say 'stronger **intermolecular forces** between molecules' — NEVER say 'covalent bonds break during boiling'!",
-        "Check every formula with the quick test: double the number of carbons and add 2. If H = 2n + 2, it is an alkane.",
+        "Check every hydrocarbon formula with the quick test: double the number of carbons and add 2. If H = 2n + 2 (and there are only C and H atoms), it is an alkane.",
       ],
       thinkDeeper:
         "When liquid pentane ({{C_5H_{12}}}) boils at 36 °C, do the strong covalent {{C-C}} and {{C-H}} bonds inside each pentane molecule snap apart? **NO!** Boiling is a physical change that only overcomes the weak **intermolecular forces** BETWEEN separate pentane molecules — intact {{C_5H_{12}}} molecules simply fly apart into a gas. Breaking the actual covalent bonds takes extreme heat (over 500 °C) and is called **cracking**!",
@@ -168,7 +168,7 @@ As the carbon chain length **increases** (more carbon atoms per molecule):
           problem:
             "Octane is an alkane found in petrol that contains **8 carbon atoms** per molecule. (a) Find its molecular formula. (b) Predict whether octane has a higher or lower boiling point and viscosity than butane ({{C_4H_{10}}}).",
           steps: [
-            "(a) Substitute {{n = 8}} into {{C_nH_{2n+2}}}: hydrogen atoms = {{2(8) + 2 = 18}} → formula is **{{C_8H_{18}}}**.",
+            "(a) Substitute {{n = 8}} into {{C_{n}H_{2n+2}}}: hydrogen atoms = {{2(8) + 2 = 18}} → formula is **{{C_8H_{18}}}**.",
             "(b) Octane (8 carbons) has a longer carbon chain than butane (4 carbons).",
             "Longer chains have stronger intermolecular forces between molecules, so octane has a **higher boiling point** (126 °C vs −0.5 °C) and **higher viscosity** (thicker liquid).",
           ],
@@ -178,7 +178,7 @@ As the carbon chain length **increases** (more carbon atoms per molecule):
               "How many hydrogen atoms are in one molecule of the alkane **decane**, which contains 10 carbon atoms?",
             answer: { type: "number", value: 22, display: "22" },
             solution:
-              "Using {{C_nH_{2n+2}}} with {{n = 10}}: {{2(10) + 2 = 22}} hydrogen atoms (formula {{C_{10}H_{22}}}).",
+              "Using {{C_{n}H_{2n+2}}} with {{n = 10}}: {{2(10) + 2 = 22}} hydrogen atoms (formula {{C_{10}H_{22}}}).",
           },
         },
         {
@@ -246,10 +246,10 @@ Moving from the **top** (refinery gases) to the **bottom** (bitumen):
   <text x="280" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Fractional Distillation of Crude Oil</text>
 
   <!-- Furnace & Crude oil input on left -->
-  <rect x="14" y="176" width="96" height="46" rx="8" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="1.8"/>
-  <text x="62" y="196" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--bad)">Furnace</text>
-  <text x="62" y="211" text-anchor="middle" font-size="9" fill="var(--ink)">Heats crude oil</text>
-  <text x="62" y="166" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink)">Crude oil IN</text>
+  <rect x="14" y="166" width="96" height="40" rx="8" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="1.8"/>
+  <text x="62" y="183" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--bad)">Furnace</text>
+  <text x="62" y="197" text-anchor="middle" font-size="9" fill="var(--ink)">Heats crude oil</text>
+  <text x="62" y="158" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--ink)">Crude oil IN</text>
   <line x1="110" y1="198" x2="156" y2="198" stroke="var(--bad)" stroke-width="3"/>
   <polygon points="154,193 164,198 154,203" fill="var(--bad)"/>
 
@@ -260,8 +260,8 @@ Moving from the **top** (refinery gases) to the **bottom** (bitumen):
   <text x="128" y="67" text-anchor="end" font-size="8.5" fill="var(--ink-2)">Short chains</text>
   <text x="128" y="128" text-anchor="end" font-size="8.8" fill="var(--ink-2)">Vapours rise</text>
   <text x="128" y="140" text-anchor="end" font-size="8.8" fill="var(--ink-2)">&amp; condense</text>
-  <text x="128" y="220" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--bad)">HOT (~350 °C)</text>
-  <text x="128" y="233" text-anchor="end" font-size="8.5" fill="var(--ink-2)">Long chains</text>
+  <text x="128" y="222" text-anchor="end" font-size="9.5" font-weight="700" fill="var(--bad)">HOT (~350 °C)</text>
+  <text x="128" y="234" text-anchor="end" font-size="8.5" fill="var(--ink-2)">Long chains</text>
 
   <!-- Fractionating Column Tower -->
   <rect x="164" y="34" width="76" height="202" rx="14" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="2"/>
@@ -352,7 +352,7 @@ Moving from the **top** (refinery gases) to the **bottom** (bitumen):
               "Which fraction collected from a fractionating column is used as aviation fuel for jet aircraft?",
             answer: {
               type: "text",
-              accept: ["kerosene", "paraffin"],
+              accept: ["kerosene","paraffin","kerosene (paraffin)"],
               display: "kerosene",
             },
             solution:
@@ -402,7 +402,7 @@ Moving from the **top** (refinery gases) to the **bottom** (bitumen):
 
 ### 2. Thermal Decomposition by Cracking
 Cracking is a **thermal decomposition** reaction (breaking large molecules into smaller ones using heat). Two industrial methods are used:
-- **Catalytic cracking:** vapourise long-chain hydrocarbon and pass it over a **hot catalyst** (aluminium oxide / zeolite porous pot) at around **500–600 °C**.
+- **Catalytic cracking:** vaporise the long-chain hydrocarbons and pass them over a **hot catalyst** (aluminium oxide or a zeolite) at around **500–600 °C**.
 - **Steam cracking:** mix hydrocarbon vapour with **steam** at a very high temperature (**800–900 °C**) with no catalyst.
 
 In every balanced cracking equation, **total carbon atoms and total hydrogen atoms are conserved**:
@@ -413,7 +413,7 @@ In every balanced cracking equation, **total carbon atoms and total hydrogen ato
 
 ### 3. Alkenes — Unsaturated Hydrocarbons
 - **Alkenes** are **unsaturated hydrocarbons** because they contain at least one **carbon–carbon double covalent bond ({{C=C}})**.
-- General formula of alkenes: **{{C_nH_{2n}}}** (2 fewer hydrogens than the matching alkane!).
+- General formula of alkenes: **{{C_{n}H_{2n}}}** (2 fewer hydrogens than the matching alkane!).
 - First three alkenes: **Ethene ({{C_2H_4}})**, **Propene ({{C_3H_6}})**, **Butene ({{C_4H_8}})** *(Note: there is NO 'methene' because a {{C=C}} double bond requires at least 2 carbon atoms!)*
 
 ### 4. Chemical Test for Alkenes (Bromine Water Test)
@@ -500,7 +500,7 @@ To distinguish an unsaturated **alkene** from a saturated **alkane**, shake the 
             "Conserve carbon atoms: {{14 - 8 = 6}} carbon atoms.",
             "Conserve hydrogen atoms: {{30 - 18 = 12}} hydrogen atoms.",
             "Write the formula of X: **{{C_6H_{12}}}** (hexene).",
-            "Check against alkene general formula {{C_nH_{2n}}}: when {{n = 6}}, {{2n = 12}} → matches {{C_6H_{12}}} ✓!",
+            "Check against alkene general formula {{C_{n}H_{2n}}}: when {{n = 6}}, {{2n = 12}} → matches {{C_6H_{12}}} ✓!",
           ],
           answer: "C₆H₁₂ (hexene), which fits CₙH₂ₙ.",
           yourTurn: {
@@ -546,7 +546,7 @@ To distinguish an unsaturated **alkene** from a saturated **alkane**, shake the 
       discovery: {
         problem:
           "Compare a Bunsen burner with its **air hole fully open** (roaring blue flame, clean beaker bottom) against the exact same gas burning with its **air hole closed** (flickering yellow flame that coats the bottom of a beaker in black soot!). Both burn the exact same methane gas — so why does closing the air hole create black soot and invisible deadly **carbon monoxide**?",
-        idea: "Closing the air hole starves the flame of **oxygen**, switching it from **complete combustion** (plenty of {{O_2}} → harmless {{CO_2 + H_2O}}) to **incomplete combustion** (limited {{O_2}} → toxic **carbon monoxide {{CO}}** and solid **carbon soot particulates {{C}}** + water)!",
+        idea: "Closing the air hole starves the flame of **oxygen**, switching it from **complete combustion** (plenty of {{O_2}} → {{CO_2 + H_2O}}, which are not poisonous) to **incomplete combustion** (limited {{O_2}} → toxic **carbon monoxide {{CO}}** and solid **carbon soot particulates {{C}}** + water)!",
       },
       body: `### 1. Complete vs Incomplete Combustion of Hydrocarbons
 Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
@@ -563,7 +563,7 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
 | Pollutant | Source | Environmental & Health Problems |
 |---|---|---|
 | **Carbon monoxide (CO)** | Incomplete combustion of carbon fuels (faulty boilers, car exhausts) | **Toxic, colourless, odourless gas** — binds very strongly to **haemoglobin** in red blood cells, stopping oxygen transport (can be fatal) |
-| **Particulates / Soot (C)** | Incomplete combustion (especially diesel engines & wood fires) | Causes **global dimming** (reflects sunlight), blackens buildings, and penetrates deep into lungs triggering **asthma & respiratory disease** |
+| **Particulates / Soot (C)** | Incomplete combustion (especially diesel engines & wood fires) | Causes **global dimming** (stops some sunlight reaching the ground), blackens buildings, and penetrates deep into lungs triggering **asthma & respiratory disease** |
 | **Sulfur dioxide (SO₂)** | Burning fossil fuels (coal, diesel) containing **sulfur impurities** | Dissolves in rainwater to form **acid rain** (kills fish/aquatic life, damages trees, corrodes limestone buildings & metal bridges) |
 | **Nitrogen oxides (NOₓ)** | High temperatures inside **car engines** make atmospheric **N₂ and O₂** react | Causes **acid rain**, photochemical smog, and triggers breathing problems / asthma |
 | **Greenhouse gases (CO₂, CH₄)** | Complete combustion of fossil fuels (CO₂); cattle farming, rice paddies & landfills (CH₄) | Trap outgoing infrared heat radiation → **enhanced greenhouse effect**, **global warming** & climate change (rising sea levels, extreme weather) |
@@ -600,32 +600,33 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
   <text x="166" y="174" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">Fuel + O₂ → CO + C (soot) + H₂O</text>
   <text x="166" y="192" text-anchor="middle" font-size="9.5" fill="var(--bad)">CO: toxic (blocks haemoglobin O₂)</text>
   <text x="166" y="208" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">C soot: global dimming &amp; asthma</text>
-  <text x="44" y="229" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--bad)">Air hole CLOSED</text>
+  <text x="49" y="229" text-anchor="middle" font-size="8.5" font-weight="700" fill="var(--bad)">Air hole CLOSED</text>
 
   <!-- RIGHT PANEL: Acid rain & Greenhouse -->
   <rect x="292" y="30" width="256" height="98" rx="10" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="1.5"/>
-  <text x="420" y="49" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">Acid Rain: SO₂ &amp; NOₓ</text>
-  <text x="420" y="68" text-anchor="middle" font-size="9.5" fill="var(--ink)">SO₂: sulfur impurities inside coal/diesel</text>
-  <text x="420" y="84" text-anchor="middle" font-size="9.5" fill="var(--ink)">NOₓ: air N₂ + O₂ inside hot car engines</text>
-  <text x="420" y="102" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bad)">Dissolve in clouds → kills aquatic life,</text>
-  <text x="420" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bad)">damages trees &amp; corrodes stone/metal</text>
+  <text x="420" y="46" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">Acid Rain: SO₂ &amp; NOₓ</text>
+  <text x="420" y="62" text-anchor="middle" font-size="9.5" fill="var(--ink)">SO₂: sulfur impurities inside coal/diesel</text>
+  <text x="420" y="76" text-anchor="middle" font-size="9.5" fill="var(--ink)">NOₓ: air N₂ + O₂ inside hot car engines</text>
+  <text x="420" y="91" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bad)">Dissolve in clouds → kills aquatic life,</text>
+  <text x="420" y="104" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bad)">damages trees &amp; corrodes stone/metal</text>
+  <text x="420" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--brand)">Solutions: low-sulfur fuel, catalytic converters</text>
 
   <rect x="292" y="138" width="256" height="100" rx="10" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.5"/>
   <text x="420" y="157" text-anchor="middle" font-size="11" font-weight="700" fill="var(--brand)">Greenhouse Effect: CO₂ &amp; CH₄</text>
   <text x="420" y="176" text-anchor="middle" font-size="9.5" fill="var(--ink)">Short-wave sunlight warms Earth's surface</text>
   <text x="420" y="192" text-anchor="middle" font-size="9.5" fill="var(--ink)">Greenhouse gases trap outgoing IR heat</text>
-  <text x="420" y="210" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--brand)">Solutions: catalytic converters, low-S</text>
-  <text x="420" y="224" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--brand)">fuels, renewables &amp; electric transport</text>
+  <text x="420" y="210" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--brand)">Solutions: renewables, electric transport,</text>
+  <text x="420" y="224" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--brand)">better insulation &amp; hydrogen fuel cells</text>
 </svg>`,
       diagramCaption:
         "Left: Oxygen supply controls whether burning hydrocarbons produces CO₂ + H₂O (complete) or toxic CO + soot (incomplete). Right: Major atmospheric pollutants and how engineers reduce emissions.",
       whyItWorks:
-        "Carbon monoxide is uniquely dangerous because it is **colourless and odourless** (giving zero warning) and binds to **haemoglobin** roughly 200 times more tightly than oxygen does! Meanwhile, nitrogen oxides ({{NO_x}}) do **NOT** come from nitrogen inside petrol — they form because the extreme spark-ignition heat inside a car engine forces nitrogen ({{N_2}}, 78% of air) and oxygen ({{O_2}}, 21% of air) from the surrounding air to react together!",
+        "Carbon monoxide is especially dangerous because it is **colourless and odourless** (giving zero warning) and binds to **haemoglobin** roughly 200 times more tightly than oxygen does! Meanwhile, nitrogen oxides ({{NO_x}}) do **NOT** come from nitrogen inside petrol — they form because the extreme spark-ignition heat inside a car engine forces nitrogen ({{N_2}}, 78% of air) and oxygen ({{O_2}}, 21% of air) from the surrounding air to react together!",
       keyPoints: [
         "Complete combustion (excess O₂): hydrocarbon + oxygen → carbon dioxide + water.",
         "Incomplete combustion (limited O₂): produces toxic carbon monoxide (CO, blocks O₂ transport by haemoglobin) and soot particulates (C, global dimming & breathing issues).",
         "Sulfur dioxide (SO₂, from sulfur impurities in fossil fuels) and nitrogen oxides (NOₓ, from N₂ + O₂ in hot car engines) dissolve in rainwater to cause acid rain.",
-        "Greenhouse gases (CO₂ and CH₄) trap outgoing infrared radiation, driving global warming; catalytic converters, low-sulfur fuels, and renewables reduce emissions.",
+        "Greenhouse gases (CO₂ and CH₄) trap outgoing infrared radiation, driving global warming; renewables and electric transport cut them. Low-sulfur fuels cut SO₂, and catalytic converters cut CO and NOₓ (not CO₂).",
       ],
       strategies: [
         "Never confuse the **sources** of SO₂ and NOₓ: SO₂ comes from **sulfur impurities in the fuel**; NOₓ comes from **nitrogen and oxygen in the AIR** reacting at high engine temperatures.",
@@ -670,7 +671,7 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
               "Name the toxic, colourless, odourless gas produced by incomplete combustion that binds to haemoglobin in red blood cells.",
             answer: {
               type: "text",
-              accept: ["carbon monoxide", "co"],
+              accept: ["carbon monoxide","co","carbon monoxide (co)"],
               display: "carbon monoxide",
             },
             solution:
@@ -823,7 +824,7 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
         title: "Jurong Island Oil Refineries, Singapore",
         emoji: "🏭",
         detail:
-          "Singapore is one of the world's top five petroleum refining and petrochemical hubs! Massive fractionating towers and steam crackers on Jurong Island separate crude oil into jet fuel for Changi Airport, ship bunker fuel, and ethene for plastics.",
+          "Singapore is one of the world's leading oil refining and petrochemical hubs! On Jurong Island, massive fractionating towers separate crude oil into fractions such as jet fuel for Changi Airport and ship bunker fuel, and steam crackers then break some fractions down to make ethene for plastics.",
       },
       {
         title: "Home Carbon Monoxide Detectors",
@@ -835,7 +836,7 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
         title: "Three-Way Catalytic Converters",
         emoji: "🚗",
         detail:
-          "Honeycomb ceramic blocks coated with platinum, rhodium, and palladium inside car exhausts provide a huge surface area to turn poisonous CO and smog-causing NOₓ into harmless N₂ and CO₂.",
+          "Honeycomb ceramic blocks coated with platinum, rhodium, and palladium inside car exhausts provide a huge surface area to turn poisonous CO and smog-causing NOₓ into N₂ and CO₂, which are not poisonous (though CO₂ is still a greenhouse gas).",
       },
       {
         title: "Low-Sulfur Marine & Road Fuels",
@@ -847,7 +848,7 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
         title: "Plastic Packaging from Cracked Alkenes",
         emoji: "♻️",
         detail:
-          "Ethene and propene produced by cracking heavy oil fractions are joined end-to-end (polymerisation) to manufacture poly(ethene) bags, pipes, and medical syringes.",
+          "Ethene and propene produced by cracking heavy oil fractions are joined end-to-end (polymerisation) to manufacture poly(ethene) bags and pipes, and poly(propene) medical syringes.",
       },
     ],
     videos: [
@@ -880,12 +881,12 @@ Burning fuels releases thermal energy by reacting hydrocarbons with oxygen:
       },
       {
         name: "Alkane General Formula",
-        formula: "{{C_nH_{2n+2}}}",
+        formula: "{{C_{n}H_{2n+2}}}",
         note: "Saturated hydrocarbons with single C–C bonds only (CH₄, C₂H₆, C₃H₈, C₄H₁₀).",
       },
       {
         name: "Alkene General Formula",
-        formula: "{{C_nH_{2n}}}",
+        formula: "{{C_{n}H_{2n}}}",
         note: "Unsaturated hydrocarbons containing a C=C double bond (C₂H₄, C₃H₆, C₄H₈).",
       },
       {

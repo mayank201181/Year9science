@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title: "All Year 9 Science Topics",
-  description: "Every Tanglin Year 9 Science topic across Paper 1 (Computer Systems) and Paper 2 (Algorithms, Programming & Logic).",
+  description: "Every Tanglin Year 9 Science topic across Scientific Skills, Biology, Chemistry and Physics.",
 };
 
 function TopicsFallback() {

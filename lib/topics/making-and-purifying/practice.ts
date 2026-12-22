@@ -236,11 +236,11 @@ export const practice: TopicPractice = {
         "Hold a strip of damp blue litmus paper inside the test tube of gas (in a fume cupboard). If chlorine is present, the litmus paper turns red first and then bleaches white.",
       markScheme: [
         {
-          point: "Use damp blue litmus paper",
+          point: "Use damp litmus paper (damp blue litmus shows both colour changes)",
           keywords: ["damp", "moist", "wet", "litmus"],
         },
         {
-          point: "Turns red and then bleaches white",
+          point: "Paper is bleached white (blue litmus turns red first)",
           keywords: ["bleach", "white"],
         },
       ],
@@ -394,7 +394,7 @@ export const practice: TopicPractice = {
             "Name the clear solution used to test for carbon dioxide gas.",
           answer: {
             type: "text",
-            accept: ["limewater", "lime water", "calcium hydroxide", "calcium hydroxide solution"],
+            accept: ["limewater","lime water","clear limewater","limewater solution","calcium hydroxide","calcium hydroxide solution","aqueous calcium hydroxide","ca(oh)2","limewater calcium hydroxide","limewater calcium hydroxide solution","limewater aqueous calcium hydroxide"],
             display: "limewater",
           },
           solution: [
@@ -413,7 +413,7 @@ export const practice: TopicPractice = {
             "In paper chromatography, what scientific term describes the **moving solvent** that carries dissolved dyes up the paper?",
           answer: {
             type: "text",
-            accept: ["mobile phase", "the mobile phase"],
+            accept: ["mobile phase","the mobile phase","mobile"],
             display: "mobile phase",
           },
           traps: [
@@ -559,18 +559,18 @@ export const practice: TopicPractice = {
           markScheme: [
             {
               point:
-                "Draw baseline in pencil because graphite is insoluble and will not run",
+                "First precaution with its reason, e.g. draw the baseline in pencil because graphite is insoluble and will not run",
               keywords: ["pencil", "graphite"],
             },
             {
               point:
-                "Keep solvent level below the baseline so spots do not wash into the beaker",
-              keywords: ["below", "underneath", "wash into"],
+                "Second, different precaution with its reason, e.g. keep the solvent level below the baseline so the spots do not wash into the beaker",
+              keywords: ["below","underneath","above the solvent","above the water","wash into"],
             },
             {
               point:
-                "Use a lid to prevent evaporation OR stop before solvent front reaches top edge",
-              keywords: ["lid", "evaporat", "solvent front", "top edge"],
+                "Third, different precaution with its reason, e.g. use a lid so the solvent does not evaporate; take the paper out before the solvent reaches the top so the front can be marked; keep the spots small and spaced so they do not run together",
+              keywords: ["lid","evaporat","solvent front","top edge","reaches the top","gets to the top","small spot","spots small","run together","overlap"],
             },
           ],
           hints: [
@@ -627,7 +627,7 @@ export const practice: TopicPractice = {
             "Name the salt produced when dilute nitric acid reacts with insoluble copper(II) oxide.",
           answer: {
             type: "text", exact: true,
-            accept: ["copper(ii) nitrate", "copper nitrate", "copper (ii) nitrate", "copper 2 nitrate"],
+            accept: ["copper(ii) nitrate","copper nitrate","copper (ii) nitrate","copper 2 nitrate","copper ii nitrate","copper(ii)nitrate","copper (2) nitrate","copper(2) nitrate"],
             display: "copper(II) nitrate",
           },
           solution: [
@@ -648,7 +648,7 @@ export const practice: TopicPractice = {
             "Name the ONLY other product besides magnesium chloride when dilute hydrochloric acid neutralises solid magnesium hydroxide.",
           answer: {
             type: "text",
-            accept: ["water", "h2o"],
+            accept: ["water","h2o","liquid water"],
             display: "water",
           },
           traps: [
@@ -944,16 +944,16 @@ export const practice: TopicPractice = {
           markScheme: [
             {
               point:
-                "Designed mixture with carefully measured proportions for a specific useful purpose",
+                "A mixture designed as a useful product, or made by mixing its parts in carefully measured proportions",
               keywords: ["designed mixture", "measured", "useful product"],
             },
             {
-              point: "Pigment provides colour",
+              point: "First component with its job, e.g. pigment gives the paint its colour",
               keywords: ["pigment", "colour", "color"],
             },
             {
               point:
-                "Binder holds the dry film OR solvent helps it spread and evaporates",
+                "Second, different component with its job, e.g. binder forms the dry film that sticks to the wall; solvent makes the paint easy to spread and then evaporates; additives prevent mould",
               keywords: ["binder", "solvent", "resin", "spread", "film"],
             },
           ],

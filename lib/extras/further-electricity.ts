@@ -71,16 +71,16 @@ export const extras: TopicExtras = {
         `<text x="190" y="108" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink)">1 kΩ</text>` +
         `<text x="142" y="108" font-size="10" text-anchor="end" fill="var(--ink-2)">Fixed R</text>` +
         `<text x="142" y="170" font-size="10" text-anchor="end" fill="var(--brand)" font-weight="700">LDR</text>` +
-        `<text x="270" y="171" font-size="13" font-weight="700" text-anchor="middle" fill="var(--good)">V</text><text x="234" y="170" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">V_out</text>` +
+        `<text x="270" y="171" font-size="13" font-weight="700" text-anchor="middle" fill="var(--good)">V</text><text x="234" y="170" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">V out</text>` +
         // Right side comparison cards
         `<rect x="314" y="50" width="224" height="72" rx="8" fill="var(--surface-2)" stroke="var(--line)" />` +
         `<text x="426" y="70" font-size="11" font-weight="700" text-anchor="middle" fill="var(--ink)">Daytime (Bright Light)</text>` +
         `<text x="426" y="88" font-size="10" text-anchor="middle" fill="var(--ink-2)">LDR resistance drops low (e.g. 200 Ω)</text>` +
-        `<text x="426" y="106" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">V_out = 2 V → Streetlamp stays OFF</text>` +
+        `<text x="426" y="106" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">V out = 2 V → Streetlamp stays OFF</text>` +
         `<rect x="314" y="136" width="224" height="72" rx="8" fill="var(--brand-soft)" stroke="var(--brand)" />` +
         `<text x="426" y="156" font-size="11" font-weight="700" text-anchor="middle" fill="var(--ink)">Night-time (Darkness)</text>` +
         `<text x="426" y="174" font-size="10" text-anchor="middle" fill="var(--ink-2)">LDR resistance rises high (e.g. 5 kΩ)</text>` +
-        `<text x="426" y="192" font-size="10" font-weight="700" text-anchor="middle" fill="var(--bad)">V_out = 10 V → Relay switches lamp ON!</text>` +
+        `<text x="426" y="192" font-size="10" font-weight="700" text-anchor="middle" fill="var(--bad)">V out = 10 V → Relay switches lamp ON!</text>` +
         `</svg>`,
       caption:
         "Because a larger resistor in a series pair takes a larger share of the supply voltage, an LDR automatically converts light level into a switching voltage.",

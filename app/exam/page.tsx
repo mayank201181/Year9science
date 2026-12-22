@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title: "Year 9 Science Mock Exam Papers",
-  description: "Full Year 9 Science Paper 1 (Computer Systems) and Paper 2 (Algorithms, Programming & Logic) non-calculator mock papers with topic-by-topic breakdown.",
+  description: "Four 45-minute Year 9 Science mock papers — Biology, Chemistry, Physics, and Combined Science & Practical Skills — calculator allowed, with a topic-by-topic breakdown.",
 };
 
 export default function ExamPage() {

@@ -227,7 +227,7 @@ export const guide: TopicGuide = {
         `<text x="96" y="200" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">8 V</text>` +
         `<text x="184" y="200" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">4 V</text>` +
         `<text x="140" y="224" font-size="10" text-anchor="middle" fill="var(--ink-2)">I same (2 A) · V splits (8+4 = 12 V)</text>` +
-        `<text x="140" y="239" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink)">R_total = 4 + 2 = 6 Ω</text>` +
+        `<text x="140" y="239" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink)">Total R = 4 + 2 = 6 Ω</text>` +
         // Divider
         `<line x1="280" y1="18" x2="280" y2="238" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 4" />` +
         // Right: Parallel
@@ -255,7 +255,7 @@ export const guide: TopicGuide = {
         `<text x="420" y="194" font-size="11" font-weight="700" text-anchor="middle" fill="var(--ink)">2 Ω</text>` +
         `<text x="484" y="185" font-size="10" font-weight="700" text-anchor="middle" fill="var(--good)">6 A (12 V)</text>` +
         `<text x="420" y="224" font-size="10" text-anchor="middle" fill="var(--ink-2)">V same (12 V) · I splits (3+6 = 9 A)</text>` +
-        `<text x="420" y="239" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink)">R_total = 12 ÷ 9 = 1.33 Ω (&lt; 2 Ω!)</text>` +
+        `<text x="420" y="239" font-size="10" font-weight="700" text-anchor="middle" fill="var(--ink)">Total R = 12 ÷ 9 = 1.33 Ω (&lt; 2 Ω!)</text>` +
         `</svg>`,
       diagramCaption:
         "Same 12 V supply and same 4 Ω & 2 Ω resistors: in series they add to 6 Ω (2 A); in parallel they give 1.33 Ω (9 A total).",
@@ -270,11 +270,11 @@ export const guide: TopicGuide = {
             "PD across 4 Ω resistor: {{V_1 = I * R_1 = 2 * 4 = 8}} V.",
             "PD across 2 Ω resistor: {{V_2 = I * R_2 = 2 * 2 = 4}} V. Sanity check: {{8 + 4 = 12}} V!",
           ],
-          answer: "R_total = 6 Ω, I = 2 A, V₁ = 8 V, V₂ = 4 V",
+          answer: "{{R_total}} = 6 Ω, I = 2 A, V₁ = 8 V, V₂ = 4 V",
           yourTurn: {
             question: "A 15 V battery is connected in series with a 3 Ω resistor and a 7 Ω resistor. Calculate the current flowing in the circuit (in amps).",
             answer: { type: "number", value: 1.5, display: "1.5 A" },
-            solution: "Total resistance R_total = 3 + 7 = 10 Ω. Current I = V ÷ R_total = 15 ÷ 10 = 1.5 A.",
+            solution: "Total resistance {{R_total = 3 + 7 = 10}} Ω. Current {{I = V / R_total = 15 / 10 = 1.5}} A.",
           },
         },
         {
@@ -287,7 +287,7 @@ export const guide: TopicGuide = {
             "Current in the 6 Ω branch: {{I_2 = 12 / 6 = 2}} A.",
             "Total current from the battery is the sum of branch currents: {{I_total = 3 + 2 = 5}} A.",
           ],
-          answer: "I₁ = 3 A, I₂ = 2 A, I_total = 5 A",
+          answer: "I₁ = 3 A, I₂ = 2 A, {{I_total}} = 5 A",
           yourTurn: {
             question:
               "Two lamps are connected in parallel across a 9 V battery. Branch 1 carries a current of 0.4 A and branch 2 carries a current of 0.6 A. Calculate the total current leaving the battery (in A).",

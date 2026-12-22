@@ -40,8 +40,8 @@ const SUBJECT_CARDS = [
     "title": "3. Chemistry: Periodic Table, Salts & Crude Oil",
     "badge": "Chemistry",
     "lines": [
-      "Group number = outer-shell electrons; Period number = number of electron shells. Group 1 reactivity **increases** down the group; Group 7 reactivity **decreases** down the group.",
-      "Pure substances have a **sharp, fixed** melting/boiling point. Chromatography: `Rf = distance moved by spot ÷ distance moved by solvent` (always `< 1`).",
+      "Group number = outer-shell electrons (except Group 0, where the outer shell is full); Period number = number of electron shells. Group 1 reactivity **increases** down the group; Group 7 reactivity **decreases** down the group.",
+      "Pure substances have a **sharp, fixed** melting/boiling point. Chromatography: `Rf = distance moved by spot ÷ distance moved by solvent` (always between 0 and 1).",
       "Crude oil is separated by **fractional distillation** (boiling point). **Cracking** breaks long alkanes into shorter alkanes + **alkenes** (turn orange bromine water colourless)."
     ]
   },
@@ -74,7 +74,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
         <div className="min-w-0">
           <div className="flex flex-wrap gap-2">
             <span className="chip border-0 bg-bad-soft text-bad">❌→✅ {totalTraps} Mark-Scheme Swaps</span>
-            <span className="chip border-0 bg-accent-soft text-warn">⚠️ {totalMistakes} Examiner Warnings</span>
+            <span className="chip border-0 bg-accent-soft text-warn">⚠️ {totalMistakes} Common Exam Mistakes</span>
             <span className="chip border-0 bg-brand-soft text-brand">📖 {totalFormulas} Key Rules &amp; Definitions</span>
           </div>
           <h1 className="mt-2 text-2xl font-black tracking-tight sm:text-3xl print:text-xl">
@@ -174,7 +174,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
               {showTraps && traps.length > 0 ? (
                 <div>
                   <h3 className="text-sm font-black uppercase tracking-wider text-bad">
-                    ❌ Never Write This → ✅ Write This Instead (CIE Mark-Scheme Precision)
+                    ❌ Never Write This → ✅ Write This Instead (Mark-Scheme Precision)
                   </h3>
                   <ul className="mt-2 space-y-2.5">
                     {traps.map((m, idx) => (
@@ -199,7 +199,7 @@ export function FormulasVault({ topics }: { topics: VaultTopicData[] }) {
 
               {showTraps && mistakes.length > 0 ? (
                 <div>
-                  <h3 className="text-xs font-black uppercase tracking-wider text-warn">⚠️ Examiner Report Warnings</h3>
+                  <h3 className="text-xs font-black uppercase tracking-wider text-warn">⚠️ Common Exam Mistakes</h3>
                   <ul className="mt-2 grid gap-2 sm:grid-cols-2">
                     {mistakes.map((x, idx) => (
                       <li key={idx} className="flex gap-2.5 rounded-xl border border-line bg-surface-2 p-3 text-sm">

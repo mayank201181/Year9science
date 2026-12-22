@@ -66,7 +66,9 @@ function BullseyeErrorLab() {
   const meanRadius =
     shots.reduce((s, p) => s + Math.hypot(p.ux - meanUx, p.uy - meanUy), 0) / shots.length;
 
-  const isAccurate = meanError <= 0.85;
+  // Judge the zero error from its setting, not from the sample mean: with only a few repeats,
+  // random scatter alone can leave the mean off-centre.
+  const isAccurate = Math.hypot(zeroError, zeroError * 0.45) <= 0.85;
   const isPrecise = meanRadius <= 1.05;
 
   const diagnosis =
@@ -99,7 +101,7 @@ function BullseyeErrorLab() {
           </span>
         ) : isAccurate && !isPrecise ? (
           <span>
-            <strong>Random error:</strong> individual shots scatter widely (low precision), yet positive and negative errors balance out so the <strong>mean crosshair</strong> stays close to the bullseye. Taking more repeats improves reliability.
+            <strong>Random error:</strong> individual shots scatter widely (low precision), but with no shift in one direction. Positive and negative errors tend to cancel, so with more repeats the <strong>mean crosshair</strong> settles close to the bullseye.
           </span>
         ) : (
           <span>
@@ -167,7 +169,7 @@ function BullseyeErrorLab() {
               </g>
 
               <text x={14} y={236} fontSize={10.5} fill="var(--ink-2)">
-                Centre = True value · Blue dots = Trials · Red + = Sample mean
+                Centre = True value · Dots = Trials · + = Sample mean
               </text>
             </svg>
           </div>
@@ -210,7 +212,7 @@ function BullseyeErrorLab() {
           <Readout
             label="Mean Error (Accuracy)"
             value={`${meanError.toFixed(2)} u`}
-            tone={isAccurate ? "good" : "bad"}
+            tone={meanError <= 0.85 ? "good" : "bad"}
           />
           <Readout
             label="Avg Spread (Precision)"
@@ -241,11 +243,12 @@ function BestFitAnomalyLab() {
 
   const yOffset = lineMode === "offset" ? 6 : 0;
   const concordant = BASE_POINTS.map((p) => ({ x: p.x, y: p.y + yOffset }));
-  const anomalyPoint = { x: 3, y: Math.max(1, 18.1 + yOffset - anomalyDrop) };
+  // At the end of the range, not the middle: a point at the mean x-value can never change the gradient.
+  const anomalyPoint = { x: 5, y: Math.max(1, 30.0 + yOffset - anomalyDrop) };
 
   const activePoints =
     excludeAnomaly === "include"
-      ? concordant.map((p) => (p.x === 3 ? anomalyPoint : p))
+      ? [...concordant, anomalyPoint]
       : concordant;
 
   // Least-squares linear fit y = m*x + c
@@ -269,17 +272,17 @@ function BestFitAnomalyLab() {
     <WidgetFrame
       title="Line of Best Fit & Anomaly Impact Explorer"
       tryThis={[
-        "Switch between **Exclude Anomaly** and **Include Anomaly** and drag **Anomaly offset** — watch how one unexcluded outlier tilts the line of best fit.",
+        "Switch between **Exclude Anomaly** and **Include Anomaly** and move the slider — watch how one unexcluded outlier tilts the line of best fit.",
         "Switch from **Proportional** to **Zero-error (+6 mm)** and check whether the line still passes through `(0, 0)`.",
       ]}
       caption={
         excludeAnomaly === "include" ? (
           <span>
-            <strong>Anomaly included:</strong> dragging the circled point into the fit bends the line away from the concordant points and changes both the gradient and intercept. Always circle and exclude confirmed anomalies!
+            <strong>Anomaly included:</strong> letting the circled point into the fit tilts the line away from the concordant points and changes both the gradient and the intercept. Always circle and exclude confirmed anomalies!
           </span>
         ) : isDirectlyProp ? (
           <span>
-            <strong>Directly proportional:</strong> excluding the anomaly leaves a straight line passing right through `(0, 0)` with gradient ≈ <strong>{slope.toFixed(1)} mm/N</strong>.
+            <strong>Directly proportional:</strong> excluding the anomaly leaves a straight line passing right through (0, 0) with gradient ≈ <strong>{slope.toFixed(1)} mm/N</strong>.
           </span>
         ) : (
           <span>
@@ -311,13 +314,13 @@ function BestFitAnomalyLab() {
         </div>
 
         <Slider
-          label="How far off-trend is the anomalous point at 3 N?"
+          label="How far off-trend is the anomalous point at 5 N?"
           value={anomalyDrop}
           min={4}
           max={16}
           step={1}
           onChange={setAnomalyDrop}
-          format={(v) => `−${v} mm below trend`}
+          format={(v) => `${v} mm below trend`}
         />
 
         <div className="rounded-xl border border-line bg-surface-2 p-2 min-w-0">

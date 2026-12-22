@@ -76,7 +76,7 @@ export const paper: ExamPaper = {
         "Think about gallium and germanium, which were discovered years after 1869 matching his predictions.",
       ],
       explanation:
-        "Mendeleev left gaps whenever the next known element did not match the group's properties, boldly predicting undiscovered elements (such as gallium and germanium) and their exact properties.",
+        "Mendeleev left gaps whenever the next known element did not match the group's properties, boldly predicting undiscovered elements (such as gallium and germanium) and many of their properties.",
     },
     {
       id: "exam-chem-q04",
@@ -136,7 +136,7 @@ export const paper: ExamPaper = {
       answerIndex: 1,
       hints: [
         "In Group 7 halogens, does reactivity increase or decrease going down the group (F → Cl → Br → I)?",
-        "A more reactive halogen displaces a less reactive halide ion from aqueous solution—what colour is aqueous bromine?",
+        "A more reactive halogen displaces a less reactive halogen from a solution of its salt—what colour is aqueous bromine?",
       ],
       explanation:
         "Halogen reactivity decreases down Group 7, so chlorine is more reactive than bromine. Chlorine displaces bromine from potassium bromide, turning the solution orange-brown.",
@@ -193,7 +193,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       topicId: "making-and-purifying",
       guideRef: "making-soluble-salts",
-      marks: 3,
+      marks: 4,
       question: "To prepare pure dry copper(II) sulfate crystals, a pupil warms dilute sulfuric acid and stirs in excess black copper(II) oxide powder. Explain why excess solid is used, how unreacted solid is separated, and how dry crystals are then obtained from the blue solution.",
       hints: [
         "Why add MORE copper(II) oxide than needed instead of leaving unreacted acid behind?",
@@ -201,12 +201,8 @@ export const paper: ExamPaper = {
         "Describe gentle evaporation to crystallisation point, cooling, and drying.",
       ],
       modelAnswer:
-        "Adding excess copper(II) oxide ensures that all of the sulfuric acid has completely neutralised so no acid contaminates the salt. Next, filter the mixture through filter paper in a funnel to remove the unreacted insoluble oxide, collecting the blue filtrate. Finally, gently heat the solution in an evaporating basin until half the water evaporates (crystallisation point), leave it to cool so crystals form, and pat the crystals dry between filter paper.",
-      markScheme: [
-        { point: "Explains excess base ensures all the acid reacts / is completely neutralised.", keywords: ["all the acid", "all of the", "neutralis", "completely react", "reacts completely"] },
-        { point: "Uses filtration (filter paper and funnel) to remove unreacted excess insoluble oxide.", keywords: ["filter", "filtration", "filtrate"] },
-        { point: "Gently evaporates part of the water to crystallisation point, cools to form crystals, and pats dry.", keywords: ["evaporat", "crystallis", "cool", "pat dry", "warm oven"] },
-      ],
+        "Adding excess copper(II) oxide ensures that all of the sulfuric acid is neutralised, so no acid contaminates the salt. Next, filter the mixture through filter paper in a funnel to remove the unreacted insoluble oxide, collecting the blue filtrate. Then gently heat the filtrate in an evaporating basin until about half the water has evaporated and crystals start to form (the crystallisation point), and leave it to cool so that more crystals form. Finally, pat the crystals dry between filter paper.",
+      markScheme: [{"point":"Explains excess base ensures all the acid reacts / is completely neutralised.","keywords":["all the acid","all of the","neutralis","completely react","reacts completely"]},{"point":"Uses filtration (filter paper and funnel) to remove unreacted excess insoluble oxide.","keywords":["filter","filtration","filtrate"]},{"point":"Heats the filtrate gently to evaporate some of the water (to the crystallisation point), then leaves it to cool so that crystals form (accept: leaves it somewhere warm so that the water evaporates slowly).","keywords":["evaporat","crystallis","crystalliz","cool"]},{"point":"Dries the crystals, e.g. pats them dry between filter paper or leaves them in a warm oven.","keywords":["pat dry","pat the crystals","pat them","blot","warm oven","an oven","dry the crystals","dry them","dry it","and dry","leave to dry","crystals to dry","dried","drying"]}],
     },
     {
       id: "exam-chem-q10",
@@ -364,7 +360,7 @@ export const paper: ExamPaper = {
       difficulty: "core",
       topicId: "oil-and-pollution",
       guideRef: "fractional-distillation-oil",
-      question: "Inside a crude-oil fractionating column (hot at the bottom, cool at the top), where do the shortest-chain fractions such as refinery gases and petrol condense and exit?",
+      question: "Inside a crude-oil fractionating column (hot at the bottom, cool at the top), where do the shortest-chain fractions such as refinery gases and petrol leave the column?",
       options: [
         "At the very hot bottom because short molecules have the highest boiling points",
         "Halfway down the middle because all hydrocarbons share the exact same boiling point",
@@ -513,19 +509,15 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       topicId: "scientific-skills",
       guideRef: "variables-fair-testing",
-      marks: 3,
+      marks: 4,
       question: "A pupil plans an investigation to test how changing the concentration of hydrochloric acid affects the time taken for a strip of magnesium ribbon to completely react. State the independent variable, the dependent variable, and TWO distinct control variables required for a fair test.",
       hints: [
         "Identify what is deliberately varied (IV) and what is measured with a stopwatch (DV).",
         "Give one control variable about the acid (such as volume or temperature) and a second distinct control variable about the magnesium (such as length, mass, or surface area).",
       ],
       modelAnswer:
-        "The independent variable is the concentration of hydrochloric acid, and the dependent variable is the time taken for the magnesium ribbon to completely dissolve. Two control variables are keeping the volume (and starting temperature) of acid constant in every trial, and using the same length/mass of magnesium ribbon every time.",
-      markScheme: [
-        { point: "Correctly identifies IV = concentration of acid AND DV = time taken for magnesium to react.", keywords: ["independent", "dependent"] },
-        { point: "Gives a valid control variable about the acid: volume of acid OR temperature of acid.", keywords: ["volume", "temperature"] },
-        { point: "Gives a distinct control variable about the magnesium: same length, mass, or surface area (or same stirring).", keywords: ["length", "mass", "surface area", "size", "stir"] },
-      ],
+        "The independent variable is the concentration of hydrochloric acid, and the dependent variable is the time taken for the magnesium ribbon to completely react. Two control variables are keeping the volume (and starting temperature) of acid constant in every trial, and using the same length/mass of magnesium ribbon every time.",
+      markScheme: [{"point":"Independent variable: the concentration of the hydrochloric acid.","keywords":["independent","iv"]},{"point":"Dependent variable: the time taken for the magnesium ribbon to react completely.","keywords":["the dependent variable","and dependent",". dependent",", dependent","; dependent",": dependent","acid dependent","concentration dependent","dv","time taken","time it takes","time for","time the","the time","stopwatch","how long"]},{"point":"One valid control variable, e.g. the volume or the starting temperature of the acid.","keywords":["volume","amount of acid","amount of hydrochloric","how much acid","length","mass","surface area","size","thickness","stir"]},{"point":"A second, different control variable, e.g. the length, mass or surface area of the magnesium ribbon, or how the mixture is stirred.","keywords":["temperature","length","mass","surface area","size","thickness","amount of magnesium","how much magnesium","stir"]}],
     },
     {
       id: "exam-chem-q25",

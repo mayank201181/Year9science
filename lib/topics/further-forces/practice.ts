@@ -768,7 +768,7 @@ export const practice: TopicPractice = {
           markScheme: [
             {
               point: "Trapped air inside the bottle was sealed at low mountain atmospheric pressure.",
-              keywords: ["low pressure", "lower pressure", "less dense"],
+              keywords: ["low pressure","lower pressure","pressure is low","pressure was low","less pressure","less dense"],
             },
             {
               point: "External atmospheric pressure at sea level is much higher (more air above).",
@@ -776,7 +776,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "The outside air pushes in harder than the trapped air pushes out (outside collisions outweigh inside ones), giving a net / unbalanced inward force.",
-              keywords: ["inward force", "unbalanced", "net force", "more frequent"],
+              keywords: ["inward force","force inward","unbalanced","net force","bigger force","greater force","pushes in","pushing in","push in","pushed in","pushes harder","push harder","pushes the bottle","pushes the side","pushes the wall","pushes on the","more frequent"],
             },
           ],
           commonError: "Saying 'the vacuum inside sucks the bottle in' — there is still low-pressure air inside, and it is the HIGHER OUTSIDE atmospheric pressure pushing inward that crushes it.",
@@ -862,7 +862,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 2,
           explanation:
-            "Your lower spine acts as a pivot. Pulling the toolbox closer shrinks the perpendicular distance {{d}}, directly reducing its turning moment ({{M = F * d}}) that your back muscles must balance.",
+            "Your lower spine acts as a pivot. Pulling the toolbox closer shrinks the perpendicular distance {{d}}, directly reducing the turning moment ({{M = F * d}}) that your back muscles must balance.",
           hints: [
             "Treat your lower back/spine as the pivot and apply {{M = F * d}}.",
             "Compare the perpendicular distance {{d}} when holding the toolbox near your chest versus at arm's length.",

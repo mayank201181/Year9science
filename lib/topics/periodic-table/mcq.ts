@@ -142,7 +142,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Think about what happened when gallium (1875) and germanium (1886) were later discovered.",
-          "Mendeleev prioritized keeping elements with matching chemical properties in the same vertical group.",
+          "Mendeleev prioritised keeping elements with matching chemical properties in the same vertical group.",
         ],
         explanation:
           "Mendeleev left gaps for undiscovered elements so known elements stayed aligned by chemical properties, and he accurately predicted the properties of missing elements like gallium and germanium.",
@@ -402,7 +402,7 @@ export const mcqPapers: Paper[] = [
           "Check what stays identical as you move vertically down any group (e.g., Li 2,1 → Na 2,8,1 → K 2,8,8,1).",
         ],
         explanation:
-          "Chemical reactions involve only outer-shell electrons because inner shells are buried close to the nucleus, so elements in the same vertical group share the same outer-electron count and react in the same family pattern. Saying they have the same number of shells is the classic Period vs Group mix-up.",
+          "Chemical reactions involve only outer-shell electrons because inner shells are buried close to the nucleus, and elements in the same vertical group have the same number of outer electrons, so they react in the same family pattern. Saying they have the same number of shells is the classic Period vs Group mix-up.",
       },
     ],
   },
@@ -588,7 +588,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Order of halogen reactivity from highest to lowest: F₂ > Cl₂ > Br₂ > I₂.",
-          "Look for the mixture where the ADDED halogen is LESS reactive than the halide already in the salt.",
+          "Look for the mixture where the ADDED halogen is LESS reactive than the halogen already in the salt.",
         ],
         explanation:
           "Iodine is less reactive than chlorine, so iodine cannot displace chloride ions from potassium chloride (I₂ + KCl → no reaction). In the other three mixtures, a more reactive halogen displaces a less reactive one.",
@@ -618,7 +618,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "group7-group0",
-        question: "Why is helium used instead of hydrogen to inflate weather balloons and airships?",
+        question: "Why is helium used instead of hydrogen to fill party balloons and airships?",
         options: [
           "Helium is denser than air and turns universal indicator purple",
           "Helium has low density and is completely non-flammable (inert)",
@@ -699,7 +699,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "group1-alkali-metals",
         question: "Why does sodium melt into a shiny sphere on cold water whereas lithium remains a solid piece?",
         options: [
-          "Sodium releases more heat faster and has a much lower melting point",
+          "Sodium gives out heat faster and has a much lower melting point",
           "Lithium is denser than water and sinks before it can absorb heat",
           "Sodium does not react with oxygen until water exceeds 181 °C",
           "Lithium hydroxide freezes water into ice around the metal surface",
@@ -839,7 +839,7 @@ export const mcqPapers: Paper[] = [
           "Mass number = protons + neutrons = 17 + 20.",
         ],
         explanation:
-          "17 protons identifies the element as chlorine (Z = 17), and 17 + 20 = 37 gives the isotope chlorine-37 (³⁷Cl). Calcium has 20 protons, not 20 neutrons!",
+          "17 protons identifies the element as chlorine (Z = 17), and 17 + 20 = 37 gives the isotope chlorine-37 (³⁷Cl). An atom needs 20 PROTONS to be calcium; 20 neutrons does not make it calcium!",
       },
       {
         id: "periodic-table-m3-q02",
@@ -976,10 +976,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "BOTH chlorine AND bromine displaced a halogen from KX!",
-          "Which halide ion lies BELOW both Cl₂ and Br₂ in Group 7 so both can displace it (producing brown aqueous iodine)?",
+          "Which halogen lies BELOW both chlorine and bromine in Group 7, so that both can displace it from its salt and turn the solution brown?",
         ],
         explanation:
-          "Because bromine (Br₂) displaced a halogen from KX, the unknown halide must be LESS reactive than bromine — namely iodide (I⁻). Both Cl₂ and Br₂ displace brown aqueous I₂ from KI.",
+          "Because bromine (Br₂) displaced a halogen from KX, that halogen must be LESS reactive than bromine, so it is iodine and KX is potassium iodide. Both Cl₂ and Br₂ displace brown aqueous I₂ from KI.",
       },
       {
         id: "periodic-table-m3-q09",
@@ -1146,7 +1146,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "mendeleev-layout",
-        question: "Aluminium (directly above gallium) has a density of 2.7 g/cm³ and indium (directly below gallium) has a density of 7.3 g/cm³. Using Mendeleev's midpoint method, what is the estimated density of gallium?",
+        question: "Aluminium (directly above gallium) has a density of 2.7 g/cm³ and indium (directly below gallium) has a density of 7.3 g/cm³. Using the midpoint of these two values, what is the estimated density of gallium?",
         options: [
           "5.0 g/cm³",
           "4.6 g/cm³",
@@ -1159,7 +1159,7 @@ export const mcqPapers: Paper[] = [
           "Add 2.7 + 7.3 first, then divide by 2.",
         ],
         explanation:
-          "Taking the midpoint gives (2.7 + 7.3) ÷ 2 = 10.0 ÷ 2 = 5.0 g/cm³. Students often subtract instead of averaging (7.3 − 2.7 = 4.6) or forget to divide the sum 10.0 by 2.",
+          "Taking the midpoint gives (2.7 + 7.3) ÷ 2 = 10.0 ÷ 2 = 5.0 g/cm³. This is only a rough estimate: Mendeleev also used the elements on each side and predicted about 5.9, very close to the true value. Students often subtract instead of averaging (7.3 − 2.7 = 4.6) or forget to divide the sum 10.0 by 2.",
       },
       {
         id: "periodic-table-m3-q18",
@@ -1487,7 +1487,7 @@ export const mcqPapers: Paper[] = [
           "Picture the stepped diagonal line near boron/aluminium — metals fill everything to its left and across the centre.",
         ],
         explanation:
-          "Around three-quarters of all known chemical elements are metals, occupying the entire left side and central transition-metal block of the Periodic Table. Students often guess one-half because familiar everyday gases (O₂, N₂, CO₂) make non-metals seem more numerous than they are.",
+          "Around three-quarters of all known chemical elements are metals, occupying the entire left side and central transition-metal block of the Periodic Table. Students often guess one-half because familiar gases such as oxygen and nitrogen make non-metals seem more numerous than they are.",
       },
       {
         id: "periodic-table-m4-q14",
@@ -1619,7 +1619,7 @@ export const mcqPapers: Paper[] = [
           "Each step adds a new electron shell while keeping outer electrons fixed at 1",
           "Each step removes a proton from the nucleus until zero charge remains",
           "Each step replaces solid metallic atoms with heavier radioactive isotopes",
-          "Each step adds one proton and one electron to the same 3rd shell until it is full at 8",
+          "Each step adds one proton to the nucleus and one electron to the 3rd shell, until it holds 8",
         ],
         answerIndex: 3,
         hints: [
@@ -1842,7 +1842,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "group1-alkali-metals",
-        question: "A student adds 3.5 g of lithium to 80.0 g of water in an open beaker sitting on a balance. After fizzing stops, the balance reads 83.0 g. Why did the reading drop by 0.5 g?",
+        question: "Suppose 3.5 g of lithium reacts with 80.0 g of water in an open beaker sitting on a balance. After fizzing stops, the balance reads 83.0 g. Why did the reading drop by 0.5 g?",
         options: [
           "0.5 g of lithium atoms were destroyed during the exothermic chemical reaction",
           "0.5 g of hydrogen gas (H₂) formed and escaped into the air from the open beaker",
@@ -2161,7 +2161,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Check Group 7 reactivity order: Cl₂ > Br₂ > I₂.",
-          "Compare Br₂ against Cl⁻ in Tube 1, and Br₂ against I⁻ in Tube 2.",
+          "Compare bromine with chlorine (the halogen in NaCl) for Tube 1, and bromine with iodine (the halogen in NaI) for Tube 2.",
         ],
         explanation:
           "Because reactivity decreases down Group 7 (Cl₂ > Br₂ > I₂), bromine cannot displace more reactive chlorine in Tube 1 (no reaction), but CAN displace less reactive iodine in Tube 2 (Br₂ + 2NaI → 2NaBr + I₂), turning Tube 2 brown. Predicting a reaction in Tube 1 reverses Group 7's reactivity trend.",
@@ -2173,7 +2173,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "group7-group0",
         question: "Which row correctly matches three Group 7 halogens (or their ions) to their everyday public-health uses?",
         options: [
-          "Fluoride strengthens tooth enamel · trace chlorine disinfects water · iodine sterilises wounds",
+          "Fluoride strengthens tooth enamel · trace chlorine disinfects water · iodine is an antiseptic for wounds",
           "Fluoride fills party balloons · chlorine prevents bulbs burning · iodine powers phone batteries",
           "Fluoride neutralises acid rain · chlorine makes glowing shop signs · iodine forms bronze wires",
           "Fluoride melts tungsten metal · chlorine turns airships buoyant · iodine softens drinking water",
@@ -2184,7 +2184,7 @@ export const mcqPapers: Paper[] = [
           "Watch out for distractors that sneak in Group 0 noble gas uses (balloons, bulbs, signs) or lithium batteries!",
         ],
         explanation:
-          "Fluoride ions (F⁻) strengthen tooth enamel against decay, trace chlorine (Cl₂) disinfects drinking water and swimming pools, and iodine solutions sterilise hospital wounds. Mixing up halogen uses with noble-gas uses (helium balloons, neon signs, argon bulbs) is a common distractor trap.",
+          "Fluoride ions (F⁻) strengthen tooth enamel against decay, trace chlorine (Cl₂) disinfects drinking water and swimming pools, and iodine solutions are antiseptics used on wounds. Mixing up halogen uses with noble-gas uses (helium balloons, neon signs, argon bulbs) is a common distractor trap.",
       },
       {
         id: "periodic-table-m6-q08",

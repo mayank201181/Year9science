@@ -256,7 +256,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "A root hair cell has a long projection that gives a large surface area to absorb water and minerals faster. It has a thin cell wall for a short diffusion distance (and many mitochondria for active transport). It contains no chloroplasts because it grows in the dark where photosynthesis cannot occur.",
-          markScheme: [{"point":"First adaptation with its reason, normally the long finger-like projection (large surface area for faster absorption)","keywords":["surface area","projection","extension"]},{"point":"Second, different adaptation with its reason: thin cell wall (short distance to cross), many mitochondria (energy for active transport), large vacuole of concentrated sap (water keeps entering by osmosis) or no chloroplasts (no light underground)","keywords":["thin","mitochondria","active transport","vacuole"]},{"point":"Third, different adaptation with its reason: another one from thin cell wall, many mitochondria, large vacuole or no chloroplasts","keywords":["no chloroplast","no chloroplasts","lack chloroplasts","without chloroplasts","dark"]}],
+          markScheme: [{"point":"First adaptation with its reason, normally the long finger-like projection (large surface area for faster absorption)","keywords":["surface area","projection","extension"]},{"point":"Second, different adaptation with its reason: thin cell wall (short distance to cross), many mitochondria (energy for active transport), large vacuole of concentrated sap (water keeps entering by osmosis) or no chloroplasts (no light underground)","keywords":["thin","vacuole"]},{"point":"Third, different adaptation with its reason: another one from thin cell wall, many mitochondria, large vacuole or no chloroplasts","keywords":["mitochondria","active transport","no chloroplast","no chloroplasts","lack chloroplasts","without chloroplasts","dark"]}],
           commonError: "Writing that root hair cells contain chloroplasts or forgetting to state WHY a long hair helps (large surface area).",
         },
         {
@@ -745,7 +745,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Insect-pollinated flowers have large, bright petals and nectar to attract insects, whereas wind-pollinated flowers have small, dull petals with no nectar because wind does not need attracting. Insect-pollinated pollen is sticky or spiky to cling to insects, whereas wind-pollinated flowers release vast quantities of light, smooth pollen caught by large feathery stigmas dangling in the breeze.",
-          markScheme: [{"point":"First difference stated for both types of flower, e.g. large bright petals, scent or nectar compared with small dull petals and no nectar","keywords":["bright","nectar","scent","dull"]},{"point":"Explains how that first feature suits insects or wind, e.g. colour, scent and nectar attract insects, or wind does not need attracting","keywords":["attract"]},{"point":"Second, different difference stated for both types of flower, e.g. sticky or spiky pollen compared with light smooth pollen, anthers inside compared with dangling outside, or a small sticky stigma compared with a large feathery one","keywords":["sticky","spiky","smooth","lightweight","feathery","dangling","hang","enclosed"]},{"point":"Explains how that second feature suits insects or wind, e.g. sticky pollen clings to insects, light pollen floats on air, or feathery stigmas catch pollen from the air","keywords":["catch","caught","cling","airborne","breeze","brush","float","shake"]}],
+          markScheme: [{"point":"First difference stated for both types of flower, e.g. large bright petals, scent or nectar compared with small dull petals and no nectar","keywords":["bright","colourful","petal","nectar","scent","dull"]},{"point":"Explains how that first feature suits insects or wind, e.g. colour, scent and nectar attract insects, or wind does not need attracting","keywords":["attract"]},{"point":"Second difference (not the same one again), stated for both types of flower, e.g. sticky or spiky pollen compared with light smooth pollen, anthers inside compared with dangling outside, or a small sticky stigma compared with a large feathery one","keywords":["sticky","spiky","smooth","lightweight","feathery","dangling","hang","enclosed"]},{"point":"Explains how that second feature suits insects or wind, e.g. sticky pollen clings to insects, light pollen floats on air, or feathery stigmas catch pollen from the air","keywords":["catch","caught","cling","airborne","breeze","brush","float","shake"]}],
           commonError: "Listing structures without explaining HOW each adaptation assists wind or insects.",
         },
         {
@@ -792,7 +792,7 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           guideRef: "reproduction-fieldwork",
-          question: "Describe how Year 9 students should plan and carry out a valid fieldwork investigation to test whether *Mimosa* abundance changes from under a shaded tree canopy out into an open sunny field. Include what they should measure at each point and how to make the results reliable. [4 marks]",
+          question: "Describe how Year 9 students should plan and carry out a valid fieldwork investigation to test whether *Mimosa* abundance changes from under a shaded tree canopy out into an open sunny field. Include what they should record about the plants, which abiotic (non-living) factor they should measure at each point, and how to make the results reliable. [4 marks]",
           marks: 4,
           hints: [
             "Name the correct systematic sampling technique for a gradient.",
@@ -804,7 +804,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Use a belt transect / lay a tape measure from shade into open sun", keywords: ["transect", "tape measure", "gradient"] },
             { point: "Place a quadrat at regular intervals and count plants or record percentage cover", keywords: ["regular intervals", "quadrat", "percentage cover", "count"] },
-            { point: "Measure light intensity with a light meter (or lux meter) at each station", keywords: ["light meter", "light intensity", "lux"] },
+            { point: "Measure light intensity at each station, e.g. with a light meter", keywords: ["light meter", "light intensity", "lux"] },
             { point: "Repeat parallel transects and calculate a mean to improve reliability", keywords: ["repeat", "parallel", "mean", "reliable", "reliability"] },
           ],
           commonError: "Choosing random quadrats instead of a belt transect when investigating a clear abiotic gradient.",
@@ -983,7 +983,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "reproduction-fieldwork",
       strategy: "Work backwards from a target population estimate",
-      question: "A rectangular forest plot is 25 m long and 16 m wide. Ecologists estimate that there are 7200 ferns in the plot using twenty 0.5 m × 0.5 m random quadrats. What was the mean number of ferns per quadrat?",
+      question: "A rectangular forest plot is 25 m long and 16 m wide. Using twenty 0.5 m × 0.5 m random quadrats, ecologists estimate that there are 7200 ferns in the plot. What was the mean number of ferns per quadrat?",
       answer: { type: "number", value: 4.5, display: "4.5" },
       traps: [
         { spec: { type: "number", value: 18 }, feedback: "18 is the mean number of ferns per 1 m² — each quadrat is only 0.25 m², so divide 18 by 4!" },

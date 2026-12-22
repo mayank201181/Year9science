@@ -68,8 +68,8 @@ function AtomShellBuilder() {
           <strong>
             {el.name}-{massNumber} ({el.sym})
           </strong>{" "}
-          has <strong>{el.z} protons</strong>, <strong>{neutrons} neutrons</strong>, and{" "}
-          <strong>{el.z} electrons</strong> arranged as <strong>{configText}</strong> ({el.period} shell
+          has <strong>{el.z} proton{el.z === 1 ? "" : "s"}</strong>, <strong>{neutrons} neutron{neutrons === 1 ? "" : "s"}</strong>, and{" "}
+          <strong>{el.z} electron{el.z === 1 ? "" : "s"}</strong> arranged as <strong>{configText}</strong> ({el.period} shell
           {el.period === 1 ? "" : "s"} → Period {el.period}; Group {el.group}). {el.note}
           {isIsotopeVariant
             ? " Changing neutrons creates a different isotope — mass number changes, but electron shells and chemical reactivity stay identical!"
@@ -308,7 +308,9 @@ function GroupReactionBench() {
     equation7 = `${halogen.replace("2", "₂")} + 2${salt} → 2${prodSalt} + ${displaced.replace("2", "₂")}`;
     explanation7 = `${halogen.replace("2", "₂")} sits higher in Group 7 than ${displaced.replace("2", "₂")}, so it pulls an electron more strongly and displaces ${displaced.replace("2", "₂")}!`;
   } else {
-    tubeColour = halogen === "Cl2" ? "#dcfce7" : halogen === "Br2" ? "#fde68a" : "#d97706";
+    // Nothing is displaced, so the tube just keeps the colour of the halogen water that was added.
+    tubeColour = halogen === "Cl2" ? "#dcfce7" : halogen === "Br2" ? "#f59e0b" : "#92400e";
+    outcomeTitle = `No reaction: stays ${halogen === "Cl2" ? "pale green" : halogen === "Br2" ? "orange" : "brown"}`;
   }
 
   return (
@@ -458,7 +460,7 @@ function GroupReactionBench() {
                 {aInfo.shells} shells · m.p. {aInfo.mp} °C
               </text>
               <text x="388" y="195" fontSize="9.5" textAnchor="middle" fill="var(--ink-2)">
-                {alkali === "K" ? "Furthest e⁻ → lost fastest!" : alkali === "Na" ? "Medium radius → melts & whizzes" : "Closest e⁻ → gentle steady fizz"}
+                {alkali === "K" ? "Furthest e⁻ → lost most easily!" : alkali === "Na" ? "Further e⁻ → lost more easily" : "Closest e⁻ → hardest to lose"}
               </text>
             </svg>
           ) : (
@@ -520,7 +522,7 @@ function GroupReactionBench() {
                 );
               })}
               <text x="356" y="194" fontSize="10" fontWeight="700" textAnchor="middle" fill={displaces ? "var(--good)" : "var(--bad)"}>
-                {displaces ? "Higher halogen displaces lower halide!" : "Cannot displace a more (or equally) reactive halide."}
+                {displaces ? "Higher halogen displaces the lower one!" : "Not higher in the group: no displacement."}
               </text>
             </svg>
           )}

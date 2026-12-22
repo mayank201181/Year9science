@@ -93,7 +93,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains the voltmeter sits in parallel so that it measures the potential difference between the two ends of the component (energy per coulomb between two points).",
-            keywords: ["energy per coulomb","two ends","two points","across the component","potential difference across","potential difference between","voltage across"],
+            keywords: ["energy per coulomb","two ends","two points","before and after","either side","across the component","potential difference across","potential difference between","voltage across"],
           },
           {
             point: "Explains the voltmeter's high resistance stops current from diverting through the meter.",
@@ -112,7 +112,7 @@ export const morePapers: Paper[] = [
         question:
           "Compare the rules for current, potential difference, and total resistance in a series circuit versus a parallel circuit made of two resistors.",
         hints: [
-          "Address each of the three electrical quantities (I, V, and R_total) separately for both layouts.",
+          "Address each of the three electrical quantities (I, V and {{R_total}}) separately for both layouts.",
           "Recall which quantity stays identical and which quantity splits in each circuit type.",
         ],
         modelAnswer:
@@ -151,7 +151,7 @@ export const morePapers: Paper[] = [
           "(a) Because the resistors are in series, total resistance adds: {{R_total = 5 + 4 = 9}} Ω. (b) Circuit current is {{I = V / R_total = 18 / 9 = 2}} A everywhere in the loop. (c) Across the 5 Ω resistor, {{V_1 = 2 * 5 = 10}} V; across the 4 Ω resistor, {{V_2 = 2 * 4 = 8}} V. Numerical check: {{10 + 8 = 18}} V, matching the supply exactly.",
         markScheme: [
           {
-            point: "Calculates total series resistance R_total = 5 + 4 = 9 Ω.",
+            point: "Calculates total series resistance {{R_total = 5 + 4 = 9}} Ω.",
             keywords: ["= 9", "9 ω", "9 ohm"],
           },
           {
@@ -187,19 +187,19 @@ export const morePapers: Paper[] = [
           "(a) Each parallel branch receives the full 30 V, so the 15 Ω branch carries {{I_1 = 30 / 15 = 2}} A and the 30 Ω branch carries {{I_2 = 30 / 30 = 1}} A. (b) Total current leaving the battery equals the sum of branch currents: {{I_total = 2 + 1 = 3}} A. (c) Combined resistance is {{R_total = 30 / 3 = 10}} Ω, which is smaller than the smallest branch resistor (15 Ω).",
         markScheme: [
           {
-            point: "Calculates current in the 15 Ω branch: I_1 = 30 ÷ 15 = 2 A.",
+            point: "Calculates current in the 15 Ω branch: {{I_1 = 30 / 15 = 2}} A.",
             keywords: ["= 2", "2 a", "2 amp"],
           },
           {
-            point: "Calculates current in the 30 Ω branch: I_2 = 30 ÷ 30 = 1 A.",
+            point: "Calculates current in the 30 Ω branch: {{I_2 = 30 / 30 = 1}} A.",
             keywords: ["= 1", "1 a", "1 amp"],
           },
           {
-            point: "Sums branch currents to obtain total battery current I_total = 3 A.",
+            point: "Sums branch currents to obtain total battery current {{I_total = 3}} A.",
             keywords: ["= 3", "3 a", "3 amp"],
           },
           {
-            point: "Calculates combined parallel resistance R_total = 30 ÷ 3 = 10 Ω.",
+            point: "Calculates combined parallel resistance {{R_total = 30 / 3 = 10}} Ω.",
             keywords: ["= 10", "10 ω", "10 ohm"],
           },
         ],
@@ -224,15 +224,15 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "States that the current in each original resistor stays the same (1 A).",
-            keywords: ["unchanged","stays the same","same current","1 a"],
+            keywords: ["unchanged","stays the same","stay the same","remains the same","remain the same","same current","not change","n't change","no change","at 1 a","still 1 a","not affected","n't affected"],
           },
           {
             point: "Explains that each original resistor still has the full 10 V across it (every parallel branch gets the full supply voltage).",
-            keywords: ["full 10 v","still 10 v","still has 10 v","same voltage","same potential difference"],
+            keywords: ["full 10 v","still 10 v","has 10 v","have 10 v","gets 10 v","get 10 v","10 v across","same voltage","voltage across","voltage is the same","voltage stays the same","same potential difference","potential difference across","pd across","p.d. across","full voltage","full supply","supply voltage"],
           },
           {
-            point: "States that the total current increases (from 2 A to 3 A) because the third branch is an extra pathway carrying another 1 A.",
-            keywords: ["3 a","extra pathway","increases from 2","increases"],
+            point: "States that the total current increases (from 2 A to 3 A) because the third branch is an extra path for the current (accept: it adds another 1 A, or the total resistance is now smaller).",
+            keywords: ["3 a","increase","goes up","rises","more current","larger current","bigger current","gets bigger","extra path","another path","extra branch"],
           },
         ],
         commonError:
@@ -327,11 +327,11 @@ export const morePapers: Paper[] = [
             keywords: ["= 8", "8 ω", "8 ohm"],
           },
           {
-            point: "Adds 4 Ω in series to get total resistance R_total = 12 Ω.",
+            point: "Adds 4 Ω in series to get total resistance {{R_total = 12}} Ω.",
             keywords: ["= 12", "12 ω", "12 ohm"],
           },
           {
-            point: "Calculates total battery current I_total = 24 ÷ 12 = 2 A.",
+            point: "Calculates total battery current {{I_total = 24 / 12 = 2}} A.",
             keywords: ["= 2", "2 a", "2 amp"],
           },
           {
@@ -409,7 +409,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains that heating a metal makes its lattice ions vibrate more (no need to say that its number of free electrons is fixed).",
-            keywords: ["fixed", "vibrate", "lattice ions", "metal ions"],
+            keywords: ["vibrat","lattice ions","metal ions"],
           },
           {
             point: "Links increased vibrations in the metal to more frequent electron collisions.",
@@ -417,7 +417,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains that heating an NTC thermistor (a semiconductor) frees many extra charge carriers (no need to compare this with the vibrations).",
-            keywords: ["semiconductor", "charge carriers", "frees", "outweighing"],
+            keywords: ["semiconductor","charge carrier","frees","freed","break free","set free","releases more","electrons are released","extra electrons","more free electrons"],
           },
         ],
         commonError:
@@ -441,11 +441,11 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "States that rising temperature causes the NTC thermistor's resistance to fall sharply.",
-            keywords: ["falls sharply", "resistance falls", "resistance decreases", "resistance drops"],
+            keywords: ["falls sharply","resistance falls","resistance decreases","resistance drops","resistance goes down","resistance is low","resistance gets lower","of the thermistor falls","of the thermistor decreases","of the thermistor drops","of the thermistor goes down","of the thermistor is low","low resistance","lower resistance","less resistance"],
           },
           {
             point: "Explains that total series resistance drops so circuit current increases (or that the fixed resistor is now a bigger fraction of the total resistance).",
-            keywords: ["current increases","current rises","larger current","total series resistance drops","fraction of the total","proportion of the total"],
+            keywords: ["current increases","current rises","current goes up","circuit increases","circuit rises","circuit goes up","circuit gets bigger","larger current","bigger current","higher current","more current","total series resistance drops","total resistance","fraction of the total","proportion of the total"],
           },
           {
             point: "Explains that the fixed resistor takes a larger share of the 12 V supply (since V = I × R with higher I).",
@@ -520,7 +520,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Explains that the lower current heats the wires less, giving one practical advantage (any one of: cooler cable, thinner or lighter cable, less energy wasted).",
-            keywords: ["less unwanted heat","less heat","heating","thinner","cooler","lighter","less energy"],
+            keywords: ["less unwanted heat","less heat","less hot","as hot","heating","overheat","thinner","cooler","lighter","less energy","wasted"],
           },
         ],
         commonError:

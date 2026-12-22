@@ -274,7 +274,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 0,
       hints: [
-        "An ammeter counts the charge flowing through a component, so the same current must pass through it.",
+        "An ammeter measures how much charge flows through a component each second, so the same current must pass through it.",
         "A voltmeter compares electrical potential energy before and after a component.",
       ],
       explanation:
@@ -316,7 +316,7 @@ export const paper: ExamPaper = {
       topicId: "scientific-skills",
       guideRef: "variables-fair-testing",
       question:
-        "A student wraps four identical metal beakers in different insulating materials (wool, bubble wrap, foil and cotton), pours 150 cm³ of 80 °C water into each, and records the temperature drop after 10 minutes. Which row correctly identifies the independent and dependent variables?",
+        "A student wraps four identical metal beakers in different materials (wool, bubble wrap, foil and cotton), pours 150 cm³ of 80 °C water into each, and records the temperature drop after 10 minutes. Which row correctly identifies the independent and dependent variables?",
       options: [
         "Independent: temperature drop; dependent: type of material",
         "Independent: volume of water; dependent: temperature drop",
@@ -597,7 +597,7 @@ export const paper: ExamPaper = {
       guideRef: "moments-hookes-law",
       diagram: HOOKES_GRAPH_SVG,
       question:
-        "The force–extension graph for a steel spring is shown above. Using the straight-line (elastic) region of the graph, calculate the spring constant k of the spring, in N/m.",
+        "The force–extension graph for a steel spring is shown below. Using the straight-line region of the graph, calculate the spring constant k of the spring, in N/m.",
       answer: { type: "number", value: 80, display: "80 N/m" },
       traps: [
         {
@@ -606,7 +606,7 @@ export const paper: ExamPaper = {
         },
         {
           spec: { type: "number", value: 65.7, tolerance: 0.5 },
-          feedback: "Only use points on the linear region up to the limit of proportionality (8 N), not the curved plastic region.",
+          feedback: "Only use points on the linear region up to the limit of proportionality (8 N), not the curved part beyond it.",
         },
       ],
       hints: [
@@ -641,7 +641,7 @@ export const paper: ExamPaper = {
         "Both branches still get the full 6 V from the battery, so current flows through both branches simultaneously.",
       ],
       explanation:
-        "Adding a resistor **in parallel** gives charge an extra path, so **total resistance decreases** (from 12 Ω down to 6 Ω) and **total current increases** (from 0.5 A up to 1.0 A). Resistance only increases when resistors are added in series.",
+        "Adding a resistor **in parallel** gives charge an extra path, so **total resistance decreases** (from 12 Ω down to 6 Ω) and **total current increases** (from 0.5 A up to 1.0 A). It is adding resistors in **series** that increases the total resistance.",
     },
     {
       id: "exam-phys-q17",
@@ -863,24 +863,7 @@ export const paper: ExamPaper = {
       ],
       modelAnswer:
         "Offshore wind is renewable, so it will never run out, and it releases zero emissions of carbon dioxide while generating electricity, helping limit climate change. Natural gas is reliable because it produces electricity continuously regardless of weather conditions, and gas turbines have a quick start-up time to meet sudden surges in peak demand.",
-      markScheme: [
-        {
-          point: "Offshore wind is a renewable energy resource that will not run out.",
-          keywords: ["renewable", "not run out", "never run out", "never runs out"],
-        },
-        {
-          point: "Offshore wind produces no carbon dioxide / greenhouse gas emissions during operation.",
-          keywords: ["no carbon dioxide", "zero emissions", "no greenhouse", "carbon-free", "no co2"],
-        },
-        {
-          point: "Natural gas is reliable and generates electricity continuously regardless of weather.",
-          keywords: ["reliable", "weather", "continuously", "on demand", "constant output"],
-        },
-        {
-          point: "Natural gas has a fast start-up time for peak demand (or emits less CO₂ than coal).",
-          keywords: ["start-up", "startup", "quick", "peak demand", "less co2", "less carbon dioxide"],
-        },
-      ],
+      markScheme: [{"point":"One valid advantage of offshore wind, e.g. it is renewable, so it will not run out.","keywords":["renewable","not run out","n't run out","never run out","never runs out","running cost","cheap to run"]},{"point":"A second, different advantage of offshore wind, e.g. it releases no carbon dioxide (greenhouse gas) while generating electricity, or it has low running costs.","keywords":["no carbon dioxide","no co2","not release","n't release","not produce","n't produce","not emit","n't emit","not make","n't make","not give off","n't give off","zero emissions","no emissions","no greenhouse","carbon-free","global warming","climate change","no pollution","running cost","cheap to run"]},{"point":"One valid advantage of natural gas, e.g. it is reliable: it can generate electricity whatever the weather.","keywords":["reliable","weather","continuously","on demand","constant output","all the time","any time","no wind","n't windy","not windy","than coal"]},{"point":"A second, different advantage of natural gas, e.g. it starts up quickly to meet peak demand, or it releases less carbon dioxide than coal.","keywords":["start-up","startup","start up","starts up","started up","quick","fast","peak demand","less co2","less carbon","than coal"]}],
       commonError: "Saying wind energy is 'completely free' (turbines have high construction and maintenance costs) or claiming natural gas produces no carbon dioxide.",
     },
     {

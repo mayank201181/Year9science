@@ -5,7 +5,7 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "Almost 95% of a tree's dry solid mass comes from invisible carbon dioxide gas in the air and water from rain, NOT from eating soil!",
     "Gippsland's giant mountain ash (*Eucalyptus regnans*) is one of the two tallest flowering plants on Earth: the tallest one alive, in Tasmania, is about 100 metres high. Such trees pull water up lignified xylem tubes under negative pressures exceeding 10 atmospheres.",
-    "The undersides of many tropical broadleaves pack over 200 to 500 microscopic stomata into every single square millimetre — millions of adjustable pores on a single leaf.",
+    "The undersides of many tropical broadleaves pack 200 to 500 microscopic stomata into every square millimetre — millions of adjustable pores on a single leaf.",
     "Plants respire continuously 24 hours a day; in bright sunlight, photosynthesis runs so much faster than respiration that leaves release a large net surplus of oxygen.",
     "Singapore's native *Shorea* (dipterocarp) rainforest trees synchronise 'mast fruiting' every few years, raining millions of spinning helicopter-winged seeds across Bukit Timah so seed-eating animals cannot eat them all.",
   ],

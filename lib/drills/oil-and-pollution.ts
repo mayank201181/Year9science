@@ -41,6 +41,7 @@ function alkaneLabel(n: number): string {
 }
 
 function sub(n: number): string {
+  if (n === 1) return ""; // CH₄, never C₁H₄
   const digits = "₀₁₂₃₄₅₆₇₈₉";
   return String(n)
     .split("")
@@ -69,7 +70,7 @@ export const drills: Drill[] = [
           const prompt =
             style === 0
               ? `An **alkane**${nm} contains **${n} carbon atom${n === 1 ? "" : "s"}**. How many **hydrogen atoms** are in one molecule?`
-              : `Using the alkane general formula {{C_nH_{2n+2}}}, find the number of hydrogen atoms when {{n = ${n}}}${nm}.`;
+              : `Using the alkane general formula {{C_{n}H_{2n+2}}}, find the number of hydrogen atoms when {{n = ${n}}}${nm}.`;
           return {
             prompt,
             answer: { type: "number", value: h, display: String(h) },
@@ -81,7 +82,7 @@ export const drills: Drill[] = [
             ],
             hint: `Use the alkane general formula CₙH₂ₙ₊₂: double ${n} and add 2.`,
             solution: [
-              `Alkanes obey {{C_nH_{2n+2}}}.`,
+              `Alkanes obey {{C_{n}H_{2n+2}}}.`,
               `{{2(${n}) + 2 = ${h}}} hydrogen atoms (formula C${sub(n)}H${sub(h)}).`,
             ],
           };
@@ -93,7 +94,7 @@ export const drills: Drill[] = [
         const prompt =
           style === 0
             ? `An **alkene**${nm} contains **${n} carbon atoms** and one C=C double bond. How many **hydrogen atoms** are in one molecule?`
-            : `Using the alkene general formula {{C_nH_{2n}}}, find the number of hydrogen atoms when {{n = ${n}}}${nm}.`;
+            : `Using the alkene general formula {{C_{n}H_{2n}}}, find the number of hydrogen atoms when {{n = ${n}}}${nm}.`;
         return {
           prompt,
           answer: { type: "number", value: h, display: String(h) },
@@ -105,7 +106,7 @@ export const drills: Drill[] = [
           ],
           hint: `Use the alkene general formula CₙH₂ₙ: simply double ${n}.`,
           solution: [
-            `Alkenes obey {{C_nH_{2n}}}.`,
+            `Alkenes obey {{C_{n}H_{2n}}}.`,
             `{{2(${n}) = ${h}}} hydrogen atoms (formula C${sub(n)}H${sub(h)}).`,
           ],
         };
@@ -139,7 +140,7 @@ export const drills: Drill[] = [
             answer: { type: "number", value: n, display: String(n) },
             hint: `Solve 2n = ${h} for n.`,
             solution: [
-              `Alkenes obey {{C_nH_{2n}}}, so {{n = ${h} / 2 = ${n}}} carbon atoms.`,
+              `Alkenes obey {{C_{n}H_{2n}}}, so {{n = ${h} / 2 = ${n}}} carbon atoms.`,
             ],
           };
         }
@@ -207,40 +208,40 @@ export const drills: Drill[] = [
         const FRACTIONS = [
           {
             name: "refinery gases",
-            accept: ["refinery gases", "refinery gas", "lpg", "petroleum gases"],
+            accept: ["refinery gases", "refinery gas", "lpg", "petroleum gases", "petroleum gas", "liquefied petroleum gas", "refinery gases (lpg)"],
             uses: [
               "bottled cooking gas and domestic heating",
-              "camping stove fuel and LPG cylinders",
+              "camping stoves and bottled gas cylinders",
               "household gas hobs and portable heaters",
             ],
             tempHint: "exits the very top as a gas below 25 °C (C₁–C₄)",
           },
           {
             name: "petrol",
-            accept: ["petrol", "gasoline"],
+            accept: ["petrol", "gasoline", "petrol (gasoline)"],
             uses: [
-              "fuel for passenger cars and motorbikes",
+              "fuelling passenger cars and motorbikes",
               "light vehicle spark-ignition engines",
-              "everyday petrol cars",
+              "fuelling family cars and scooters",
             ],
             tempHint: "condenses near the top around 40–110 °C (C₅–C₁₀)",
           },
           {
             name: "kerosene",
-            accept: ["kerosene", "paraffin"],
+            accept: ["kerosene", "paraffin", "kerosene (paraffin)"],
             uses: [
-              "aviation fuel for commercial jet aircraft",
-              "jet engines taking off from Changi Airport",
-              "aeroplane turbine fuel and paraffin lamps",
+              "fuelling commercial jet aircraft",
+              "powering jet aircraft that take off from Changi Airport",
+              "aeroplane turbine engines and old-fashioned oil lamps",
             ],
             tempHint: "condenses below petrol around 150–250 °C (C₁₀–C₁₆)",
           },
           {
             name: "diesel oil",
-            accept: ["diesel", "diesel oil"],
+            accept: ["diesel", "diesel oil", "diesel fuel", "gas oil"],
             uses: [
-              "fuel for heavy lorries, public buses, and trains",
-              "commercial freight trucks and diesel generators",
+              "fuelling heavy lorries, public buses, and trains",
+              "commercial freight trucks and back-up electricity generators",
               "heavy road transport and railway locomotives",
             ],
             tempHint: "condenses below kerosene around 250–300 °C (C₁₄–C₂₀)",
@@ -249,7 +250,7 @@ export const drills: Drill[] = [
             name: "fuel oil",
             accept: ["fuel oil", "heavy fuel oil"],
             uses: [
-              "fuel for giant ocean cargo ships and power stations",
+              "fuelling giant ocean cargo ships and power stations",
               "marine bunker engines on container vessels",
               "industrial furnaces and large sea tankers",
             ],
@@ -271,11 +272,11 @@ export const drills: Drill[] = [
         const batch = rng.int(1, 12);
         const use = rng.pick(frac.uses);
         return {
-          prompt: `Refinery Batch #${batch} collects a crude oil fraction that ${frac.tempHint} and is widely used as **${use}**. Name this fraction.`,
+          prompt: `Refinery Batch #${batch} collects a crude oil fraction that ${frac.tempHint} and is widely used for **${use}**. Name this fraction.`,
           answer: { type: "text", accept: [...frac.accept], display: frac.name },
           hint: `Use the top-to-bottom mnemonic: Really Polite Kids Don't Fight Bullies.`,
           solution: [
-            `Fraction matching ${use}: **${frac.name}**.`,
+            `Fraction used for ${use}: **${frac.name}**.`,
           ],
         };
       }
@@ -355,7 +356,7 @@ export const drills: Drill[] = [
         const askH = rng.bool(0.5);
         if (askH) {
           return {
-            prompt: `Balance this cracking equation: **C${sub(a)}H${sub(2 * a + 2)} → C${sub(b)}H${sub(2 * b + 2)} + C${sub(c)}H{{x}}**. Find the missing number of **hydrogen atoms** ({{x}}) in the alkene.`,
+            prompt: `Balance this cracking equation: **C${sub(a)}H${sub(2 * a + 2)} → C${sub(b)}H${sub(2 * b + 2)} + C${sub(c)}Hₓ**. Find the missing number of **hydrogen atoms** ({{x}}) in the alkene.`,
             answer: { type: "number", value: 2 * c, display: String(2 * c) },
             traps: [
               {
@@ -371,7 +372,7 @@ export const drills: Drill[] = [
           };
         }
         return {
-          prompt: `Balance this cracking equation: **C${sub(a)}H${sub(2 * a + 2)} → C${sub(b)}H${sub(2 * b + 2)} + C{{x}}H${sub(2 * c)}**. Find the missing number of **carbon atoms** ({{x}}) in the alkene.`,
+          prompt: `Balance this cracking equation: **C${sub(a)}H${sub(2 * a + 2)} → C${sub(b)}H${sub(2 * b + 2)} + CₓH${sub(2 * c)}**. Find the missing number of **carbon atoms** ({{x}}) in the alkene.`,
           answer: { type: "number", value: c, display: String(c) },
           hint: `Conserve carbon atoms: subtract ${b} from ${a}.`,
           solution: [
@@ -432,7 +433,7 @@ export const drills: Drill[] = [
       const mName = m === 2 ? "ethene (C₂H₄)" : "propene (C₃H₆)";
       const k = rng.int(2, 6);
       const b = rng.int(4, 10);
-      const c = rng.int(2, 6);
+      const c = rng.pick([2, 3, 4, 5, 6].filter((v) => v !== m)); // a different alkene from the {{k}} molecules
       const a = b + c + k * m;
       return {
         prompt: `Steam cracking breaks **C${sub(a)}H${sub(2 * a + 2)}** into one molecule of **C${sub(b)}H${sub(2 * b + 2)}**, one molecule of **C${sub(c)}H${sub(2 * c)}**, and **{{k}}** molecules of **${mName}**. Find the integer value of {{k}}.`,

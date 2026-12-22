@@ -520,7 +520,7 @@ export const guide: TopicGuide = {
       {
         emoji: "🏔️",
         title: "Gippsland's Giant Mountain Ash & Fieldwork Transects",
-        detail: "In Victoria's Gippsland hills, *Eucalyptus regnans* trees can lift hundreds of litres of water a day more than 80 m up lignified xylem tubes, while shaded understorey ferns give way to sun-loving grasses along clear belt transects.",
+        detail: "In Victoria's Gippsland hills, *Eucalyptus regnans* trees can lift hundreds of litres of water more than 80 m up lignified xylem tubes every day, while shaded understorey ferns give way to sun-loving grasses along clear belt transects.",
       },
       {
         emoji: "🏢",

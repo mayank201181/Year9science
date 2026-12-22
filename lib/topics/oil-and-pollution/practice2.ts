@@ -111,7 +111,7 @@ export const morePapers: Paper[] = [
         guideRef: "hydrocarbons-alkanes",
         marks: 3,
         question:
-          "**Explain**, using the number of bonds each carbon atom forms, why every straight-chain alkane with {{n}} carbons obeys {{C_nH_{2n+2}}}, and **deduce** the molecular formula of **nonane** (9 carbons).",
+          "**Explain**, using the number of bonds each carbon atom forms, why every straight-chain alkane with {{n}} carbons obeys {{C_{n}H_{2n+2}}}, and **deduce** the molecular formula of **nonane** (9 carbons).",
         modelAnswer:
           "Every carbon atom forms four single covalent bonds in a saturated chain. Each middle carbon uses two bonds to connect left and right (leaving two for hydrogens), while the two end carbons each have one extra bond capping the ends of the chain — giving 2n + 2 hydrogens in total. Substituting n = 9 yields 2(9) + 2 = 20 hydrogens, so nonane has the formula C₉H₂₀.",
         markScheme: [
@@ -254,7 +254,7 @@ export const morePapers: Paper[] = [
         question:
           "At 25 °C, **butane ({{C_4H_{10}}})** is an easily lit gas, **octane ({{C_8H_{18}}})** is a runny liquid, and **bitumen (>{{C_{35}}})** is a sticky black residue. **Explain** how increasing carbon chain length causes the trends in **viscosity** and **flammability** across these three substances.",
         modelAnswer:
-          "As molecules get longer from butane to octane to bitumen, intermolecular forces between neighbouring chains grow much stronger. Longer chains tangle together far more easily, increasing viscosity so liquid octane flows freely whereas bitumen is thick and treacly. Stronger attractions also make longer chains far less volatile and much harder to evaporate into vapour. Because hydrocarbons must vapourise to mix with air and burn, flammability decreases sharply — making bitumen very hard to ignite and smoky.",
+          "As molecules get longer from butane to octane to bitumen, intermolecular forces between neighbouring chains grow much stronger. Longer chains tangle together far more easily, increasing viscosity so liquid octane flows freely whereas bitumen is thick and treacly. Stronger attractions also make longer chains far less volatile and much harder to evaporate into vapour. Because hydrocarbons must vaporise to mix with air and burn, flammability decreases sharply — making bitumen very hard to ignite and smoky.",
         markScheme: [
           {
             point:
@@ -322,7 +322,7 @@ export const morePapers: Paper[] = [
         hints: [
           "Describe what happens to the C=C double bond and the two bromine atoms during an addition reaction.",
           "Explain why saturated propane cannot accept bromine atoms.",
-          "Think of clean orange juice or coloured glass to explain why 'clear' does not mean 'colourless'.",
+          "Think of clear apple juice or coloured glass to explain why 'clear' does not mean 'colourless'.",
         ],
       },
       {
@@ -517,7 +517,7 @@ export const morePapers: Paper[] = [
         question:
           "Older diesel vans operating in busy city streets release tiny solid **carbon particulates (soot)**. **Explain** how soot forms inside engines, **describe** one environmental effect and one human health effect, and **name** the exhaust device fitted to trap it.",
         modelAnswer:
-          "Soot forms during incomplete combustion when heavy diesel fuel burns in an insufficient (limited) supply of oxygen, leaving unburnt solid carbon particles. In the atmosphere, airborne soot reflects and scatters incoming sunlight to cause global dimming (and blackens buildings). When inhaled, fine particles lodge deep inside human lungs, triggering asthma and respiratory disease. Modern diesel exhausts are fitted with a particulate filter to trap soot before it escapes into the air.",
+          "Soot forms during incomplete combustion when heavy diesel fuel burns in an insufficient (limited) supply of oxygen, leaving unburnt solid carbon particles. In the atmosphere, airborne soot absorbs and scatters incoming sunlight to cause global dimming (and blackens buildings). When inhaled, fine particles lodge deep inside human lungs, triggering asthma and respiratory disease. Modern diesel exhausts are fitted with a particulate filter to trap soot before it escapes into the air.",
         markScheme: [
           {
             point:
@@ -526,8 +526,8 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Environmental effect: reflects sunlight causing global dimming (or blackens buildings)",
-            keywords: ["global dimming", "reflect", "scatter", "blacken"],
+              "Environmental effect: stops some sunlight reaching the ground (global dimming), or blackens buildings",
+            keywords: ["global dimming","sunlight","reflect","scatter","blacken","buildings"],
           },
           {
             point:
@@ -543,7 +543,7 @@ export const morePapers: Paper[] = [
           "Naming 'catalytic converter' instead of 'particulate filter' for trapping solid soot, or blaming soot for acid rain instead of global dimming and lung disease.",
         hints: [
           "State the exact type of combustion and oxygen condition that leaves unburnt carbon.",
-          "Keep environmental damage (sunlight reflection) separate from human lung damage.",
+          "Keep environmental damage (less sunlight reaching the ground) separate from human lung damage.",
           "Recall the exhaust filter designed specifically for diesel soot particulates.",
         ],
       },

@@ -183,9 +183,9 @@ export const practice: TopicPractice = {
       ],
       modelAnswer: "Keep the volume of acid constant (e.g. 25 cm³), keep the concentration of acid identical (e.g. 1.0 mol/dm³), and use magnesium strips of the same mass/width and clean surface area (same type of acid).",
       markScheme: [
-        { point: "Same volume of acid (e.g. 25 cm³)", keywords: ["volume"] },
-        { point: "Same concentration (or strength/molarity) of acid", keywords: ["concentration", "molarity", "mol/dm"] },
-        { point: "Same mass, width, thickness, or surface area of magnesium (or same type of acid)", keywords: ["mass", "width", "thickness", "surface area", "type of acid"] },
+        { point: "One correct control variable, e.g. the same volume of acid (25 cm³)", keywords: ["volume"] },
+        { point: "A second, different control variable, e.g. the same concentration of acid or the same type of acid", keywords: ["concentration","molarity","mol/dm","strength","type of acid"] },
+        { point: "A third, different control variable, e.g. the same mass, width, thickness or surface area of magnesium, or the same stirring", keywords: ["mass","width","thickness","surface area","stir"] },
       ],
       commonError: "Writing 'same amount of acid' instead of specifying both **volume** and **concentration**.",
     },
@@ -201,7 +201,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "variables-fair-testing",
           question: "In an investigation measuring how the number of coils on an electromagnet affects the number of paperclips it lifts, which variable (independent, dependent, or control) is the **electric current** kept at 1.5 A?",
-          answer: { type: "text", accept: ["control", "control variable", "cv"], display: "control" },
+          answer: { type: "text", accept: ["control","control variable","cv","controlled","controlled variable"], display: "control" },
           traps: [
             { spec: { type: "text", accept: ["independent", "independent variable", "iv"] }, feedback: "The number of coils is changed deliberately (independent); current is held constant at 1.5 A." },
           ],
@@ -301,7 +301,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "diagrams-tables-calculations",
-          question: "A metal bar of original length **40.0 cm** expands when heated to **41.2 cm**. Calculate the percentage increase in length.",
+          question: "A bungee cord of original length **40.0 cm** stretches to **41.2 cm** when a small load is hung from it. Calculate the percentage increase in length.",
           answer: { type: "number", value: 3, display: "3%" },
           traps: [
             { spec: { type: "number", value: 1.2 }, feedback: "1.2 cm is the length change — divide by 40.0 cm and multiply by 100." },
@@ -339,7 +339,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "graphing-conclusions",
-          question: "On a scatter graph of volume produced (cm³, y-axis) against mass of catalyst (g, x-axis), the straight line of best fit goes through `(0, 0)` and `(4.0, 52.0)`. Calculate the gradient in cm³/g.",
+          question: "On a scatter graph of the volume of gas made in the first 30 s (cm³, y-axis) against mass of catalyst (g, x-axis), the straight line of best fit goes through `(0, 0)` and `(4.0, 52.0)`. Calculate the gradient in cm³/g.",
           answer: { type: "number", value: 13 },
           traps: [
             { spec: { type: "number", value: 0.077, tolerance: 0.005 }, feedback: "You computed Δx ÷ Δy instead of Δy ÷ Δx." },
@@ -415,12 +415,12 @@ export const practice: TopicPractice = {
             "Use CORMS: Change (chip sizes), Repeats (3 times), Measure (gas syringe at 60 s), Same (acid volume, concentration, marble mass).",
             "Name the glassware holding the reaction and how the gas is captured.",
           ],
-          modelAnswer: "Measure 25 cm³ of 1.0 mol/dm³ hydrochloric acid using a measuring cylinder into a conical flask. Weigh 2.0 g of large calcium carbonate chips on a balance, add them to the flask, immediately fit a bung connected to a gas syringe, and start a stopwatch. Record the gas volume at 60 s. Repeat twice more to identify anomalies and calculate a mean, then run the exact same steps with 2.0 g of small chips and 2.0 g of powder keeping acid volume, concentration, and starting temperature constant.",
+          modelAnswer: "Measure 25 cm³ of 1.0 mol/dm³ hydrochloric acid using a measuring cylinder into a conical flask. Weigh 0.40 g of large calcium carbonate chips on a balance, add them to the flask, immediately fit a bung connected to a gas syringe, and start a stopwatch. Record the gas volume at 60 s. Repeat twice more to identify anomalies and calculate a mean, then run the exact same steps with 0.40 g of small chips and 0.40 g of powder, keeping acid volume, concentration, and starting temperature constant.",
           markScheme: [
             { point: "Measure a fixed volume (e.g. 25 cm³) and concentration of acid in a conical flask", keywords: ["measuring cylinder", "conical flask", "25", "50", "concentration"] },
-            { point: "Use a fixed mass (e.g. 2.0 g) of each calcium carbonate size weighed on a balance", keywords: ["balance", "mass", "2.0", "2 g", "1 g", "5 g"] },
+            { point: "Use a fixed mass (e.g. 0.40 g) of each calcium carbonate size weighed on a balance", keywords: ["balance","mass","0.4","2.0","2 g","1 g"] },
             { point: "Collect gas in a gas syringe (or inverted cylinder) and time 60 s with a stopwatch", keywords: ["gas syringe", "stopwatch", "timer", "bung"] },
-            { point: "Repeat each size at least three times and calculate a mean (excluding anomalies)", keywords: ["repeat", "mean", "average", "three", "twice more"] },
+            { point: "Repeats each size at least three times (e.g. to calculate a mean or spot anomalies; the reason need not be given)", keywords: ["repeat", "mean", "average", "three", "twice more"] },
           ],
           commonError: "Forgetting to specify a **balance** for equal mass of marble or forgetting to mention **repeats and a mean**.",
         },
@@ -459,7 +459,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Point: rate increases / time decreases up to ~37 °C (optimum), then stops at 65 °C", keywords: ["faster", "optimum", "decreases", "drops", "stops"] },
             { point: "Evidence: quotes at least two specific temperature–time data pairs (e.g. 95 s at 10 °C and 15 s at 37 °C)", keywords: ["95", "15", "40"] },
-            { point: "Explain: faster kinetic energy / more frequent collisions up to 37 °C, and denaturation / altered active site at 65 °C", keywords: ["kinetic", "collision", "denatur", "active site"] },
+            { point: "Explain (either idea scores; a full answer gives both): up to about 37 °C molecules have more kinetic energy so collide more often, OR at 65 °C the enzyme is denatured / its active site has changed shape", keywords: ["kinetic", "collision", "denatur", "active site"] },
           ],
           commonError: "Writing only 'the enzyme dies at 65 °C' — enzymes are proteins, not living cells, so they **denature** rather than die!",
         },
@@ -475,7 +475,7 @@ export const practice: TopicPractice = {
           difficulty: "warmup",
           guideRef: "graphing-conclusions",
           question: "According to DRY MIX, on which axis (`x-axis` or `y-axis`) is the **dependent variable** plotted?",
-          answer: { type: "text", accept: ["y-axis", "y", "y axis", "vertical", "vertical axis"], display: "y-axis" },
+          answer: { type: "text", accept: ["y-axis","y","y axis","vertical","vertical axis","vertical y-axis","on the y-axis","on the vertical axis"], display: "y-axis" },
           traps: [
             { spec: { type: "text", accept: ["x-axis", "x", "x axis", "horizontal"] }, feedback: "The x-axis holds the independent variable (MIX). The dependent variable goes on the y-axis (DRY)." },
           ],
@@ -684,18 +684,14 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           guideRef: "evaluating-techniques",
-          marks: 3,
+          marks: 4,
           question: "Explain the difference between a **systematic error** and a **random error**, and state how an experimenter reduces each type.",
           hints: [
             "Compare the direction of each error relative to the true value.",
             "State whether repeating and taking a mean fixes each type, or whether calibration/zeroing is needed.",
           ],
           modelAnswer: "A systematic error shifts every reading consistently in one direction (such as a zero error on a balance) and is fixed by recalibrating, taring/zeroing the instrument, or subtracting the offset. A random error fluctuates unpredictably above and below the true value (such as human reaction time) and is reduced by taking more repeats and calculating a mean.",
-          markScheme: [
-            { point: "Systematic shifts all readings consistently in one direction (bias/offset/zero error)", keywords: ["one direction", "consistent", "same direction", "zero error", "offset", "bias"] },
-            { point: "Random fluctuates unpredictably above and below the true value", keywords: ["unpredictabl", "both directions", "fluctuat", "scatter", "above and below"] },
-            { point: "Fix systematic by zeroing/recalibrating/subtracting; reduce random by repeating and finding a mean", keywords: ["recalibrat", "tare", "zero", "mean", "repeat"] },
-          ],
+          markScheme: [{"point":"Systematic error: shifts all readings by about the same amount in one direction (e.g. a zero error)","keywords":["one direction","consistent","same direction","same amount","zero error","offset","bias"]},{"point":"Random error: makes readings vary unpredictably above and below the true value","keywords":["unpredictabl","both directions","fluctuat","scatter","above and below"]},{"point":"Reducing systematic error: zero (tare) or recalibrate the instrument, change the faulty kit or method, or subtract the error","keywords":["recalibrat","calibrat","tare","taring","zeroing","zero the","zero it","reset","faulty","subtract"]},{"point":"Reducing random error: take more repeats and calculate a mean (or remove the cause, e.g. a data logger instead of reaction time)","keywords":["repeat","average","a mean","the mean","mean value","data logger"]}],
           commonError: "Claiming that taking more repeats fixes a systematic zero error.",
         },
         {
@@ -728,7 +724,7 @@ export const practice: TopicPractice = {
             "50 N is ten times further than the largest tested load (5 N) — what is extending a line beyond measured data called?",
             "Think about what physically happens to a real metal spring under an enormous load.",
           ],
-          modelAnswer: "Extending the line beyond the measured 0–5 N range to 50 N is extrapolation. It is unreliable because the linear Hooke's Law trend may break down beyond the measured data — the spring could exceed its elastic limit (limit of proportionality), deform permanently, or snap.",
+          modelAnswer: "Extending the line beyond the measured 0–5 N range to 50 N is extrapolation. It is unreliable because the linear Hooke's Law trend may break down beyond the measured data — the spring could pass its limit of proportionality (so extension is no longer proportional to load), go past its elastic limit and stay stretched, or snap.",
           markScheme: [
             { point: "Name the technique as extrapolation", keywords: ["extrapolat"] },
             { point: "State that 50 N lies outside/beyond the tested data range where the pattern may change", keywords: ["beyond", "outside", "trend may", "pattern may", "break down", "not continue"] },
@@ -858,7 +854,7 @@ export const practice: TopicPractice = {
       modelAnswer: "The measurements have high precision (tight range of 0.2 °C) but low accuracy (1.8 °C below 8.0 °C), showing a systematic error caused by heat loss to the surroundings. To improve accuracy, carry out the reaction inside an insulated polystyrene cup instead of a glass beaker, and place a lid on top to prevent evaporation and convection losses.",
       markScheme: [
         { point: "High precision (small spread/range) and low accuracy (far below 8.0 °C)", keywords: ["high precision", "precise", "low accuracy", "inaccurate"] },
-        { point: "Identify systematic error caused by heat/thermal energy loss to the surroundings", keywords: ["systematic", "heat loss", "thermal energy", "surroundings"] },
+        { point: "Names the error type as systematic (saying that every reading is too low, or that thermal energy is lost to the surroundings, is welcome but not needed)", keywords: ["systematic"] },
         { point: "Improvement 1: use an insulated polystyrene / expanded-foam cup (or lag the beaker)", keywords: ["polystyrene", "insulat", "foam cup", "calorimeter"] },
         { point: "Improvement 2: add a lid to reduce heat loss by convection/evaporation", keywords: ["lid", "cover"] },
       ],

@@ -435,7 +435,7 @@ export function LearnSmart({ topic }: { topic: Topic }) {
       ) : null}
 
       {mustKnow.length ? (
-        <Block id="rv-canyou" icon="✅" title="Can you…? (Year 9 Science Syllabus Checklist)" intro="Tick each skill you could execute cleanly in Year 9 Science cleanly under test conditions.">
+        <Block id="rv-canyou" icon="✅" title="Can you…? (Year 9 Science Syllabus Checklist)" intro="Tick each skill you could do on your own under test conditions.">
           <div className="card p-3 sm:p-4">
             <MustKnow topicId={topic.id} items={mustKnow} />
           </div>

@@ -4,7 +4,7 @@ import { EpisodesHub } from "@/components/EpisodesHub";
 
 export const metadata: Metadata = {
   title: "Sitcom TV — Totally Raotional: Year 9 Science",
-  description: "All 8 narrated animated sitcom episodes for Tanglin Year 9 Science, with Examiner Mark-Scheme Trap roasts and 3 pause challenges per episode.",
+  description: "All 9 narrated animated sitcom episodes for Tanglin Year 9 Science, with Examiner Mark-Scheme Trap roasts and 3 pause challenges per episode.",
 };
 
 export default function EpisodesPage() {

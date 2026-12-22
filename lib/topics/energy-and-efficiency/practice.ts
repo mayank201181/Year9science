@@ -223,7 +223,7 @@ export const practice: TopicPractice = {
         },
         {
           point: "Cooler, denser water sinks to replace it, creating a convection current that heats all the water (accept: an element near the top would only heat the water at the top).",
-          keywords: ["convection", "sinks", "sink"],
+          keywords: ["convection","sink","takes its place","take its place","water replaces","replaces it","replaces the hot","replaces the warm","replaced by co","only heat","only the water","only the top","stays at the top","stay at the top"],
         },
       ],
       commonError: "Writing 'heat rises' without mentioning expansion, density, and warm fluid rising while cooler denser fluid sinks.",
@@ -390,7 +390,7 @@ export const practice: TopicPractice = {
             "Name the mobile subatomic particles inside metals that allow metals to conduct thermal energy far faster than wood or plastic.",
           answer: {
             type: "text",
-            accept: ["delocalised electrons","free electrons","electrons","delocalized electrons","delocalised (free) electrons","free delocalised electrons","mobile electrons","moving electrons","free moving electrons","freely moving electrons","sea of electrons","sea of delocalised electrons","conduction electrons","valence electrons"],
+            accept: ["delocalised electrons","free electrons","electrons","delocalized electrons","delocalised (free) electrons","free delocalised electrons","mobile electrons","moving electrons","free moving electrons","freely moving electrons","sea of electrons","sea of delocalised electrons","conduction electrons","valence electrons","outer electrons","outer shell electrons","loose electrons","negative electrons","negatively charged electrons"],
             display: "delocalised electrons",
           },
           solution: [

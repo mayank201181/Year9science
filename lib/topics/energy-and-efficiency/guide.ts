@@ -391,7 +391,7 @@ To boost efficiency, engineers shrink the downward wasted arrow:
               "Which thermal energy transfer mechanism is the ONLY one that can travel through the vacuum of space from the Sun to Earth?",
             answer: {
               type: "text",
-              accept: ["radiation","infrared radiation","infrared","ir radiation","thermal radiation","ir","infrared (ir) radiation","infrared radiation (ir)","radiation (infrared)","infrared waves","ir waves","electromagnetic radiation","electromagnetic waves","em radiation","em waves","heat radiation"],
+              accept: ["radiation","infrared radiation","infrared","ir radiation","thermal radiation","ir","infrared (ir) radiation","infrared radiation (ir)","radiation (infrared)","infrared waves","ir waves","electromagnetic radiation","electromagnetic waves","em radiation","em waves","heat radiation","infrared rays","ir rays","infrared light","ir light"],
               display: "infrared radiation",
             },
             solution: "Infrared radiation (electromagnetic waves) does not require particles, so it is the only mechanism that travels through a vacuum.",

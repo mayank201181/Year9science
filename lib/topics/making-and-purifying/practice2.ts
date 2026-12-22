@@ -21,7 +21,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point:
-              "Ionic compound formed when acid hydrogen ions (H⁺) are replaced by metal (or ammonium) ions",
+              "A compound formed when the hydrogen of an acid (its H⁺ ions) is replaced by a metal (or ammonium); the word 'ionic' is not essential",
             keywords: ["ionic compound", "hydrogen ions", "replaced", "metal ions"],
           },
           {
@@ -284,7 +284,7 @@ export const morePapers: Paper[] = [
         question:
           "A **500 mg** pain-relief tablet contains **325 mg** of active drug, **125 mg** of starch binder, and **50 mg** of sugar coating. Calculate the percentage by mass of the active drug, state why this tablet is called a formulation, and explain the specific roles of BOTH the binder and the coating.",
         modelAnswer:
-          "Percentage of active ingredient = {{(325 / 500) * 100 = 65}}%. The tablet is a formulation because it is a designed mixture with carefully measured proportions of substances engineered as a useful product. The starch binder gives the tablet practical bulk and shape so the small drug dose can be handled. The outer coating masks bitter flavours and controls how the medicine releases inside the body.",
+          "Percentage of active ingredient = {{(325 / 500) * 100 = 65}}%. The tablet is a formulation because it is a designed mixture with carefully measured proportions of substances engineered as a useful product. The starch binder holds the tablet together and gives it practical bulk and shape so the small drug dose can be handled. The outer coating masks bitter flavours and controls how the medicine releases inside the body.",
         markScheme: [
           {
             point: "Percentage calculation: (325 ÷ 500) × 100 = 65%",
@@ -292,20 +292,20 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Formulation = designed mixture with carefully measured proportions as a useful product",
+              "Formulation = a mixture designed as a useful product, or made by mixing its parts in carefully measured proportions",
             keywords: ["designed mixture", "measured", "useful product"],
           },
           {
-            point: "Binder/filler gives the tablet bulk and shape",
-            keywords: ["bulk", "shape"],
+            point: "Binder/filler holds the tablet together or gives it bulk and shape",
+            keywords: ["bulk","shape","together"],
           },
           {
-            point: "Coating masks bitter taste and controls drug release",
+            point: "Coating masks the bitter taste or controls how the drug is released",
             keywords: ["bitter", "taste", "flavour", "release"],
           },
         ],
         commonError:
-          "Giving 325% or dividing 500 by 325, or defining a formulation simply as 'a mixture' without mentioning 'designed' and 'measured quantities'.",
+          "Giving 325% or dividing 500 by 325, or defining a formulation simply as 'a mixture' without saying that it is designed, or measured out, for a purpose.",
         hints: [
           "Calculate (mass of active drug ÷ total mass) × 100 first.",
           "Include 'designed mixture' and 'measured proportions' in your formulation explanation, then state one role for binder and one for coating.",
@@ -369,7 +369,7 @@ export const morePapers: Paper[] = [
         question:
           "Explain, using particle ideas, why dissolving common salt into pure water **lowers** its melting/freezing point and **raises** its boiling point.",
         modelAnswer:
-          "In pure ice, water molecules pack in a uniform repeating crystal lattice where bonds break at one fixed energy. Dissolved salt particles disrupt that neat packing, weakening forces in places so melting starts earlier at a lower temperature and across a range. When boiling, non-volatile solute particles sit at the liquid surface and obstruct solvent molecules escaping into the gas phase, so more thermal energy and a higher temperature are needed.",
+          "In pure ice, water molecules pack in a uniform repeating crystal lattice, so the forces between the molecules are all overcome at one fixed temperature. Dissolved salt particles disrupt that neat packing, weakening forces in places so melting starts earlier at a lower temperature and across a range. When boiling, non-volatile solute particles sit at the liquid surface and obstruct solvent molecules escaping into the gas phase, so more thermal energy and a higher temperature are needed.",
         markScheme: [
           {
             point:
@@ -629,9 +629,9 @@ export const morePapers: Paper[] = [
         guideRef: "distillation-chromatography",
         marks: 4,
         question:
-          "In water at 20 °C, Dye D has {{R_f = 0.45}}. Explain why doubling the chromatography run time leaves its {{R_f}} value unchanged, calculate how far Dye D travels when the solvent front reaches **12.0 cm**, and predict what happens to its {{R_f}} value if the solvent is switched to ethanol.",
+          "In water at 20 °C, Dye D has {{R_f = 0.45}}. Explain why letting the chromatogram run for longer leaves its {{R_f}} value unchanged, calculate how far Dye D travels when the solvent front reaches **12.0 cm**, and predict what happens to its {{R_f}} value if the solvent is switched to ethanol.",
         modelAnswer:
-          "Dye D continually partitions between sticking to the stationary paper and dissolving in the mobile solvent in a fixed ratio, so it travels at a constant fraction of the solvent's speed. Doubling the run time doubles both the spot distance and the solvent distance, leaving their quotient identical. Rearranging gives spot travel = {{0.45 * 12.0 = 5.4}} cm. Switching to ethanol alters the dye's solubility in the mobile phase and balance of attractions, so its {{R_f}} value will change.",
+          "Dye D continually partitions between sticking to the stationary paper and dissolving in the mobile solvent in a fixed ratio, so it travels at a constant fraction of the solvent's speed. Running for longer increases both the spot distance and the solvent distance by the same factor, so their ratio stays identical. Rearranging gives spot travel = {{0.45 * 12.0 = 5.4}} cm. Switching to ethanol alters the dye's solubility in the mobile phase and balance of attractions, so its {{R_f}} value will change.",
         markScheme: [
           {
             point:
@@ -640,7 +640,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Doubling run time doubles both spot distance and solvent distance, keeping their ratio identical",
+              "A longer run increases both the spot distance and the solvent distance by the same factor, so their ratio stays the same",
             keywords: ["doubles both", "both", "identical", "quotient", "same ratio"],
           },
           {
@@ -654,9 +654,9 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Saying 'doubling time doubles the Rf value' (forgetting the solvent front also doubles) or assuming Rf is a permanent constant that stays 0.45 even when the solvent is changed.",
+          "Saying 'a longer run gives a bigger Rf value' (forgetting that the solvent front moves further too) or assuming Rf is a permanent constant that stays 0.45 even when the solvent is changed.",
         hints: [
-          "Think about how both the numerator (spot distance) and denominator (solvent distance) scale when you let the strip run twice as long.",
+          "Think about how both the numerator (spot distance) and denominator (solvent distance) change when you let the strip run for longer.",
           "Rearrange Rf = spot ÷ solvent to compute spot distance = 0.45 × 12.0.",
           "Remember whether changing the mobile phase changes a substance's Rf value.",
         ],
@@ -679,7 +679,7 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "Chlorine: damp blue litmus paper turns red then bleaches white",
+              "Chlorine: damp litmus paper is bleached white (blue litmus turns red first)",
             keywords: ["damp", "bleach", "white"],
           },
           {
@@ -709,9 +709,9 @@ export const morePapers: Paper[] = [
         guideRef: "chemical-gas-tests",
         marks: 5,
         question:
-          "A pupil adds dilute sulfuric acid separately to two unlabelled solids:\n- **Solid A** (green powder) fizzes vigorously, forming a bright **blue** solution; the gas turns limewater milky.\n- **Solid B** (shiny grey ribbon) fizzes vigorously, forming a **colourless** solution; the gas gives a squeaky pop with a lit splint.\nDeduce the exact chemical name of Solid A, state what type of substance Solid B is, name both gases, name the salt produced from Solid A, and explain how to check whether dried crystals from Solid A are chemically pure.",
+          "A pupil adds dilute sulfuric acid separately to two unlabelled solids:\n- **Solid A** (green powder) fizzes vigorously, forming a bright **blue** solution; the gas turns limewater milky.\n- **Solid B** (shiny grey ribbon) fizzes vigorously, forming a **colourless** solution; the gas gives a squeaky pop with a lit splint.\nDeduce the exact chemical name of Solid A, state what type of substance Solid B is, name both gases, name the salt produced from Solid A, and explain how heating a solid can show whether it is chemically pure.",
         modelAnswer:
-          "Because the gas from Solid A turns limewater milky it is carbon dioxide, proving a carbonate, and the bright blue solution confirms copper(II) ions — so Solid A is copper(II) carbonate. The squeaky pop from Solid B identifies hydrogen gas, showing Solid B is a reactive metal above hydrogen (such as magnesium or zinc). Reacting copper(II) carbonate with sulfuric acid forms the salt copper(II) sulfate. To verify purity of the dried crystals, measure their melting point (or plot a heating curve). A chemically pure solid melts sharply at one fixed temperature, whereas impurities lower the melting point and cause melting over a broad range.",
+          "Because the gas from Solid A turns limewater milky it is carbon dioxide, proving a carbonate, and the bright blue solution confirms copper(II) ions — so Solid A is copper(II) carbonate. The squeaky pop from Solid B identifies hydrogen gas, showing Solid B is a reactive metal above hydrogen (such as magnesium or zinc). Reacting copper(II) carbonate with sulfuric acid forms the salt copper(II) sulfate. To check whether a solid is pure, measure its melting point (or plot a heating curve). A chemically pure solid melts sharply at one fixed temperature, whereas impurities lower the melting point and cause melting over a broad range. (This works for solids that melt without breaking down; hydrated copper(II) sulfate crystals lose their water first.)",
         markScheme: [
           {
             point:
@@ -739,7 +739,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Identifying Solid A as copper(II) oxide (forgetting that oxides do not fizz or release CO₂), or saying 'check if it looks bright blue' instead of using a sharp fixed melting point to verify chemical purity.",
+          "Identifying Solid A as copper(II) oxide (forgetting that oxides do not fizz or release CO₂), or saying 'check that it looks clean' instead of using a sharp, fixed melting point to show purity.",
         hints: [
           "Combine TWO clues for Solid A: green powder + blue solution (which metal?) AND limewater milky (which anion?).",
           "Use the squeaky pop test to identify the gas and reactant class for Solid B.",

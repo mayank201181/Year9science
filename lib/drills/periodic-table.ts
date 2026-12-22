@@ -38,12 +38,13 @@ const ELEMENTS_20: ElementRow[] = [
   { z: 20, sym: "Ca", name: "calcium", mass: 40, config: "2,8,8,2", group: 2, period: 4, isotopes: [40, 42, 44] },
 ];
 
+// ar = relative atomic mass, so that the masses in the questions fit the equations
 const ALKALI_METALS = [
-  { name: "lithium", sym: "Li", mp: 181 },
-  { name: "sodium", sym: "Na", mp: 98 },
-  { name: "potassium", sym: "K", mp: 63 },
-  { name: "rubidium", sym: "Rb", mp: 39 },
-  { name: "caesium", sym: "Cs", mp: 29 },
+  { name: "lithium", sym: "Li", mp: 181, ar: 7 },
+  { name: "sodium", sym: "Na", mp: 98, ar: 23 },
+  { name: "potassium", sym: "K", mp: 63, ar: 39 },
+  { name: "rubidium", sym: "Rb", mp: 39, ar: 85.5 },
+  { name: "caesium", sym: "Cs", mp: 29, ar: 133 },
 ] as const;
 
 interface StateElem {
@@ -106,7 +107,7 @@ export const drills: Drill[] = [
         }
         if (ask === "mass") {
           return {
-            prompt: `An isotope of **${el.name}** (${el.sym}) has **${el.z} protons** and **${neutrons} neutrons**. What is its **mass number**?`,
+            prompt: `An isotope of **${el.name}** (${el.sym}) has **${el.z} proton${el.z === 1 ? "" : "s"}** and **${neutrons} neutron${neutrons === 1 ? "" : "s"}**. What is its **mass number**?`,
             answer: { type: "number", value: mass, display: `${mass}` },
             traps: [
               { spec: { type: "number", value: el.z * 2 + neutrons }, feedback: "Electrons have negligible mass — add ONLY protons + neutrons." },
@@ -289,7 +290,7 @@ export const drills: Drill[] = [
         const d2 = clean((d1Tenths + diffTenths) / 10, 1);
         const est = clean((d1 + d2) / 2, 1);
         return {
-          prompt: `Using Mendeleev's method, element **${symbol}** in **${groupName}** sits between an element above with density **${d1} g/cm³** and an element below with density **${d2} g/cm³**. Predict the density of **${symbol}** in g/cm³.`,
+          prompt: `In a Mendeleev-style table, element **${symbol}** in **${groupName}** sits between an element above with density **${d1} g/cm³** and an element below with density **${d2} g/cm³**. Use the midpoint to estimate the density of **${symbol}** in g/cm³.`,
           answer: { type: "number", value: est, display: `${est}` },
           traps: [
             { spec: { type: "number", value: clean(d1 + d2, 1) }, feedback: "You added the two densities without dividing by 2!" },
@@ -389,13 +390,15 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         // Open-flask conservation of mass: mMetal + mWater -> mFinal + mH2
-        const mMetal = clean(rng.int(11, 58) / 10, 1); // 1.1 to 5.8 g
+        // 2M + 2H₂O → 2MOH + H₂: ar grams of metal give 1 g of hydrogen. Li, Na and K only: Rb and Cs explode in water.
+        const metal = rng.pick(ALKALI_METALS.slice(0, 3));
+        const mH2 = clean(rng.int(1, 12) / 100, 2); // 0.01 to 0.12 g
+        const mMetal = clean(metal.ar * mH2, 2);
         const mWater = rng.int(40, 150);
-        const mH2 = clean(rng.int(1, 5) / 10, 1); // 0.1 to 0.5 g
-        const totalStart = clean(mMetal + mWater, 1);
-        const mFinal = clean(totalStart - mH2, 1);
+        const totalStart = clean(mMetal + mWater, 2);
+        const mFinal = clean(totalStart - mH2, 2);
         return {
-          prompt: `A student drops **${mMetal} g** of ${m.name} into **${mWater} g** of cold water in an open beaker. After the vigorous reaction finishes, the alkaline ${m.name} hydroxide solution weighs **${mFinal} g**. What mass (in g) of **hydrogen gas** escaped?`,
+          prompt: `In an open beaker, **${mMetal} g** of ${metal.name} reacts completely in **${mWater} g** of cold water. When the fizzing stops, the alkaline ${metal.name} hydroxide solution weighs **${mFinal} g**. What mass (in g) of **hydrogen gas** escaped?`,
           answer: { type: "number", value: mH2, display: `${mH2}` },
           traps: [
             { spec: { type: "number", value: totalStart }, feedback: `${totalStart} g is the total starting mass — subtract the final mass (${mFinal} g) to find the escaped hydrogen.` },
@@ -425,14 +428,16 @@ export const drills: Drill[] = [
           ],
         };
       }
-      const mMetal = clean(rng.int(15, 78) / 10, 1);
-      const mCl2 = clean(rng.int(22, 95) / 10, 1);
-      const mSalt = clean(mMetal + mCl2, 1);
+      // 2M + Cl₂ → 2MCl: ar grams of metal react with 35.5 g of chlorine
+      const units = rng.int(2, 12) * 2; // hundredths of a mole
+      const mMetal = clean((m.ar * units) / 100, 2);
+      const mCl2 = clean((35.5 * units) / 100, 2);
+      const mSalt = clean(mMetal + mCl2, 2);
       return {
         prompt: `Inside a sealed gas jar, **${mMetal} g** of ${m.name} reacts completely with chlorine gas to form **${mSalt} g** of white solid ${m.name} chloride (\`2${m.sym} + Cl₂ → 2${m.sym}Cl\`). What mass (in g) of **chlorine gas** reacted?`,
         answer: { type: "number", value: mCl2, display: `${mCl2}` },
         traps: [
-          { spec: { type: "number", value: clean(mMetal + mSalt, 1) }, feedback: "Total product mass equals metal + chlorine — subtract the metal mass from the product mass!" },
+          { spec: { type: "number", value: clean(mMetal + mSalt, 2) }, feedback: "Total product mass equals metal + chlorine — subtract the metal mass from the product mass!" },
         ],
         hint: `By conservation of mass, chlorine mass = ${mSalt} − ${mMetal}.`,
         solution: [
@@ -455,7 +460,8 @@ export const drills: Drill[] = [
     generate(rng, tier) {
       if (tier === 1) {
         // Predict state (solid / liquid / gas) at temperature T °C for real Group 7 / Group 0 elements
-        const el = rng.pick(GROUP7_0_STATES);
+        // Not helium: it has no melting point at normal pressure (it stays liquid down to absolute zero).
+        const el = rng.pick(GROUP7_0_STATES.filter((e) => e.name !== "helium"));
         const statePick = rng.pick(["solid", "liquid", "gas"] as const);
         let temp: number;
         if (statePick === "solid") {
@@ -549,13 +555,14 @@ export const drills: Drill[] = [
         };
       }
       const rxn = rng.pick(DISPLACEMENTS);
-      const mHal = clean(rng.int(12, 65) / 10, 1);
-      const mSaltIn = clean(rng.int(30, 120) / 10, 1);
-      const mSaltOut = clean(rng.int(20, 85) / 10, 1);
-      const total = clean(mHal + mSaltIn, 1);
-      // Ensure mDisplaced > 0.5
-      const safeSaltOut = mSaltOut < total - 0.8 ? mSaltOut : clean(total * 0.55, 1);
-      const mDisplaced = clean(total - safeSaltOut, 1);
+      // Masses that fit X₂ + 2MY → 2MX + Y₂: formula mass × hundredths of a mole
+      const FORMULA_MASS = { "Cl₂": 71, "Br₂": 160, "I₂": 254, KCl: 74.5, KBr: 119, KI: 166, NaCl: 58.5, NaBr: 103, NaI: 150 };
+      const units = rng.int(1, 12);
+      const mHal = clean((FORMULA_MASS[rxn.halF] * units) / 100, 2);
+      const mSaltIn = clean((2 * FORMULA_MASS[rxn.saltF] * units) / 100, 2);
+      const safeSaltOut = clean((2 * FORMULA_MASS[rxn.prodSaltF] * units) / 100, 2);
+      const total = clean(mHal + mSaltIn, 2);
+      const mDisplaced = clean(total - safeSaltOut, 2);
       return {
         prompt: `In a displacement test (\`${rxn.halF} + 2${rxn.saltF} → 2${rxn.prodSaltF} + ${rxn.outF}\`), **${mHal} g** of ${rxn.hal} reacts completely with **${mSaltIn} g** of ${rxn.salt}, forming **${safeSaltOut} g** of ${rxn.prodSaltF}. By conservation of mass, what mass (in g) of **${rxn.outF}** is displaced?`,
         answer: { type: "number", value: mDisplaced, display: `${mDisplaced}` },

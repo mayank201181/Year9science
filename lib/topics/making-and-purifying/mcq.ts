@@ -26,7 +26,7 @@ export const mcqPapers: Paper[] = [
           "Hydrochloric acid (HCl) always forms **chloride** salts, and the metal from magnesium oxide is magnesium, giving **magnesium chloride** (plus water). Sulfates come from sulfuric acid and nitrates come from nitric acid.",
         hints: [
           "Split salt naming into two halves: metal first, acid ending second.",
-          "Hydrochloric acid always ends in '-chloride'.",
+          "Salts made from hydrochloric acid always end in '-chloride'.",
         ],
       },
       {
@@ -672,7 +672,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Chlorine reacts with water on the damp paper ({{Cl_2 + H_2O -> HCl + HClO}}) to produce acidic HCl (turning blue litmus red) and bleaching HClO (bleaching it white). Dry chlorine gas cannot form these ions on dry paper.",
+          "Chlorine reacts with water on the damp paper ({{Cl_2 + H_2O -> HCl + HClO}}) to produce acidic HCl (turning blue litmus red) and bleaching HClO (bleaching it white). Dry chlorine gas cannot form these acids on dry paper.",
         hints: [
           "Think about what chemical reaction happens between Cl₂ and H₂O.",
           "Acids only release H⁺ ions and bleach effectively in aqueous solution.",
@@ -884,7 +884,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "In fractional distillation, the liquid with the **lowest boiling point** reaches the top of the fractionating column and condenses first. Ordering from lowest to highest boiling point gives **pentane at 36 °C → hexane at 69 °C → heptane at 98 °C**.",
         hints: [
-          "Does the lowest or highest boiling point vapourise and reach the top first?",
+          "Does the lowest or highest boiling point vaporise and reach the top first?",
           "Sort 36 °C, 69 °C, and 98 °C from lowest to highest.",
         ],
       },
@@ -1067,7 +1067,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Alloys like steel are **formulations**: adding exact, carefully measured amounts of carbon (and other metals) disrupts the regular iron layers, producing a much stronger, harder material engineered for a specific purpose.",
+          "Alloys like steel are **formulations**: adding exact, carefully measured amounts of carbon (and, in some steels, metals such as chromium) disrupts the regular iron layers, producing a much stronger, harder material engineered for a specific purpose.",
         hints: [
           "Is steel a pure element or a designed mixture (formulation)?",
           "Think about why engineers add measured percentages of other elements to iron.",
@@ -1214,7 +1214,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "At a fixed temperature in the same solvent, a dye moves at a constant fraction of the solvent's speed. Doubling the run time doubles **both** the spot distance and the solvent front distance, so their ratio ({{R_f}}) remains **identical**. A frequent misconception is thinking a longer run doubles or halves {{R_f}}.",
+          "At a fixed temperature in the same solvent, a dye moves at a constant fraction of the solvent's speed. When the solvent front travels twice as far, the spot travels twice as far too, so their ratio ({{R_f}}) remains **identical**. A frequent misconception is thinking a longer run doubles or halves {{R_f}}.",
         hints: [
           "Write Rf = spot distance ÷ solvent distance and see what happens when both numerator and denominator multiply by 2.",
           "Remember why Rf is useful for identifying substances across different paper lengths.",
@@ -1350,7 +1350,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Hydrogen undergoes rapid combustion with oxygen from the air according to {{2H_2 + O_2 -> 2H_2O}}, forming **water vapour** (and a tiny shockwave heard as the squeaky pop). A common trap is assuming every combustion reaction forms carbon dioxide — hydrogen contains no carbon, so only water is made.",
+          "Hydrogen undergoes rapid combustion with oxygen from the air according to {{2H_2 + O_2 -> 2H_2O}}, forming **water vapour** (in a tiny explosion, heard as the squeaky pop). A common trap is assuming every combustion reaction forms carbon dioxide — hydrogen contains no carbon, so only water is made.",
         hints: [
           "Write down which two elements react when hydrogen burns in air: H₂ and O₂.",
           "Combine hydrogen and oxygen to name the only chemical product.",
@@ -1644,7 +1644,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "In a pure solid, identical particles pack in a uniform repeating crystal lattice where bonds break at one exact thermal energy. Foreign **impurity particles disrupt that neat packing**, weakening forces in places so melting starts at a lower temperature and spreads across a range. Stronger packing would raise, not lower, the melting point.",
+          "In a pure solid, identical particles pack in a uniform repeating crystal lattice, so the forces between them are overcome at one exact temperature. Foreign **impurity particles disrupt that neat packing**, weakening forces in places so melting starts at a lower temperature and spreads across a range. Stronger packing would raise, not lower, the melting point.",
         hints: [
           "Picture neat rows of identical spheres in a pure crystal, then insert differently sized foreign particles.",
           "Does disrupting regular packing make forces between particles stronger or weaker?",

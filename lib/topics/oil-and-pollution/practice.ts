@@ -11,7 +11,7 @@ export const practice: TopicPractice = {
       difficulty: "warmup",
       guideRef: "hydrocarbons-alkanes",
       question:
-        "Using the alkane general formula {{C_nH_{2n+2}}}, how many **hydrogen atoms** are in one molecule of **butane** (which has 4 carbon atoms)?",
+        "Using the alkane general formula {{C_{n}H_{2n+2}}}, how many **hydrogen atoms** are in one molecule of **butane** (which has 4 carbon atoms)?",
       answer: { type: "number", value: 10, display: "10" },
       traps: [
         {
@@ -54,7 +54,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "cracking-alkenes",
       question:
-        "In the cracking equation {{C_{12}H_{26} -> C_9H_{20} + C_xH_6}}, find the value of {{x}}.",
+        "In the cracking equation {{C_{12}H_{26} -> C_9H_{20} + C_{x}H_6}}, find the value of {{x}}.",
       answer: { type: "number", value: 3, display: "3" },
       solution: [
         "Conserve carbon atoms across the arrow: total C on left = 12.",
@@ -74,8 +74,8 @@ export const practice: TopicPractice = {
       question:
         "Name the orange aqueous reagent used to test for an unsaturated alkene (which turns colourless if a C=C bond is present).",
       answer: {
-        type: "text", exact: true,
-        accept: ["bromine water", "orange bromine water", "aqueous bromine"],
+        type: "text", exact: false,
+        accept: ["bromine water","orange bromine water","aqueous bromine","bromine solution","aqueous bromine solution","bromine water solution","bromine-water","bromine (aq)","bromine(aq)","br2(aq)","br₂(aq)"],
         display: "bromine water",
       },
       solution: [
@@ -188,7 +188,7 @@ export const practice: TopicPractice = {
       guideRef: "hydrocarbons-alkanes",
       marks: 2,
       question:
-        "Explain why long-chain alkanes such as bitumen have much higher boiling points than short-chain alkanes such as methane.",
+        "Explain why long-chain alkanes such as those in bitumen have much higher boiling points than short-chain alkanes such as methane.",
       modelAnswer:
         "Larger molecules have much stronger intermolecular forces between neighbouring molecules. Therefore, far more thermal energy is needed to overcome these attractive forces and separate the molecules into a gas.",
       markScheme: [
@@ -228,14 +228,8 @@ export const practice: TopicPractice = {
         },
         {
           point:
-            "Decolourises with alkene (loses orange colour) while alkane leaves it unchanged / stays orange",
-          keywords: [
-            "decolouris",
-            "decoloris",
-            "loses its orange",
-            "stays orange",
-            "no change",
-          ],
+            "With an alkene, the bromine water goes from orange to colourless, not just 'clear' (saying that an alkane leaves it orange is not needed for the mark)",
+          keywords: ["decolouris","decoloris","loses its orange","stays orange","no change","to colourless","turns colourless","turn colourless","goes colourless","becomes colourless","it colourless","water colourless"],
         },
       ],
       hints: [
@@ -272,7 +266,7 @@ export const practice: TopicPractice = {
             },
           ],
           solution: [
-            "Alkane general formula: {{C_nH_{2n+2}}}.",
+            "Alkane general formula: {{C_{n}H_{2n+2}}}.",
             "Substitute {{n = 7}}: {{2(7) + 2 = 14 + 2 = 16}} hydrogen atoms ({{C_7H_{16}}}).",
           ],
           hints: [
@@ -332,7 +326,7 @@ export const practice: TopicPractice = {
             "Which crude oil fraction condenses between kerosene and heavy fuel oil and powers lorries, buses, and trains?",
           answer: {
             type: "text",
-            accept: ["diesel", "diesel oil"],
+            accept: ["diesel","diesel oil","diesel fuel","gas oil"],
             display: "diesel oil",
           },
           solution: [
@@ -359,7 +353,7 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "Conserve hydrogen atoms: {{30 - 22 = 8}} hydrogen atoms.",
-            "(Carbon atoms: {{14 - 10 = 4}} → butene, {{C_4H_8}}, matching {{C_nH_{2n}}} ✓.)",
+            "(Carbon atoms: {{14 - 10 = 4}} → butene, {{C_4H_8}}, matching {{C_{n}H_{2n}}} ✓.)",
           ],
           hints: [
             "Total hydrogen atoms before cracking must equal total hydrogen atoms after cracking.",
@@ -431,7 +425,7 @@ export const practice: TopicPractice = {
             "Name the acidic pollutant gas formed when **sulfur impurities** inside coal or diesel burn in oxygen.",
           answer: {
             type: "text",
-            accept: ["sulfur dioxide", "sulphur dioxide", "so2"],
+            accept: ["sulfur dioxide","sulphur dioxide","so2","sulfur dioxide (so2)","sulphur dioxide (so2)"],
             display: "sulfur dioxide",
           },
           solution: [
@@ -608,7 +602,7 @@ export const practice: TopicPractice = {
           guideRef: "combustion-pollution",
           marks: 3,
           question:
-            "Explain why incomplete combustion inside a faulty household gas boiler poses a deadly health risk and leaves black marks on walls.",
+            "Explain what causes incomplete combustion inside a faulty household gas boiler, why it poses a deadly health risk, and why it leaves black marks on walls.",
           modelAnswer:
             "A blocked flue creates a limited oxygen supply. Burning methane without enough oxygen forms toxic, odourless carbon monoxide, which binds tightly to haemoglobin in red blood cells and stops oxygen reaching organs. It also creates solid carbon soot particulates that stain surfaces and irritate lungs.",
           markScheme: [
@@ -669,7 +663,7 @@ export const practice: TopicPractice = {
             },
           ],
           solution: [
-            "Alkenes follow the general formula {{C_nH_{2n}}}.",
+            "Alkenes follow the general formula {{C_{n}H_{2n}}}.",
             "Substitute {{n = 6}}: {{2(6) = 12}} hydrogen atoms ({{C_6H_{12}}}).",
           ],
           hints: [
@@ -727,7 +721,7 @@ export const practice: TopicPractice = {
             "Name the fraction collected immediately **above kerosene** in a crude oil fractionating column (used to fuel cars).",
           answer: {
             type: "text",
-            accept: ["petrol", "gasoline"],
+            accept: ["petrol","gasoline","petrol (gasoline)"],
             display: "petrol",
           },
           solution: [
@@ -849,7 +843,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 0,
           explanation:
-            "{{C_3H_8}} fits {{C_nH_{2n+2}}} (propane, alkane) and {{C_3H_6}} fits {{C_nH_{2n}}} (propene, alkene). The other pairs are either two alkanes or two alkenes.",
+            "{{C_3H_8}} fits {{C_{n}H_{2n+2}}} (propane, alkane) and {{C_3H_6}} fits {{C_{n}H_{2n}}} (propene, alkene). The other pairs are either two alkanes or two alkenes.",
           hints: [
             "Test each formula against CₙH₂ₙ₊₂ (alkane) and CₙH₂ₙ (alkene).",
             "Look for a pair containing ONE of each.",
@@ -859,7 +853,7 @@ export const practice: TopicPractice = {
           id: "oil-and-pollution-p2-q11",
           kind: "mcq",
           difficulty: "core",
-          guideRef: "combustion-pollution",
+          guideRef: "cracking-alkenes",
           question:
             "Why does **steam cracking** produce a higher proportion of small **alkenes** like ethene than fractional distillation?",
           options: [
@@ -882,7 +876,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "combustion-pollution",
           question:
-            "Which environmental problem is specifically caused by airborne **soot particulates** reflecting incoming sunlight back out into space?",
+            "Which environmental problem is caused when airborne **soot particulates** stop some of the incoming sunlight from reaching the ground?",
           options: [
             "Acid rain",
             "Eutrophication",
@@ -891,7 +885,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 2,
           explanation:
-            "Solid carbon particulates (soot) suspended in the atmosphere scatter and reflect sunlight, reducing the amount of solar energy reaching Earth's surface — an effect known as **global dimming**.",
+            "Solid carbon particulates (soot) suspended in the atmosphere absorb and scatter sunlight, reducing the amount of solar energy reaching Earth's surface — an effect known as **global dimming**.",
           hints: [
             "Think about the exact name for reduced sunlight reaching the ground due to airborne soot.",
             "Acid rain is caused by SO₂ and NOₓ, not solid soot.",
@@ -902,35 +896,12 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           guideRef: "combustion-pollution",
-          marks: 3,
+          marks: 4,
           question:
             "Contrast the chemical sources of sulfur dioxide and nitrogen oxides from road vehicles, and state two damaging environmental effects of the acidic rain they cause.",
           modelAnswer:
             "SO₂ forms when sulfur impurities inside fossil fuels (such as diesel) burn in oxygen, whereas NOₓ forms when N₂ and O₂ from the air react together at the very high temperatures inside car engines. Acid rain lowers lake pH (killing fish and aquatic life), damages forest trees, and corrodes limestone buildings and metal bridges.",
-          markScheme: [
-            {
-              point: "SO₂ comes from sulfur impurities inside fossil fuels",
-              keywords: ["impurit", "fuel"],
-            },
-            {
-              point:
-                "NOₓ forms from N₂ and O₂ in the air reacting at high engine temperatures",
-              keywords: ["air", "high temperature", "engine"],
-            },
-            {
-              point:
-                "Damaging effects: kills fish/aquatic life, damages trees/forests, or corrodes limestone/metals",
-              keywords: [
-                "fish",
-                "lake",
-                "aquatic",
-                "tree",
-                "forest",
-                "limestone",
-                "corrod",
-              ],
-            },
-          ],
+          markScheme: [{"point":"SO₂ comes from sulfur impurities inside fossil fuels","keywords":["impurit","fuel"]},{"point":"NOₓ forms from N₂ and O₂ in the air reacting at high engine temperatures","keywords":["air","high temperature","engine"]},{"point":"One damaging effect of acid rain, e.g. it kills fish and other aquatic life in lakes","keywords":["fish","lake","aquatic","tree","forest"]},{"point":"A second, different damaging effect, e.g. it damages trees, or corrodes limestone buildings or metal structures","keywords":["tree","forest","limestone","corrod","building","metal"]}],
           hints: [
             "Carefully distinguish WHERE the sulfur atoms come from vs WHERE the nitrogen atoms come from!",
             "Name two concrete ecosystems or materials harmed by acidic rainwater.",
@@ -941,34 +912,12 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           guideRef: "combustion-pollution",
-          marks: 3,
+          marks: 4,
           question:
             "Explain how greenhouse gases such as carbon dioxide and methane warm the Earth's climate, and name two practical ways society can cut their emissions.",
           modelAnswer:
             "Incoming short-wave sunlight passes easily through the atmosphere to heat the surface. When the surface re-emits long-wave infrared radiation back upward, greenhouse molecules absorb and trap this heat in the lower atmosphere. Society can cut emissions by switching to renewable solar and wind electricity, using electric vehicles or public transport, and insulating buildings.",
-          markScheme: [
-            {
-              point: "Short-wavelength sunlight passes through to heat Earth",
-              keywords: ["short-wave", "sunlight", "solar"],
-            },
-            {
-              point:
-                "Greenhouse gases absorb/trap outgoing long-wavelength infrared radiation",
-              keywords: ["infrared", "trap", "absorb", "long-wave"],
-            },
-            {
-              point:
-                "Two practical reductions (e.g. renewable solar/wind power, electric vehicles, insulation, public transport)",
-              keywords: [
-                "renewable",
-                "solar",
-                "wind",
-                "electric",
-                "insulation",
-                "public transport",
-              ],
-            },
-          ],
+          markScheme: [{"point":"Short-wavelength sunlight passes through to heat Earth","keywords":["short-wave","sunlight","solar"]},{"point":"Greenhouse gases absorb/trap outgoing long-wavelength infrared radiation","keywords":["infrared","trap","absorb","long-wave"]},{"point":"One practical way to cut emissions, e.g. renewable (solar or wind) electricity instead of burning fossil fuels","keywords":["renewable","solar","wind","public transport"]},{"point":"A second, different practical way, e.g. electric vehicles or public transport, insulating buildings, or cutting methane from cattle and landfill","keywords":["electric vehicle","electric car","public transport","insulat","cattle","beef","less meat","landfill"]}],
           hints: [
             "Distinguish between incoming sunlight and outgoing infrared heat radiation.",
             "Include two realistic low-carbon technologies or lifestyle shifts.",
@@ -979,33 +928,12 @@ export const practice: TopicPractice = {
           kind: "written",
           difficulty: "core",
           guideRef: "fractional-distillation-oil",
-          marks: 3,
+          marks: 4,
           question:
             "Compare the fractions petrol and heavy fuel oil in terms of chain length, viscosity, flammability, and where each condenses in the tower.",
           modelAnswer:
             "Petrol consists of much shorter molecules and condenses much higher up in a cooler zone near the top of the column. Petrol is runnier (less viscous) than thick heavy fuel oil and ignites far more easily (higher flammability).",
-          markScheme: [
-            {
-              point:
-                "Petrol has shorter chains and condenses higher up (cooler top zone)",
-              keywords: ["shorter", "higher", "top", "cooler"],
-            },
-            {
-              point:
-                "Petrol is runnier / less viscous than thick heavy fuel oil",
-              keywords: ["runn", "thicker", "less viscous", "lower viscosity"],
-            },
-            {
-              point:
-                "Petrol ignites more easily / has higher flammability than heavy fuel oil",
-              keywords: [
-                "ignit",
-                "more flammable",
-                "burns more easily",
-                "higher flammability",
-              ],
-            },
-          ],
+          markScheme: [{"point":"Petrol has shorter chains than heavy fuel oil","keywords":["shorter","longer chain","longer molecule"]},{"point":"Petrol condenses near the top of the column, higher up than heavy fuel oil (temperatures are not needed for the mark)","keywords":["higher up","higher in","condenses higher","near the top","at the top","cooler"]},{"point":"Petrol is runnier / less viscous than thick heavy fuel oil","keywords":["runn","thicker","less viscous","lower viscosity"]},{"point":"Petrol ignites more easily / has higher flammability than heavy fuel oil","keywords":["ignit","catches fire","more flammable","burns more easily","higher flammability"]}],
           hints: [
             "Recall where petrol sits compared with heavy fuel oil (top vs near bottom).",
             "Make clear comparative statements ('shorter', 'runnier/less viscous', 'ignites more easily').",
@@ -1080,7 +1008,7 @@ export const practice: TopicPractice = {
       guideRef: "hydrocarbons-alkanes",
       strategy: "Set up an algebraic equation for Mr",
       question:
-        "An unknown **alkane** ({{C_nH_{2n+2}}}) has a relative molecular mass ({{M_r}}) of **114** (using {{A_r(C) = 12}} and {{A_r(H) = 1}}). How many **carbon atoms** ({{n}}) are in one molecule of this alkane?",
+        "An unknown **alkane** ({{C_{n}H_{2n+2}}}) has a relative molecular mass ({{M_r}}) of **114** (using {{A_r(C) = 12}} and {{A_r(H) = 1}}). How many **carbon atoms** ({{n}}) are in one molecule of this alkane?",
       answer: { type: "number", value: 8, display: "8" },
       traps: [
         {
@@ -1090,7 +1018,7 @@ export const practice: TopicPractice = {
         },
       ],
       solution: [
-        "Write an expression for {{M_r}} of {{C_nH_{2n+2}}}: {{12n + (2n + 2) = 14n + 2}}.",
+        "Write an expression for {{M_r}} of {{C_{n}H_{2n+2}}}: {{12n + (2n + 2) = 14n + 2}}.",
         "Set {{14n + 2 = 114}} → {{14n = 112}}.",
         "Divide by 14: {{n = 112 / 14 = 8}} (octane, {{C_8H_{18}}}).",
       ],
@@ -1116,7 +1044,7 @@ export const practice: TopicPractice = {
       ],
       answerIndex: 0,
       explanation:
-        "Because a starting alkane has formula {{C_nH_{2n+2}}} (two 'extra' hydrogens), cracking cannot convert all of it solely into alkenes ({{C_mH_{2m}}}) without releasing hydrogen — instead, cracking always produces a **mixture** containing at least one shorter **alkane** alongside the **alkene(s)** (which must later be separated by fractional distillation).",
+        "Because a starting alkane has formula {{C_{n}H_{2n+2}}} (two 'extra' hydrogens), cracking cannot convert all of it solely into alkenes ({{C_{m}H_{2m}}}) without releasing hydrogen — instead, cracking always produces a **mixture** containing at least one shorter **alkane** alongside the **alkene(s)** (which must later be separated by fractional distillation).",
       hints: [
         "Compare the general formula of an alkane (CₙH₂ₙ₊₂) with the general formula of alkenes (CₘH₂ₘ).",
         "Can you turn C₁₀H₂₂ purely into C₂H₄ molecules without leaving 2 extra H atoms behind?",
@@ -1199,7 +1127,7 @@ export const practice: TopicPractice = {
         },
         {
           point:
-            "Protects health by removing toxic CO (haemoglobin) and lung-irritating NOₓ (smog/asthma/acid rain)",
+            "Protects health by removing toxic CO (which binds to haemoglobin) and/or NOₓ (which irritates the lungs and helps form smog)",
           keywords: [
             "toxic",
             "poison",

@@ -97,7 +97,7 @@ export const practice: TopicPractice = {
         { spec: { type: "text", accept: ["alkaline", "basic", "alkali", "base"] }, feedback: "Metals form basic/alkaline oxides; non-metals form acidic oxides (pH < 7)." },
       ],
       hints: [
-        "Remember that CO₂ and SO₂ dissolving in rainwater create acid rain.",
+        "Remember that sulfur dioxide and nitrogen dioxide dissolve in rainwater and cause acid rain.",
       ],
       solution: [
         "Non-metal oxides dissolve in water to form **acidic** solutions (pH < 7).",
@@ -111,7 +111,7 @@ export const practice: TopicPractice = {
       question: "Name the gas released whenever a Group 1 alkali metal reacts with cold water.",
       answer: {
         type: "text",
-        accept: ["hydrogen", "hydrogen gas", "h2"],
+        accept: ["hydrogen","hydrogen gas","h2","h2 gas","hydrogen h2","hydrogen gas h2"],
         display: "hydrogen",
       },
       traps: [
@@ -185,12 +185,12 @@ export const practice: TopicPractice = {
       difficulty: "warmup",
       guideRef: "group7-group0",
       question: "Which Group number contains the unreactive monatomic noble gases helium, neon, and argon?",
-      answer: { type: "text", accept: ["0", "18", "group 0", "group 18"], display: "0" },
+      answer: { type: "text", accept: ["0","18","8","group 0","group 18","group 8","viii","group viii","zero","group zero","0 or 8","group 0 or 8"], display: "0" },
       hints: [
         "It sits on the far right edge of the Periodic Table.",
       ],
       solution: [
-        "The noble gases sit in **Group 0** (sometimes numbered Group 18 in university IUPAC tables, and Group 0 in UK/Tanglin Science).",
+        "The noble gases sit in **Group 0** in UK science. Some tables call it Group 8 (or VIII), and the IUPAC numbering used at university calls it Group 18.",
       ],
     },
   ],
@@ -322,8 +322,8 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Mendeleev left gaps for undiscovered elements and accurately predicted their properties so known elements stayed lined up in matching chemical families. He also swapped a few pairs out of strict atomic mass order (such as tellurium and iodine) so elements with similar chemical properties sat in the same group. Today, elements are arranged strictly by increasing atomic number (proton number).",
           markScheme: [
-            { point: "Left gaps for undiscovered elements and predicted their properties", keywords: ["gaps", "undiscovered", "predict"] },
-            { point: "Swapped pairs (e.g., Te and I) to keep elements with similar chemical properties in the same group", keywords: ["swapped", "similar properties", "similar chemical"] },
+            { point: "One improvement: left gaps for undiscovered elements / predicted the properties of the missing elements / swapped a pair (e.g. Te and I) so that elements with similar properties shared a group", keywords: ["gap","gaps","empty space","blank space","left space"] },
+            { point: "A second, different improvement from that list (gaps / predictions / putting chemical properties before mass order)", keywords: ["predict","swap","similar properties","similar chemical"] },
             { point: "Modern Periodic Table is ordered by increasing atomic (proton) number", keywords: ["atomic number", "proton number"] },
           ],
           commonError: "Forgetting to explain WHY Mendeleev swapped pairs (to keep elements with similar chemical properties in the same vertical group).",
@@ -336,7 +336,7 @@ export const practice: TopicPractice = {
           question: "Name the single metallic element that is a liquid at standard room temperature (20 °C).",
           answer: {
             type: "text",
-            accept: ["mercury", "hg"],
+            accept: ["mercury","hg","mercury hg","hg mercury"],
             display: "mercury",
           },
           traps: [
@@ -473,7 +473,7 @@ export const practice: TopicPractice = {
           kind: "mcq",
           difficulty: "core",
           guideRef: "group7-group0",
-          question: "Which halogen displacement mixture will turn a colourless salt solution orange-brown?",
+          question: "In which mixture does a displacement reaction turn a colourless salt solution orange-brown?",
           options: [
             "Bromine water added to sodium chloride solution",
             "Iodine solution added to potassium bromide solution",
@@ -482,11 +482,11 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 2,
           hints: [
-            "Only a MORE reactive halogen displaces a less reactive halide ion.",
+            "Only a MORE reactive halogen displaces a less reactive halogen from its salt.",
             "Orange-brown aqueous colour indicates displaced bromine (Br₂).",
           ],
           explanation:
-            "Chlorine is more reactive than bromine, so Cl₂ + 2KBr → 2KCl + Br₂ releases aqueous bromine, turning the colourless solution orange-brown.",
+            "Chlorine is more reactive than bromine, so Cl₂ + 2KBr → 2KCl + Br₂ releases aqueous bromine, turning the colourless solution orange-brown. (Bromine water added to sodium chloride looks orange too, but only because bromine water is orange: nothing reacts.)",
         },
         {
           id: "periodic-table-p1-q15",
@@ -568,7 +568,7 @@ export const practice: TopicPractice = {
           ],
           answerIndex: 1,
           hints: [
-            "Group 2 metals have 2 electrons in their outermost shell (except helium, 2, which is Group 0).",
+            "Group 2 metals have 2 electrons in their outermost shell. (Helium also has 2, but it is not a metal: its shell is full, so it is in Group 0.)",
             "Look at the final number in each configuration.",
           ],
           explanation:
@@ -669,7 +669,7 @@ export const practice: TopicPractice = {
           question: "Bromine has a melting point of −7 °C and a boiling point of 59 °C. What is the physical state of bromine at 75 °C?",
           answer: {
             type: "text",
-            accept: ["gas", "a gas", "vapour", "vapor"],
+            accept: ["gas","a gas","gaseous","vapour","vapor"],
             display: "gas",
           },
           traps: [
@@ -798,7 +798,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Tube A turns brown (aqueous iodine formed)", keywords: ["turns brown", "brown", "dark brown", "orange-brown"] },
             { point: "Chlorine is more reactive than iodine so it displaces iodine from KI", keywords: ["more reactive", "displaces iodine", "displace"] },
-            { point: "Tube B shows no reaction", keywords: ["no reaction", "does not react", "doesn't react"] },
+            { point: "Tube B: no reaction / no change (it just stays the brown of the iodine that was added)", keywords: ["no reaction","does not react","doesn't react","no change","stays brown","stays the same","remains brown"] },
             { point: "Iodine is less reactive than chlorine so it cannot displace chloride ions", keywords: ["less reactive", "cannot displace", "can't displace"] },
           ],
           commonError: "Predicting a displacement in BOTH tubes — displacement only works in the downward direction of Group 7 (more reactive displaces less reactive).",
@@ -929,18 +929,18 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "mendeleev-layout",
       strategy: "Link isotopes to historical mass-order anomalies",
-      question: "Argon has atomic number 18 and relative atomic mass 39.9, whereas potassium has atomic number 19 and relative atomic mass 39.1. Explain (a) why ordering strictly by atomic mass would place these two elements in the wrong chemical groups, and (b) how isotopes explain why argon atoms have a higher average mass despite having fewer protons. [4 marks]",
+      question: "Argon has atomic number 18 and relative atomic mass 39.9, whereas potassium has atomic number 19 and relative atomic mass 39.1. Explain (a) why ordering strictly by atomic mass would place these two elements in the wrong chemical groups, (b) how isotopes explain why argon atoms have a higher average mass despite having fewer protons, and (c) how the modern Periodic Table avoids this problem. [4 marks]",
       marks: 4,
       hints: [
         "State which chemical groups argon (2,8,8) and potassium (2,8,8,1) belong in based on their reactions.",
         "Explain what would happen if mass order swapped them (inert gas in Group 1, reactive alkali metal in Group 0!).",
-        "Explain the mass paradox using neutron counts in argon's main isotope (argon-40 has 22 neutrons vs potassium-39 with 20 neutrons).",
+        "Explain the mass paradox using neutron counts in argon's main isotope (argon-40 has 22 neutrons vs potassium-39 with 20 neutrons). Then say which number orders the modern table.",
       ],
       modelAnswer:
         "Ordering strictly by atomic mass would place reactive potassium (39.1) in Group 0 with the unreactive noble gases and inert argon (39.9) in Group 1 with the reactive alkali metals, contradicting their chemical properties and electronic configurations (Ar 2,8,8 vs K 2,8,8,1). Argon has a higher average mass despite having 1 fewer proton because its most abundant natural isotope (argon-40) contains more neutrons (22 neutrons) than potassium's most abundant isotope (potassium-39, with 20 neutrons). Ordering the modern Periodic Table by atomic number (proton number) places both in the right groups.",
       markScheme: [
-        { point: "Mass order would wrongly put reactive potassium in Group 0 and inert argon in Group 1", keywords: ["group 0", "group 1", "noble gas", "alkali metal", "wrong group"] },
-        { point: "Argon has full outer shell (2,8,8) while potassium has 1 outer electron (2,8,8,1)", keywords: ["2,8,8", "full outer shell", "1 outer", "one outer"] },
+        { point: "Mass order (K 39.1, then Ar 39.9) would wrongly put potassium in Group 0 and argon in Group 1", keywords: ["group 0", "group 1", "noble gas", "alkali metal", "wrong group"] },
+        { point: "Why those groups are wrong: argon is unreactive / has a full outer shell (2,8,8), but potassium is very reactive / has 1 outer electron (2,8,8,1)", keywords: ["2,8,8","full outer shell","1 outer","one outer","unreactive","inert"] },
         { point: "Argon's main isotope has more neutrons than potassium's main isotope", keywords: ["isotope", "more neutrons", "22 neutrons"] },
         { point: "Modern table orders by atomic (proton) number to solve this", keywords: ["proton number", "atomic number"] },
       ],
@@ -971,7 +971,7 @@ export const practice: TopicPractice = {
       kind: "short",
       difficulty: "challenge",
       guideRef: "group7-group0",
-      strategy: "Compute liquid range and extrapolate halogen trend",
+      strategy: "Subtract a negative number to compare boiling points",
       question: "The boiling points of the first four halogens are F₂ (−188 °C), Cl₂ (−35 °C), Br₂ (59 °C), and I₂ (184 °C). By how many °C is the boiling point of iodine higher than the boiling point of chlorine?",
       answer: { type: "number", value: 219, display: "219" },
       traps: [

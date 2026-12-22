@@ -6,7 +6,7 @@ import { useId, useState } from "react";
 import type { ExamPaper } from "@/lib/types";
 import type { AttemptState } from "@/lib/profileTypes";
 import { useStore } from "@/lib/store";
-import { PaperRunner } from "./PaperRunner";
+import { PaperRunner, weightOf } from "./PaperRunner";
 
 export interface ExamViewProps {
   papers: ExamPaper[];
@@ -32,13 +32,15 @@ const attemptKey = (p: ExamPaper) => `exam:${p.id}`;
 
 function paperStatus(paper: ExamPaper, a: AttemptState | undefined): PaperStatus {
   if (!a) return { kind: "new" };
-  const total = paper.questions.length;
   if (a.completed) {
+    let total = 0;
     let score = 0;
     let toMark = 0;
     for (const q of paper.questions) {
       const r = a.results[q.id];
-      if (r) score += r.r;
+      const w = weightOf(q, true);
+      total += w;
+      if (r) score += r.r * w;
       else if (q.kind === "written") toMark++;
     }
     return { kind: "done", pct: total ? Math.round((100 * score) / total) : 0, toMark };
@@ -224,7 +226,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
         <p className="text-xs font-black uppercase tracking-wider text-brand">Tanglin Trust School · Year 9 Science</p>
         <h1 className="text-2xl font-black tracking-tight sm:text-3xl">Year 9 Science Mock Exams</h1>
         <p className="max-w-2xl text-ink-2">
-          Biology, Chemistry & Physics 45-min End-of-Year mocks plus a Scientific Skills paper — marked at the end like a real Tanglin Year 9 sitting.
+          Biology, Chemistry & Physics 45-min End-of-Year mocks plus a Scientific Skills paper — marked at the end, like a real exam.
         </p>
         {papers.length && done.length ? (
           <p className="text-sm font-bold text-ink-2">

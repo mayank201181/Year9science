@@ -6,14 +6,14 @@ export const guide: TopicGuide = {
   strand: "Scientific Skills",
   icon: "🧪",
   summary: "Design fair tests, draw 2D lab diagrams, process anomalies, plot best-fit graphs, and evaluate experimental errors like a research scientist.",
-  intro: "Every discovery in Biology, Chemistry, and Physics starts with a reliable investigation. Whether you are measuring enzyme activity, salt crystals, or electrical resistance in a Tanglin lab, the same universal toolkit turns messy observations into rock-solid scientific evidence.",
+  intro: "Good science in Biology, Chemistry, and Physics rests on reliable investigations. Whether you are measuring enzyme activity, salt crystals, or electrical resistance in a Tanglin lab, the same universal toolkit turns messy observations into rock-solid scientific evidence.",
   guide: [
     {
       id: "variables-fair-testing",
       heading: "Identifying Variables, Hypotheses & Fair Testing",
       discovery: {
         problem: "Maya wants to test whether warm water dissolves sugar faster than cold water. She puts 1 teaspoon of icing sugar into 100 cm³ of 60 °C water and stirs rapidly, then puts 1 sugar cube into 250 cm³ of 20 °C water without stirring. The 60 °C water finishes first. Can Maya conclude that higher temperature increases dissolving speed?",
-        idea: "No! Maya changed **four** things at once (temperature, surface area of the sugar, water volume, and stirring). Because multiple factors changed, it is impossible to know which one caused the faster dissolving. To make a **fair test**, you must change ONLY the one factor you are investigating (**independent variable**), measure one clear outcome (**dependent variable**), and keep every other factor strictly identical (**control variables**).",
+        idea: "No! Maya changed **at least four** things at once (temperature, surface area of the sugar, water volume, and stirring; the teaspoon and the cube may not even hold the same mass of sugar). Because multiple factors changed, it is impossible to know which one caused the faster dissolving. To make a **fair test**, you must change ONLY the one factor you are investigating (**independent variable**), measure one clear outcome (**dependent variable**), and keep every other factor strictly identical (**control variables**).",
       },
       body: `Every scientific investigation revolves around three types of **variables** — quantities or conditions that can change during an experiment:
 
@@ -23,7 +23,7 @@ export const guide: TopicGuide = {
 
 Before collecting data, scientists write a **testable hypothesis**: a clear prediction linking the independent variable to the dependent variable, backed by a scientific reason. For example: *"As the temperature of the water increases, the time taken for 5.0 g of sugar to dissolve will decrease, because particles have more kinetic energy and collide more frequently."*
 
-A **repeatable method** reads like a precise recipe that another student could follow without asking you a single question. Every strong Year 9 method includes:
+A **clear method** reads like an exact recipe. You could follow it again and get similar results (**repeatable**), and another student could follow it without asking you a single question and get the same pattern (**reproducible**). Every strong Year 9 method includes:
 1. Named **apparatus** with sizes (e.g. 100 cm³ measuring cylinder, 250 cm³ beaker, digital balance, stopwatch).
 2. Specific **quantities** for all control variables (exact volumes, masses, concentrations).
 3. At least **5 values** of the independent variable and **3 repeats** at each value to spot anomalies and calculate a mean.
@@ -33,13 +33,13 @@ A **repeatable method** reads like a precise recipe that another student could f
   <text x="280" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Anatomy of a Fair Test: Changing ONLY the Independent Variable</text>
   <rect x="22" y="38" width="166" height="44" rx="8" fill="var(--brand-soft)" stroke="var(--brand)" stroke-width="1.2"/>
   <text x="105" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="var(--brand)">INDEPENDENT (Change)</text>
-  <text x="105" y="72" text-anchor="middle" font-size="11" fill="var(--ink)">Water temperature: 20, 40, 60 °C</text>
+  <text x="105" y="72" text-anchor="middle" font-size="10" fill="var(--ink)">Water temperature: 20, 40, 60 °C</text>
   <rect x="198" y="38" width="164" height="44" rx="8" fill="var(--surface-2)" stroke="var(--good)" stroke-width="1.2"/>
   <text x="280" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="var(--good)">DEPENDENT (Measure)</text>
   <text x="280" y="72" text-anchor="middle" font-size="11" fill="var(--ink)">Time to dissolve (stopwatch, s)</text>
   <rect x="372" y="38" width="166" height="44" rx="8" fill="var(--surface-2)" stroke="var(--ink-2)" stroke-width="1.2"/>
   <text x="455" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">CONTROLS (Keep Same)</text>
-  <text x="455" y="72" text-anchor="middle" font-size="11" fill="var(--ink-2)">100 cm³ water · 5.0 g sugar · no stir</text>
+  <text x="455" y="72" text-anchor="middle" font-size="10" fill="var(--ink-2)">100 cm³ water · 5.0 g sugar · no stir</text>
   <g transform="translate(55,105)">
     <path d="M 10 0 L 10 88 L 94 88 L 94 0" fill="none" stroke="var(--ink)" stroke-width="2"/>
     <rect x="12" y="34" width="80" height="52" fill="var(--brand-soft)" opacity="0.65"/>
@@ -68,13 +68,13 @@ A **repeatable method** reads like a precise recipe that another student could f
   <text x="280" y="242" text-anchor="middle" font-size="11" fill="var(--ink-2)">Valid conclusion: because ONLY temperature changed, any difference in time is caused by temperature.</text>
 </svg>`,
       diagramCaption: "Controlling water volume, solute mass, and stirring isolates temperature as the sole cause of any change in dissolving time.",
-      whyItWorks: "Controlling every confounding factor guarantees **validity**: your investigation genuinely answers the question you set out to test. If even one influential variable drifts — such as acid concentration or initial temperature — two explanations compete for the same data and your conclusion collapses.",
+      whyItWorks: "Controlling every confounding factor is essential for **validity**: only then can your investigation genuinely answer the question you set out to test. If even one influential variable drifts — such as acid concentration or initial temperature — two explanations compete for the same data and your conclusion collapses.",
       keyPoints: [
         "**Independent variable (IV):** the single factor you deliberately change across a sensible range (usually at least 5 values).",
         "**Dependent variable (DV):** the factor you measure with a named instrument and unit to see the effect of changing the IV.",
         "**Control variables (CVs):** all other factors kept constant; specify **volume**, **mass**, or **concentration** — never the vague word 'amount'.",
         "A **control experiment** (such as boiled enzyme or water with no solute) provides a baseline showing what happens without the treatment.",
-        "Every risk assessment links a **hazard** (the dangerous object/chemical), a **risk** (how it could harm you), and a **precaution** (how to reduce the risk).",
+        "Every risk assessment links a **hazard** (something that could cause harm, such as an object or chemical), a **risk** (the harm it could do to you, and how likely that is), and a **precaution** (how to reduce the risk).",
       ],
       strategies: [
         "Ask the **'I Change / I Measure / Keep Same'** check before writing anything in a planning question.",
@@ -87,14 +87,14 @@ A **repeatable method** reads like a precise recipe that another student could f
           title: "Identifying IV, DV, and Control Variables",
           problem: "A student investigates how the concentration of hydrochloric acid affects the volume of hydrogen gas produced in 60 seconds when reacting with magnesium ribbon. Identify the IV, DV, and three specific control variables.",
           steps: [
-            "Spot what the student deliberately changes: the **concentration of hydrochloric acid** (e.g. 0.5, 1.0, 1.5, 2.0 mol/dm³). This is the **independent variable**.",
+            "Spot what the student deliberately changes: the **concentration of hydrochloric acid** (e.g. 0.4, 0.8, 1.2, 1.6, 2.0 mol/dm³). This is the **independent variable**.",
             "Spot what is measured as the outcome: the **volume of hydrogen gas produced in 60 seconds** (in cm³ using a gas syringe). This is the **dependent variable**.",
             "List every other factor that affects reaction rate and give measurable quantities (not 'amount'): (1) **volume** of hydrochloric acid (e.g. 25 cm³), (2) **length/mass** and surface area of magnesium ribbon (e.g. 3.0 cm strip), (3) **starting temperature** of the acid (e.g. 25 °C).",
           ],
           answer: "IV: concentration of hydrochloric acid; DV: volume of hydrogen gas produced in 60 s (cm³); CVs: volume of acid, mass/length of magnesium ribbon, starting temperature.",
           yourTurn: {
             question: "A student investigates how the length of a wire affects its electrical resistance, keeping the wire material, thickness, and temperature constant. Which variable (independent, dependent, or control) is the thickness of the wire?",
-            answer: { type: "text", accept: ["control", "control variable", "cv"], display: "control variable" },
+            answer: { type: "text", accept: ["control","control variable","cv","controlled","controlled variable"], display: "control variable" },
             solution: "The wire's thickness is deliberately kept constant so it does not affect the resistance measurement — therefore it is a **control variable**.",
           },
         },
@@ -115,7 +115,7 @@ A **repeatable method** reads like a precise recipe that another student could f
       heading: "Scientific Diagrams, Results Tables & Data Calculations",
       discovery: {
         problem: "Four trials measuring the time for a marble chip to stop fizzing give **34.2 s**, **34.6 s**, **51.8 s**, and **34.4 s**. One student calculates the mean as **38.75 s** and writes `38.75 s` in every row of the table. Spot all three mistakes!",
-        idea: "First, **51.8 s** is way out of line with the other three trials — it is an **anomalous result** and must be circled and **excluded** from the mean: {{(34.2 + 34.6 + 34.4) / 3}} = **34.4 s**. Second, **units (`s`) belong ONLY in the column header**, never beside individual numbers. Third, the mean should match the **1 decimal place** precision of the raw stopwatch readings, not jump to 2 decimal places.",
+        idea: "First, **51.8 s** is way out of line with the other three trials — it is an **anomalous result** and must be circled and **excluded** from the mean: {{(34.2 + 34.6 + 34.4) / 3}} = **34.4 s**. Second, **units (`s`) belong ONLY in the column header**, never beside individual numbers. Third, the mean should be given to **1 decimal place**, like the raw stopwatch readings, not jump to 2 decimal places.",
       },
       body: [
         "Clear presentation lets any scientist read your experiment in seconds without guesswork.",
@@ -144,11 +144,11 @@ A **repeatable method** reads like a precise recipe that another student could f
   <polyline points="80,62 108,101 136,62" fill="none" stroke="var(--brand)" stroke-width="1.6" stroke-dasharray="4 2"/>
   <path d="M 96 116 L 96 130 L 66 206 L 150 206 L 120 130 L 120 116" fill="none" stroke="var(--ink)" stroke-width="2"/>
   <line x1="76" y1="184" x2="140" y2="184" stroke="var(--brand)" stroke-width="1.5"/>
-  <line x1="133" y1="68" x2="176" y2="68" stroke="var(--ink-2)" stroke-width="1.2"/>
+  <line x1="131.5" y1="68" x2="176" y2="68" stroke="var(--ink-2)" stroke-width="1.2"/>
   <text x="180" y="72" font-size="10.5" fill="var(--ink)">Filter paper</text>
-  <line x1="126" y1="90" x2="176" y2="90" stroke="var(--ink-2)" stroke-width="1.2"/>
+  <line x1="121" y1="90" x2="176" y2="90" stroke="var(--ink-2)" stroke-width="1.2"/>
   <text x="180" y="94" font-size="10.5" fill="var(--ink)">Filter funnel</text>
-  <line x1="138" y1="158" x2="176" y2="158" stroke="var(--ink-2)" stroke-width="1.2"/>
+  <line x1="131" y1="158" x2="176" y2="158" stroke="var(--ink-2)" stroke-width="1.2"/>
   <text x="180" y="162" font-size="10.5" fill="var(--ink)">Conical flask</text>
   <line x1="128" y1="184" x2="176" y2="184" stroke="var(--ink-2)" stroke-width="1.2"/>
   <text x="180" y="188" font-size="10.5" fill="var(--ink)">Filtrate</text>
@@ -257,7 +257,7 @@ A **repeatable method** reads like a precise recipe that another student could f
       body: [
         "A great scientific graph lets your eye see a mathematical pattern immediately. Choosing the right graph depends on the type of **independent variable**:",
         "- **Categoric (discontinuous) IV** — data sorted into named groups or labels (e.g. metal type: copper, iron, zinc; blood group: A, B, AB, O) → draw a **bar chart** with **equal-width bars and gaps between them**.\n- **Continuous numerical IV** — data measured on a continuous number scale (e.g. temperature / °C, time / s, mass / g, length / cm) → draw a **scatter / line graph** with a **line or curve of best fit**.",
-        "### Golden Rules for Plotting Graphs (SLAPUK)\n1. **Scale:** Choose simple linear increments (`1, 2, 5, 10, 20, 50` per major grid square — NEVER awkward steps like `3` or `7`) so your plotted points fill **more than half** the grid in both directions.\n2. **Line of best fit:** Draw ONE crisp **straight line** (with a ruler) or **smooth freehand curve** showing the trend, with roughly equal scatter above and below. Ignore clearly circled anomalies. **Never join points dot-to-dot!**\n3. **Axes:** Put the **independent variable on the x-axis** (horizontal) and the **dependent variable on the y-axis** (vertical).\n4. **Points:** Mark each coordinate cleanly with a sharp pencil **`×`** or **`+`** (within half a small grid square).\n5. **Units & Key:** Label both axes with **quantity and unit** (e.g. `Extension / mm`), and add a **key** if plotting more than one dataset.",
+        "### Golden Rules for Plotting Graphs (SLAPUK)\n1. **Scale:** Choose simple linear increments (`1, 2, 5, 10, 20, 50` per major grid square — NEVER awkward steps like `3` or `7`) so your plotted points fill **more than half** the grid in both directions.\n2. **Line of best fit:** Draw ONE crisp **straight line** (with a ruler) or **smooth freehand curve** showing the trend, with roughly equal scatter above and below. Ignore clearly circled anomalies. **Don't join the points dot-to-dot** (one exception at IGCSE: some Biology questions tell you to join the points with straight ruled lines, so always follow the question).\n3. **Axes:** Put the **independent variable on the x-axis** (horizontal) and the **dependent variable on the y-axis** (vertical).\n4. **Points:** Mark each coordinate cleanly with a sharp pencil **`×`** or **`+`** (within half a small grid square).\n5. **Units & Key:** Label both axes with **quantity and unit** (e.g. `Extension / mm`), and add a **key** if plotting more than one dataset.",
         "### Reading Relationships & Writing PEE Conclusions\n- **Directly proportional:** A **straight line passing through the origin `(0, 0)`** — doubling the IV exactly doubles the DV! (A straight line that misses `(0, 0)` is *linear*, NOT directly proportional.)\n- **Gradient of a straight line:** Pick two widely spaced points **on the line of best fit** (not noisy data points!) and calculate **gradient = change in y ÷ change in x** (`Δy ÷ Δx`).\n- **Interpolation vs Extrapolation:** Estimating a value *inside* your measured range is **interpolation** (reliable); extending the line *beyond* your measured data is **extrapolation** (risky, because the pattern might change!).\n- **PEE Conclusion Structure:**\n  1. **Point (Pattern):** State clearly how the DV changes as the IV increases (use *directly proportional*, *positive correlation*, *negative correlation*, or *levels off*).\n  2. **Evidence (Data):** Quote at least **two pairs of specific numbers with units** from your table or graph (e.g. *\"When temperature rose from 20 °C to 60 °C, mean rate increased from 1.2 cm³/s to 4.8 cm³/s\"*).\n  3. **Explain (Science):** Explain *why* this happened using scientific principles (particles, enzymes, forces, circuits, etc.).",
       ].join("\n\n"),
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scatter graph with straight line of best fit, gradient triangle delta y over delta x, circled anomaly, and categoric bar chart comparison">
@@ -268,8 +268,7 @@ A **repeatable method** reads like a precise recipe that another student could f
   <g stroke="var(--line)" stroke-width="0.8">
     <line x1="115" y1="38" x2="115" y2="205"/><line x1="170" y1="38" x2="170" y2="205"/>
     <line x1="225" y1="38" x2="225" y2="205"/><line x1="280" y1="38" x2="280" y2="205"/><line x1="335" y1="38" x2="335" y2="205"/>
-    <line x1="60" y1="172" x2="345" y2="172"/><line x1="60" y1="139" x2="345" y2="139"/>
-    <line x1="60" y1="106" x2="345" y2="106"/><line x1="60" y1="73" x2="345" y2="73"/><line x1="60" y1="40" x2="345" y2="40"/>
+    <line x1="60" y1="178.3" x2="345" y2="178.3"/><line x1="60" y1="151.7" x2="345" y2="151.7"/><line x1="60" y1="125" x2="345" y2="125"/><line x1="60" y1="98.3" x2="345" y2="98.3"/><line x1="60" y1="71.7" x2="345" y2="71.7"/><line x1="60" y1="45" x2="345" y2="45"/>
   </g>
   <line x1="60" y1="205" x2="335" y2="45" stroke="var(--brand)" stroke-width="2.4"/>
   <polyline points="115,173 280,173 280,77" fill="none" stroke="var(--good)" stroke-width="1.6" stroke-dasharray="5 3"/>
@@ -282,12 +281,18 @@ A **repeatable method** reads like a precise recipe that another student could f
     <path d="M276,81 L284,73 M276,73 L284,81"/>
     <path d="M331,49 L339,41 M331,41 L339,49"/>
   </g>
-  <circle cx="225" cy="166" r="10" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
-  <path d="M221,170 L229,162 M221,162 L229,170" stroke="var(--bad)" stroke-width="2"/>
-  <text x="225" y="150" text-anchor="middle" font-size="10" font-weight="700" fill="var(--bad)">Anomaly</text>
+  <circle cx="225" cy="154" r="10" fill="none" stroke="var(--bad)" stroke-width="1.8"/>
+  <path d="M221,158 L229,150 M221,150 L229,158" stroke="var(--bad)" stroke-width="2"/>
+  <text x="225" y="138" text-anchor="middle" font-size="10" font-weight="700" fill="var(--bad)">Anomaly</text>
   <text x="200" y="236" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">Force (IV) / N</text>
   <text x="18" y="125" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)" transform="rotate(-90 18 125)">Extension (DV) / mm</text>
   <text x="53" y="218" text-anchor="end" font-size="10" fill="var(--ink-2)">0</text>
+  <text x="54" y="181.8" text-anchor="end" font-size="10" fill="var(--ink-2)">5</text>
+  <text x="54" y="155.2" text-anchor="end" font-size="10" fill="var(--ink-2)">10</text>
+  <text x="54" y="128.5" text-anchor="end" font-size="10" fill="var(--ink-2)">15</text>
+  <text x="54" y="101.8" text-anchor="end" font-size="10" fill="var(--ink-2)">20</text>
+  <text x="54" y="75.2" text-anchor="end" font-size="10" fill="var(--ink-2)">25</text>
+  <text x="54" y="48.5" text-anchor="end" font-size="10" fill="var(--ink-2)">30</text>
   <text x="115" y="218" text-anchor="middle" font-size="10" fill="var(--ink-2)">1</text>
   <text x="170" y="218" text-anchor="middle" font-size="10" fill="var(--ink-2)">2</text>
   <text x="225" y="218" text-anchor="middle" font-size="10" fill="var(--ink-2)">3</text>
@@ -362,8 +367,8 @@ A **repeatable method** reads like a precise recipe that another student could f
         "Evaluating an experiment means judging **how trustworthy your measurements are** and suggesting **specific, practical ways to improve them**. Mastering the exact scientific vocabulary is essential because everyday English mixes these terms up!",
         "### 1. Accuracy vs Precision\n- **Accurate:** A measurement is **close to the true value**.\n- **Precise:** Repeat measurements are **closely clustered around the mean** (small spread / small range). A set of readings can be precise *without* being accurate!",
         "### 2. Repeatability vs Reproducibility\n- **Repeatable:** The **same person**, using the **same method and equipment**, gets similar results when repeating the experiment.\n- **Reproducible:** A **different person** (or using **different equipment or a different method**) obtains the same pattern/result. Reproducibility gives scientists far stronger confidence than repeatability alone.",
-        "### 3. Systematic Errors vs Random Errors\n- **Systematic Error:** Causes all readings to differ from the true value by a **consistent amount in the same direction** (e.g. a **zero error** on a newton meter or balance, or consistently reading a ruler at an angle from one side). It reduces **accuracy** and **cannot** be fixed by repeating and averaging — you must recalibrate, tare/zero the apparatus, or subtract the zero error.\n- **Random Error:** Unpredictable fluctuations around the true value in **either direction** (e.g. human reaction time starting a stopwatch, judging by eye when a cross disappears under cloudy liquid, drafts blowing a Bunsen flame). It reduces **precision** (widens the spread) and **can be reduced** by taking **more repeats** and calculating a **mean** (or using automated sensors/data loggers).",
-        "### 4. Resolution & Concrete Improvements\n- **Resolution:** The **smallest change** a measuring instrument can detect (the value of one smallest scale division). A digital thermometer reading to `0.1 °C` has higher resolution than an alcohol thermometer marked every `1 °C`.\n- **Golden Rule for Improvements:** Never write vague answers like *\"be more careful\"* or *\"use better equipment\"*. Always name the **exact equipment upgrade** and explain **which error it reduces**:\n  - Replace a measuring cylinder with a **gas syringe** (higher resolution, prevents soluble gas dissolving in water).\n  - Replace a liquid-in-glass thermometer with a **digital temperature probe / data logger** (higher resolution, eliminates parallax error).\n  - Use a **water bath** instead of a Bunsen burner (maintains a steady controlled temperature).\n  - Use a **light gate / colorimeter** instead of judging by eye (removes human reaction time / subjective endpoint judgment).",
+        "### 3. Systematic Errors vs Random Errors\n- **Systematic Error:** Causes all readings to differ from the true value by a **consistent amount in the same direction** (e.g. a **zero error** on a newton meter or balance, or consistently reading a ruler at an angle from one side). It reduces **accuracy** and **cannot** be fixed by repeating and averaging — you must recalibrate, tare/zero the apparatus, or subtract the zero error.\n- **Random Error:** Unpredictable fluctuations around the true value in **either direction** (e.g. human reaction time starting a stopwatch, judging by eye when a cross disappears under cloudy liquid, draughts blowing a Bunsen flame). It reduces **precision** (widens the spread) and **can be reduced** by taking **more repeats** and calculating a **mean** (or using automated sensors/data loggers).",
+        "### 4. Resolution & Concrete Improvements\n- **Resolution:** The **smallest change** a measuring instrument can detect (the value of one smallest scale division). A digital thermometer reading to `0.1 °C` has higher resolution than an alcohol thermometer marked every `1 °C`.\n- **Golden Rule for Improvements:** Never write vague answers like *\"be more careful\"* or *\"use better equipment\"*. Always name the **exact equipment upgrade** and explain **which error it reduces**:\n  - Replace an upside-down measuring cylinder over water with a **gas syringe** (no gas can dissolve in the water before it is measured).\n  - Replace a liquid-in-glass thermometer with a **digital temperature probe / data logger** (higher resolution, eliminates parallax error).\n  - Use a **water bath** instead of a Bunsen burner (maintains a steady controlled temperature).\n  - Use a **light gate / colorimeter** instead of judging by eye (removes human reaction time / subjective endpoint judgment).",
       ].join("\n\n"),
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four bullseye targets comparing high and low accuracy and precision, highlighting systematic error and random error">
   <rect x="0" y="0" width="560" height="250" rx="12" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
@@ -497,7 +502,7 @@ A **repeatable method** reads like a precise recipe that another student could f
     misconceptions: [
       { wrong: "Never Write ❌: 'Keep the amount of acid the same.'", right: "Write Instead ✅: 'Keep the **volume** (25 cm³) and **concentration** (1.0 mol/dm³) of acid the same.'" },
       { wrong: "Never Write ❌: Put units beside every number in a table (`12 s`, `15 s`) and average the anomaly in.", right: "Write Instead ✅: Put units **only in the header** (`Time / s`), circle the anomaly, and **exclude it** before dividing by the remaining trials." },
-      { wrong: "Never Write ❌: Join plotted graph points dot-to-dot with a ruler.", right: "Write Instead ✅: Draw ONE smooth **straight line** or **smooth curve of best fit** ignoring anomalies." },
+      { wrong: "Never Write ❌: Join plotted graph points dot-to-dot with a ruler.", right: "Write Instead ✅: Draw ONE smooth **straight line** or **smooth curve of best fit** ignoring anomalies (unless the question tells you to join the points with ruled lines)." },
       { wrong: "Never Write ❌: 'Any straight-line graph shows direct proportionality.'", right: "Write Instead ✅: 'Direct proportionality requires a **straight line passing through the origin (0, 0)**.'" },
       { wrong: "Never Write ❌: 'Do more repeats to fix a zero error / systematic error.'", right: "Write Instead ✅: 'Repeats only reduce **random** errors; fix a **systematic** error by zeroing/recalibrating the instrument or subtracting the zero error.'" },
       { wrong: "Never Write ❌: 'Improve the experiment by being more careful and preventing human error.'", right: "Write Instead ✅: 'Name a specific fix, e.g. use a **water bath** to control temperature or a **data logger/light gate** to remove reaction-time error.'" },
@@ -505,7 +510,7 @@ A **repeatable method** reads like a precise recipe that another student could f
     examMistakes: [
       "Dividing by the original total number of trials (e.g. 4) instead of the remaining concordant trials (e.g. 3) after excluding an anomaly.",
       "Swapping the axes and plotting the independent variable on the y-axis instead of the x-axis.",
-      "Choosing an uneven or awkward axis scale (like 0, 5, 10, 20, 50 or steps of 3) instead of a linear scale.",
+      "Choosing an uneven axis scale (like 0, 5, 10, 20, 50) or awkward steps (like 3s or 7s) instead of equal, easy-to-read steps.",
       "Forgetting to include specific numbers with units when asked to 'use the data to describe the trend' in a conclusion.",
       "Confusing **precise** (tight repeats) with **accurate** (close to the true value) when analysing bullseye or trial data.",
       "Mixing up **repeatable** (same person & kit) with **reproducible** (different person/kit/method).",
@@ -532,7 +537,7 @@ A **repeatable method** reads like a precise recipe that another student could f
     realWorld: [
       {
         title: "Clinical Drug Trials & Placebos",
-        detail: "Before any new vaccine or medicine is approved, scientists run double-blind fair tests comparing the drug against an identical placebo (control group) while controlling age, dose, and health conditions.",
+        detail: "Before a new vaccine or medicine is approved, scientists usually run double-blind trials: one group gets the drug, while a control group gets an identical-looking placebo or the best existing treatment. People are put into the groups at random, so the groups are alike in things like age and health.",
         emoji: "💊",
       },
       {
@@ -542,12 +547,12 @@ A **repeatable method** reads like a precise recipe that another student could f
       },
       {
         title: "Singapore NEA Weather & Air Quality Monitoring",
-        detail: "Across Singapore, automated PSI and rainfall sensors take continuous high-resolution readings that are cross-checked between stations for reproducibility before public alerts go out.",
+        detail: "Across Singapore, automatic stations measure rainfall and air pollutants (used to work out the PSI) day and night. With readings from many sites, hour after hour, one odd value stands out as a possible anomaly.",
         emoji: "🌦️",
       },
       {
         title: "Sports Science Timing Gates",
-        detail: "Olympic sprint events replaced hand-held stopwatches with electronic starting blocks and laser photo-finish cameras to eliminate human reaction-time random error.",
+        detail: "Olympic sprint timing replaced hand-held stopwatches with an electronic start signal and photo-finish cameras, which removes the timekeeper's reaction-time error.",
         emoji: "⏱️",
       },
       {
@@ -572,7 +577,7 @@ A **repeatable method** reads like a precise recipe that another student could f
       { name: "Instrument Resolution", formula: "Value between numbered marks ÷ Number of equal divisions", note: "Smaller interval = higher resolution." },
       { name: "Direct Proportionality Test", formula: "y ÷ x = constant (and graph passes through (0, 0))", note: "Straight line NOT through (0, 0) is linear, not directly proportional." },
       { name: "Percentage Error", formula: "(|Measured − True| ÷ True) × 100%", note: "Quantifies how accurate a reading is compared to the accepted true value." },
-      { name: "Rate of Reaction (from graph)", formula: "Quantity of product formed ÷ Time taken", note: "Equals the gradient of a volume-vs-time graph." },
+      { name: "Rate of Reaction (from graph)", formula: "Quantity of product formed ÷ Time taken", note: "This is the mean rate. It equals the gradient where the volume–time graph is a straight line." },
     ],
   },
 };
