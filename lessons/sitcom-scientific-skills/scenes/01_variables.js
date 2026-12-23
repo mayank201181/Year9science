@@ -13,7 +13,7 @@ scene('variables', S => {
   d.who('ms_wong'); d.who('beaker'); d.who('neel'); d.who('helix'); d.who('spark');
 
   const cIntro = sci9Compare(d.fg,
-    { title: 'INDEPENDENT (IV)', body: 'The **ONE** factor you change\nSensible range + **5+ equal intervals**\ne.g. **20, 30, 40, 50, 60 °C**', col: SCI9.sky },
+    { title: 'INDEPENDENT (IV)', body: 'The **ONE** factor you change\nSensible range + **5+ evenly spaced values**\ne.g. **20, 30, 40, 50, 60 °C**', col: SCI9.sky },
     { title: 'DEPENDENT (DV)', body: 'The factor you **measure**\nState **what**, **instrument**, **unit**\ne.g. time (stopwatch, **s**)', col: SCI9.good },
     { w: 710 });
 

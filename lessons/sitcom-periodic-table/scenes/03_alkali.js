@@ -24,7 +24,7 @@ scene('alkali', S => {
     ['• Soft — cut with a knife', '#FFFFFF'],
     ['• Shiny → tarnish grey in air', '#CBD5E1'],
     ['• Stored under oil (blocks O₂/H₂O)', '#FFE45C'],
-    ['• Low density → FLOAT on water!', '#56D69B'],
+    ['• Li, Na, K: low density → FLOAT!', '#56D69B'],
     ['• Li (0.53 g/cm³): phone/EV', '#7DD3FC'],
     ['  rechargeable batteries!', '#7DD3FC'],
   ].forEach(([txt, col], i) => T(propG, -308, -74 + i * 38, txt, { size: 19, weight: 700, fill: col, font: FB }));
@@ -133,7 +133,7 @@ scene('alkali', S => {
   tr(loseHook, 0, 166);
 
   // 6. Worked Example 1: Conservation of Mass on Balance
-  const massSteps = sci9Steps(d.fg, 'WORKED EXAMPLE 1: CONSERVATION OF MASS (Na + H₂O)', [
+  const massSteps = sci9Steps(d.fg, 'WORKED EXAMPLE 1: MASS OF Na + H₂O (never try this!)', [
     ['Reactants', '**2.3 g** Na + **100.0 g** water = **102.3 g**'],
     ['Law of Mass', 'Total products must ALSO weigh **102.3 g**'],
     ['Open beaker', 'Final balance reading = **102.2 g**'],

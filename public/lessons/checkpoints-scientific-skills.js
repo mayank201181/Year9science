@@ -20,7 +20,7 @@
     variables: {
       title: "Variables, hypotheses & fair tests",
       words: [
-        ["Independent variable (IV)", "The single factor you deliberately change across five or more equal intervals."],
+        ["Independent variable (IV)", "The single factor you deliberately change, using five or more evenly spaced values."],
         ["Dependent variable (DV)", "The factor you measure with a named instrument and unit to see the effect."],
         ["Control variables (CVs)", "Other influential factors kept constant using exact volume, mass, or concentration."],
         ["Valid investigation", "Fair test where only the independent variable changes, genuinely testing your hypothesis."],
@@ -73,7 +73,7 @@
       ],
       qs: [
         { q: "A student weighs a 50.0 g brass mass three times on an un-tared balance and records 52.5 g, 52.4 g, and 52.6 g. How should these results be described?", o: ["Accurate and precise", "Precise, but not accurate (mean is 2.5 g above the true value)", "Accurate mean, but low precision", "Neither accurate nor precise"], a: 1, e: "The repeat range is only 0.2 g (high precision), yet the mean (52.5 g) sits 2.5 g away from the 50.0 g true mass (low accuracy due to zero error)." },
-        { q: "Several independent NEA monitoring stations across Singapore measure matching rainfall and PSI trends using separate sensors. Which term best describes this?", o: ["Reproducible", "Anomalous", "Parallax error", "Categoric"], a: 0, e: "When different equipment, teams, or sites obtain the same finding independently, the results are reproducible." }
+        { q: "Two teams find the boiling point of the same liquid with different thermometers and different methods, and get the same result. Which term best describes this?", o: ["Reproducible", "Anomalous", "Parallax error", "Categoric"], a: 0, e: "When different people, equipment or methods give the same finding, the results are reproducible." }
       ]
     },
     errors: {
@@ -87,7 +87,7 @@
       ],
       qs: [
         { q: "An uncalibrated balance reads −0.3 g when empty, and 42.5 g when holding a metal block. What is the true mass of the block?", o: ["42.2 g", "42.5 g", "42.8 g", "43.1 g"], a: 2, e: "True value = Measured − Zero error = 42.5 − (−0.3) = 42.5 + 0.3 = 42.8 g, because the balance started 0.3 g too low." },
-        { q: "A 50 cm³ measuring cylinder has numbered marks every 10 cm³ divided into 10 equal small intervals. What is its resolution, and which upgrade better collects a soluble gas?", o: ["Resolution 10 cm³; be more careful", "Resolution 1 cm³; use a gas syringe for higher resolution and to prevent gas dissolving", "Resolution 0.1 cm³; use a Bunsen burner", "Resolution 5 cm³; take 20 more repeats to remove zero error"], a: 1, e: "Resolution = 10 cm³ ÷ 10 = 1 cm³. Replacing a water-trough measuring cylinder with a gas syringe gives higher resolution and stops soluble gas dissolving." }
+        { q: "A 50 cm³ measuring cylinder has numbered marks every 10 cm³ divided into 10 equal small intervals. What is its resolution, and which upgrade better collects a soluble gas?", o: ["Resolution 10 cm³; be more careful", "Resolution 1 cm³; use a gas syringe so that no gas is lost by dissolving in water", "Resolution 0.1 cm³; use a Bunsen burner", "Resolution 5 cm³; take 20 more repeats to remove zero error"], a: 1, e: "Resolution = 10 cm³ ÷ 10 = 1 cm³. Replacing a water-trough measuring cylinder with a gas syringe stops the soluble gas dissolving in the water." }
       ]
     }
   };

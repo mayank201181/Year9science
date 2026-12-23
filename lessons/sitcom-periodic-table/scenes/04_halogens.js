@@ -144,7 +144,7 @@ scene('halogens', S => {
   const useCards = [
     [-218, 'FLUORIDE (F⁻)', 'Strengthens\ntooth enamel\nagainst decay', '#FDE047'],
     [0, 'CHLORINE (Cl₂)', 'Disinfects\nSingapore tap\nwater & pools', '#56D69B'],
-    [218, 'IODINE (I₂)', 'Antiseptic\nsolutions sterilise\nhospital wounds', '#C084FC'],
+    [218, 'IODINE (I₂)', 'Antiseptic\nsolutions kill germs\non wounds', '#C084FC'],
   ].map(([x, hd, bd, col]) => {
     const g = G(useG); tr(g, x, 20);
     E('rect', { x: -98, y: -112, width: 196, height: 224, rx: 16, fill: 'rgba(30,41,59,0.95)', stroke: col, 'stroke-width': 3 }, g);

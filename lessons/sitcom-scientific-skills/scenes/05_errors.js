@@ -86,7 +86,7 @@ scene('errors', S => {
   E('rect', { x: -360, y: -215, width: 720, height: 430, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: SCI9.emerald, 'stroke-width': 4 }, upG);
   T(upG, 0, -172, 'CONCRETE UPGRADES  (NEVER WRITE “BE MORE CAREFUL!”)', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const upRows = [
-    ['Measuring cylinder', 'Gas syringe', 'Higher resolution · stops gas dissolving'],
+    ['Measuring cylinder', 'Gas syringe', 'No gas lost by dissolving in the water'],
     ['Glass thermometer', 'Digital probe / logger', 'Higher resolution · no parallax error'],
     ['Bunsen burner', 'Water bath', 'Maintains steady controlled temperature'],
     ['Stopwatch / by eye', 'Light gate / colorimeter', 'Removes reaction time & eye judgment'],

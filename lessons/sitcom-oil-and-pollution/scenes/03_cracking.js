@@ -46,7 +46,7 @@ scene('cracking', S => {
 
   /* 2. Catalytic vs Steam Cracking ('methods') */
   const methPanel = sci9Compare(d.fg,
-    { title: 'CATALYTIC CRACKING', body: '• Long alkane vapour passed over a **hot catalyst**\n• Catalyst: **aluminium oxide / zeolite** porous pot\n• Temperature: **~500–600 °C**', col: '#F59E0B' },
+    { title: 'CATALYTIC CRACKING', body: '• Long alkane vapour passed over a **hot catalyst**\n• Catalyst: **aluminium oxide or zeolite**\n• Temperature: **~500–600 °C**', col: '#F59E0B' },
     { title: 'STEAM CRACKING', body: '• Long alkane vapour mixed with **steam**\n• **NO catalyst** required\n• Very high temperature: **800–900 °C**', col: '#38BDF8' },
     { w: 720 }
   );

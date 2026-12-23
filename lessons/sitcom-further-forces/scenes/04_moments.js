@@ -82,18 +82,18 @@ scene('moments', S => {
   const beamG = G(seePanel);
   tr(beamG, pivotX, pivotY);
   // Beam relative to pivot: left extends to -248 (1.8m), right extends to +184 (1.2m -> 150px)
-  E('rect', { x: -260, y: -10, width: 460, height: 14, rx: 5, fill: '#CBD5E1', stroke: '#FFFFFF', 'stroke-width': 2 }, beamG);
+  E('rect', { x: -260, y: -10, width: 520, height: 14, rx: 5, fill: '#CBD5E1', stroke: '#FFFFFF', 'stroke-width': 2 }, beamG);
   // Maya (400 N) at x = -216 (1.8 m -> 120px per m -> 216px!)
   E('rect', { x: -248, y: -64, width: 64, height: 54, rx: 10, fill: '#0284C7', stroke: '#7DD3FC', 'stroke-width': 2.8 }, beamG);
   T(beamG, -216, -42, 'Maya', { size: 15, weight: 800, anchor: 'middle', fill: '#BAE6FD', font: FB });
   T(beamG, -216, -21, '400 N', { size: 17, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  ep8ForceArrow(beamG, -216, 8, -216, 56, '#38BDF8', 4.5);
+  ep8ForceArrow(beamG, -216, 8, -216, 44, '#38BDF8', 4.5);
   // Brother (600 N) at x = +144 (1.2 m * 120px = 144px!)
   const broG = G(beamG);
   E('rect', { x: -36, y: -72, width: 72, height: 62, rx: 10, fill: '#DC2626', stroke: '#FCA5A5', 'stroke-width': 2.8 }, broG);
   T(broG, 0, -48, 'Brother', { size: 15, weight: 800, anchor: 'middle', fill: '#FECACA', font: FB });
   T(broG, 0, -24, '600 N', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  ep8ForceArrow(broG, 0, 8, 0, 56, '#FF6B6B', 4.5);
+  ep8ForceArrow(broG, 0, 8, 0, 62, '#FF6B6B', 4.5);
   // Distance brackets above beam
   E('line', { x1: -216, y1: -88, x2: 0, y2: -88, stroke: '#38BDF8', 'stroke-width': 2.5 }, beamG);
   T(beamG, -108, -98, '1.8 m (ACW)', { size: 16.5, weight: 800, anchor: 'middle', fill: '#7DD3FC', font: FB });

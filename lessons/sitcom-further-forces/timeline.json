@@ -199,7 +199,7 @@
    "short": "Pressure",
    "card": true,
    "start": 331.069,
-   "end": 442.896,
+   "end": 442.832,
    "lines": [
     {
      "id": "snow",
@@ -225,22 +225,22 @@
     {
      "id": "liquid",
      "start": 393.311,
-     "end": 407.967,
-     "cap": "**Spark:** **Liquid pressure** acts **equally in all directions**, growing with **depth** and **density** — width doesn't matter because double width doubles both weight and area! That's why the lowest bottle hole shoots farthest and **Marina Barrage** and dam walls are thickest at the bottom!",
+     "end": 407.476,
+     "cap": "**Spark:** **Liquid pressure** acts **equally in all directions**, growing with **depth** and **density** — width doesn't matter because double width doubles both weight and area! That's why water leaves the lowest bottle hole fastest, and dam walls are thickest at the bottom!",
      "who": "spark"
     },
     {
      "id": "gas",
-     "start": 408.267,
-     "end": 424.288,
+     "start": 407.776,
+     "end": 423.797,
      "cap": "**Beaker:** **Gas pressure** comes from particles **colliding with container walls**! **Higher temperature** (fixed volume) makes particles move faster, hitting **more frequently and harder**. **Smaller volume** or pumping more gas in causes **more frequent collisions** — raising pressure!",
      "who": "beaker"
     },
     {
      "id": "atmo",
-     "start": 424.588,
-     "end": 441.996,
-     "cap": "**Helix:** **Atmospheric pressure** is the air column's weight — about **101 000 Pa (101 kPa)** at sea level — dropping with **altitude**, so aircraft pressurise cabins at **11 km**! And a juice carton collapses when sucked because outside **atmospheric pressure** pushes the walls inward!",
+     "start": 424.097,
+     "end": 441.932,
+     "cap": "**Helix:** **Atmospheric pressure** comes from the weight of the air above — about **101 000 Pa (101 kPa)** at sea level — dropping with **altitude**, so aircraft pressurise cabins at **11 km**! And a juice carton collapses when sucked because outside **atmospheric pressure** pushes the walls inward!",
      "who": "helix"
     }
    ]
@@ -250,41 +250,41 @@
    "title": "Moments, levers & equilibrium",
    "short": "Moments & Levers",
    "card": true,
-   "start": 442.896,
-   "end": 517.793,
+   "start": 442.832,
+   "end": 517.366,
    "lines": [
     {
      "id": "door",
-     "start": 444.696,
-     "end": 456.749,
+     "start": 444.632,
+     "end": 456.685,
      "cap": "**Ms Wong:** Push a heavy door near its **hinges** — hard! Push at the **handle** — easy! That turning effect is a **moment**: **M = F × d** (in **newton-metres, Nm**), where **d** is **perpendicular distance** from the pivot in metres!",
      "who": "ms_wong"
     },
     {
      "id": "lever",
-     "start": 457.049,
-     "end": 472.58,
+     "start": 456.985,
+     "end": 472.516,
      "cap": "**Spark:** A **lever** (crowbar, spanner, wheelbarrow) is a **force multiplier**: **200 N** pushing **5 times further** lifts a **1000 N** boulder — multiplying **force**, never energy! And always convert **cm to m (÷ 100)** for **Nm**!",
      "who": "spark"
     },
     {
      "id": "principle",
-     "start": 472.88,
-     "end": 488.667,
-     "cap": "**Beaker:** **Principle of Moments**: in **rotational equilibrium**, **sum of clockwise moments = sum of anticlockwise moments** about the pivot! Remember **Clock = Anti-Clock at the Pivot** — pin the pivot and **add** multiple weights on the same side!",
+     "start": 472.816,
+     "end": 488.24,
+     "cap": "**Beaker:** **Principle of Moments**: in **rotational equilibrium**, **sum of clockwise moments = sum of anticlockwise moments** about the pivot! Remember **Clock = Anti-Clock at the Pivot** — pin the pivot and **add** the moments on the same side!",
      "who": "beaker"
     },
     {
      "id": "seesaw",
-     "start": 488.967,
-     "end": 506.609,
+     "start": 488.54,
+     "end": 506.182,
      "cap": "**Neel:** Try a seesaw example! Maya (**400 N**) sits **1.8 m** left: anticlockwise moment **= 400 × 1.8 = 720 Nm**. Her **600 N** brother sits right: **600 × d = 720**, so **d = 720 ÷ 600 = 1.2 m** right — heavier sits closer!",
      "who": "neel"
     },
     {
      "id": "crane",
-     "start": 506.909,
-     "end": 516.893,
+     "start": 506.482,
+     "end": 516.466,
      "cap": "**Helix:** Look at Singapore's skyline **tower cranes**! Heavy concrete counterweights on the short rear arm balance the clockwise moment of steel loads lifted far out on the jib!",
      "who": "helix"
     }
@@ -295,41 +295,41 @@
    "title": "Hooke's law & stretching springs",
    "short": "Hooke's Law",
    "card": true,
-   "start": 517.793,
-   "end": 596.808,
+   "start": 517.366,
+   "end": 596.722,
    "lines": [
     {
      "id": "ext",
-     "start": 519.593,
-     "end": 530.345,
+     "start": 519.166,
+     "end": 529.918,
      "cap": "**Ms Wong:** Hang weights on a spring and its **extension** is **e = stretched length − original (unstretched) length**. Never forget: **E is Extra, never Entire!** Always subtract the starting length first!",
      "who": "ms_wong"
     },
     {
      "id": "law",
-     "start": 530.645,
-     "end": 548.011,
+     "start": 530.218,
+     "end": 547.584,
      "cap": "**Spark:** **Hooke's Law**: extension is **directly proportional** to stretching force up to the **limit of proportionality**: **F = k × e**! The **spring constant k** (in **N/m** or **N/cm**) is stiffness — the **gradient** of a Force–Extension graph. Stiffer means larger **k**!",
      "who": "spark"
     },
     {
      "id": "graph",
-     "start": 548.311,
-     "end": 564.119,
-     "cap": "**Beaker:** Along the straight line through the origin, **elastic deformation** lets the spring snap back to original length. Past the **limit of proportionality** and elastic limit, the graph curves: **plastic (inelastic) deformation** leaves it **permanently stretched**!",
+     "start": 547.884,
+     "end": 564.033,
+     "cap": "**Beaker:** Along the straight line through the origin, **elastic deformation** lets the spring snap back to original length. Past the **limit of proportionality** the graph curves; past the **elastic limit**, **plastic (inelastic) deformation** leaves it **permanently stretched**!",
      "who": "beaker"
     },
     {
      "id": "springex",
-     "start": 564.419,
-     "end": 584.024,
+     "start": 564.333,
+     "end": 583.938,
      "cap": "**Neel:** Spring example! Original **12 cm** stretches to **27 cm** with **6.0 N**. Subtract first: **e = 27 − 12 = 15 cm = 0.15 m**! Then **k = 6.0 ÷ 0.15 = 40 N/m**. For **10 N**, **e = 10 ÷ 40 = 0.25 m** (total **37 cm**)!",
      "who": "neel"
     },
     {
      "id": "carsusp",
-     "start": 584.324,
-     "end": 595.908,
+     "start": 584.238,
+     "end": 595.822,
      "cap": "**Helix:** **Car suspension coil springs** use high spring constants **k** and wide elastic limits so they soak up pothole jolts elastically — never sagging with permanent plastic deformation!",
      "who": "helix"
     }
@@ -340,62 +340,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 596.808,
-   "end": 674.205,
+   "start": 596.722,
+   "end": 674.119,
    "lines": [
     {
      "id": "intro",
-     "start": 598.608,
-     "end": 604.709,
+     "start": 598.522,
+     "end": 604.623,
      "cap": "**Ms Wong:** Final bell in Lab S2 — three memory hooks and six Year 9 Forces exam traps that save easy marks!",
      "who": "ms_wong"
     },
     {
      "id": "hooks",
-     "start": 605.009,
-     "end": 618.449,
+     "start": 604.923,
+     "end": 618.363,
      "cap": "**Neel:** **G-A-A-D** (v–t **G**radients **A**re **A**cceleration, **A**rea = **D**istance)! **E is Extra, never Entire!** (spring extension)! And **Clock = Anti-Clock at the Pivot** (balanced moments)!",
      "who": "neel"
     },
     {
      "id": "t1",
-     "start": 618.749,
-     "end": 627.667,
+     "start": 618.663,
+     "end": 627.581,
      "cap": "**Spark:** Trap 1: subtract drag FIRST for **resultant force** in **F = m × a** — and a parachute **decelerates downward**, never shoots upward!",
      "who": "spark"
     },
     {
      "id": "t2",
-     "start": 627.967,
-     "end": 637.972,
+     "start": 627.881,
+     "end": 637.886,
      "cap": "**Helix:** Trap 2: circle the **y-axis** first! Never drop the **½** on v–t triangles, and divide **total distance by total time** (including stops)!",
      "who": "helix"
     },
     {
      "id": "t3",
-     "start": 638.272,
-     "end": 648.299,
+     "start": 638.186,
+     "end": 648.213,
      "cap": "**Beaker:** Trap 3: **1 m² = 10 000 cm²** (never 100!) — and multiply ONE shoe by **2** or ONE tyre by **4** in **P = F ÷ A**!",
      "who": "beaker"
     },
     {
      "id": "t4",
-     "start": 648.599,
-     "end": 654.06,
+     "start": 648.513,
+     "end": 653.974,
      "cap": "**Ms Wong:** Trap 4: NEVER plug total stretched length into **F = k × e** — always subtract **original length** first!",
      "who": "ms_wong"
     },
     {
      "id": "t5",
-     "start": 654.36,
-     "end": 663.533,
+     "start": 654.274,
+     "end": 663.447,
      "cap": "**Neel:** Trap 5: convert **cm to m (÷ 100)** whenever moments are in **Nm** or spring constants in **N/m**!",
      "who": "neel"
     },
     {
      "id": "t6",
-     "start": 663.833,
-     "end": 673.305,
+     "start": 663.747,
+     "end": 673.219,
      "cap": "**Spark:** Trap 6: **mass (kg)** never changes; **weight (N) = m × g**. If a question already gives **newtons**, do NOT multiply by **g** again!",
      "who": "spark"
     }
@@ -406,109 +406,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 674.205,
-   "end": 812.188,
+   "start": 674.119,
+   "end": 812.934,
    "lines": [
     {
      "id": "intro",
-     "start": 676.005,
-     "end": 681.659,
+     "start": 675.919,
+     "end": 681.573,
      "cap": "**Neel:** Five quick-fire Lab S2 Physics questions! Shout each answer before the timer runs out.",
      "who": "neel"
     },
     {
      "id": "q1",
-     "start": 681.959,
-     "end": 693.244,
+     "start": 681.873,
+     "end": 693.158,
      "cap": "**Spark:** A **1500 kg** delivery van has **5100 N** forward force and **2100 N** drag. What are its resultant force and acceleration?",
      "who": "spark"
     },
     {
      "id": "a1",
-     "start": 697.544,
-     "end": 700.957,
+     "start": 697.458,
+     "end": 700.871,
      "cap": "**Spark:** **3000 N forward** (**5100 − 2100**), and **2 m/s²** (**3000 ÷ 1500**)!",
      "who": "spark"
     },
     {
      "id": "q2",
-     "start": 701.257,
-     "end": 712.948,
+     "start": 701.171,
+     "end": 712.862,
      "cap": "**Helix:** A racing drone accelerates uniformly from **0 to 18 m/s** in **6 s**. Find the distance using the v–t triangle area!",
      "who": "helix"
     },
     {
      "id": "a2",
-     "start": 717.248,
-     "end": 721.856,
+     "start": 717.162,
+     "end": 721.77,
      "cap": "**Helix:** **54 m**! Triangle area **= ½ × 6 × 18 = 54 m**!",
      "who": "helix"
     },
     {
      "id": "q3",
-     "start": 722.156,
-     "end": 735.02,
+     "start": 722.07,
+     "end": 734.934,
      "cap": "**Beaker:** A **4800 N** block rests on **0.60 m²**. What pressure does it exert in pascals — and how many cm² are in **1 m²**?",
      "who": "beaker"
     },
     {
      "id": "a3",
-     "start": 739.32,
-     "end": 744.483,
+     "start": 739.234,
+     "end": 744.397,
      "cap": "**Beaker:** **8000 Pa** (**4800 ÷ 0.60**), and **10 000 cm²** in **1 m²**!",
      "who": "beaker"
     },
     {
      "id": "q4",
-     "start": 744.783,
-     "end": 754.788,
+     "start": 744.697,
+     "end": 754.702,
      "cap": "**Ms Wong:** A mechanic pulls a spanner with **85 N** perpendicularly at **0.30 m** from the bolt. Find the moment — and state the equilibrium rule!",
      "who": "ms_wong"
     },
     {
      "id": "a4",
-     "start": 759.088,
-     "end": 765.296,
+     "start": 759.002,
+     "end": 765.21,
      "cap": "**Ms Wong:** **25.5 Nm** (**85 × 0.30**)! And **sum of clockwise moments = sum of anticlockwise moments**!",
      "who": "ms_wong"
     },
     {
      "id": "q5",
-     "start": 765.596,
-     "end": 776.796,
+     "start": 765.51,
+     "end": 776.71,
      "cap": "**Neel:** A spring has **k = 80 N/m**. What force gives **0.15 m** extension — and what happens past the **limit of proportionality**?",
      "who": "neel"
     },
     {
      "id": "a5",
-     "start": 781.096,
-     "end": 785.789,
-     "cap": "**Neel:** **12 N** (**80 × 0.15**)! Past the limit, the graph curves with permanent **plastic deformation**!",
+     "start": 781.01,
+     "end": 786.535,
+     "cap": "**Neel:** **12 N** (**80 × 0.15**)! Past the limit, the graph curves — and past the **elastic limit** the stretch is permanent!",
      "who": "neel"
     },
     {
      "id": "outro",
-     "start": 786.089,
-     "end": 792.34,
+     "start": 786.835,
+     "end": 793.086,
      "cap": "**Neel:** How many did you ace? Head to **Practise** now to lock in forces, motion graphs, pressure, moments, and Hooke's Law!",
      "who": "neel"
     },
     {
      "id": "sting1",
-     "start": 792.64,
-     "end": 804.075,
+     "start": 793.386,
+     "end": 804.821,
      "cap": "**Neel:** Redeemed Stunt Report! Parachute **decelerates downward**, **y-axis** circled, **1 m² = 10 000 cm²**, **Clock = Anti-Clock**, and **extension** only!",
      "who": "neel"
     },
     {
      "id": "sting2",
-     "start": 804.375,
-     "end": 810.988,
+     "start": 805.121,
+     "end": 811.734,
      "cap": "**Spark:** Wait — he even kept his **72 kg** mass constant on the Moon?! Stamp it, Lab S2 — **Physics Approved**!",
      "who": "spark"
     }
    ]
   }
  ],
- "total": 812.188
+ "total": 812.934
 }

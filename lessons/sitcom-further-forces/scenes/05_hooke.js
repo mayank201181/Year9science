@@ -86,6 +86,8 @@ scene('hooke', S => {
   const limDot = E('circle', { cx: 144, cy: -46, r: 9, fill: '#FF6B6B', stroke: '#FFFFFF', 'stroke-width': 2.5 }, grPanel);
   const limLbl = G(grPanel);
   T(limLbl, 152, -16, 'Limit of\nproportionality', { size: 16, weight: 800, fill: '#FCA5A5', font: FB, lh: 20 });
+  E('circle', { cx: 187, cy: -66, r: 7, fill: '#F5B731', stroke: '#FFFFFF', 'stroke-width': 2 }, limLbl);
+  T(limLbl, 200, -46, 'Elastic limit', { size: 15, weight: 800, fill: '#FDE68A', font: FB });
   const elLbl = T(grPanel, 34, 62, 'Elastic\n(F = ke)', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B', lh: 21 });
   const plLbl = T(grPanel, 232, -104, 'Plastic (permanent!)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#FF6B6B', font: FB });
 

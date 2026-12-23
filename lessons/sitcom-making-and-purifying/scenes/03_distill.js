@@ -140,15 +140,15 @@ scene('distill', S => {
   /* 5. Real World: Singapore Desalination & NEWater ('newater') */
   const sgPanel = ep5Panel(d.fg, 700, 404, SCI9.accent, 'SINGAPORE DESALINATION & NEWATER');
   E('rect', { x: -320, y: -138, width: 640, height: 126, rx: 16, fill: 'rgba(56,189,248,0.15)', stroke: '#38BDF8', 'stroke-width': 2.5 }, sgPanel);
-  T(sgPanel, 0, -96, 'Seawater & Reclaimed Water  →  Ultra-Pure Drinking Water', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(sgPanel, 0, -54, 'Uses **membrane filtration** + **distillation-style purification**', {
+  T(sgPanel, 0, -96, 'Seawater & Reclaimed Water  →  Ultra-Clean Drinking Water', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(sgPanel, 0, -54, 'Uses **membrane filtration** + **reverse osmosis** (no distilling)', {
     size: 19, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB,
   });
 
   E('rect', { x: -320, y: 8, width: 640, height: 146, rx: 16, fill: 'rgba(45,212,191,0.14)', stroke: '#2DD4BF', 'stroke-width': 2.5 }, sgPanel);
   T(sgPanel, 0, 48, 'CONTINUOUS PURITY TESTING', { size: 19, weight: 800, anchor: 'middle', fill: '#2DD4BF' });
   T(sgPanel, 0, 88, '• Electrical **conductivity** checks (dissolved ions removed)', { size: 18, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#FFE45C', font: FB });
-  T(sgPanel, 0, 122, '• Fixed **physical constants** (exact 0 °C m.p. · 100 °C b.p.)', { size: 18, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#56D69B', font: FB });
+  T(sgPanel, 0, 122, '• Samples also tested for **bacteria** and other **chemicals**', { size: 18, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#56D69B', font: FB });
 
   /* Shots */
   d.shot(0, { set: 'room', cast: { neel: { x: 195, y: 480, s: 0.94, mood: 'shock', sweat: 1 } } })

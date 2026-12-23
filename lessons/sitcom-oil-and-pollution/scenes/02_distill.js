@@ -89,7 +89,7 @@ scene('distill', S => {
   // Colour-gradient column strip on left
   E('rect', { x: -312, y: -146, width: 74, height: 320, rx: 14, fill: linGrad('#E0F2FE', '#1E293B', true), stroke: '#CBD5E1', 'stroke-width': 3 }, trPanel);
   T(trPanel, -275, -118, 'TOP', { size: 16, weight: 800, anchor: 'middle', fill: '#0F172A' });
-  T(trPanel, -275, -96, 'Clear', { size: 14, weight: 700, anchor: 'middle', fill: '#0369A1', font: FB });
+  T(trPanel, -275, -96, 'Colourless', { size: 12.5, weight: 700, anchor: 'middle', fill: '#0369A1', font: FB });
   T(trPanel, -275, -18, 'Yellow', { size: 14, weight: 700, anchor: 'middle', fill: '#FEF08A', font: FB });
   T(trPanel, -275, 64, 'Brown', { size: 14, weight: 700, anchor: 'middle', fill: '#FDBA74', font: FB });
   T(trPanel, -275, 134, 'BOTTOM', { size: 15, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
@@ -160,7 +160,7 @@ scene('distill', S => {
   // Bottom Jurong Island Singapore spotlight
   E('rect', { x: -332, y: 46, width: 664, height: 144, rx: 16, fill: 'rgba(56,189,248,0.16)', stroke: '#38BDF8', 'stroke-width': 3 }, cmpPanel);
   T(cmpPanel, 0, 82, 'SINGAPORE · JURONG ISLAND REFINING HUB', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(cmpPanel, 0, 118, 'One of the **world\'s top five** refining & petrochemical hubs!\nSupplies **Changi Airport jet fuel**, **ship bunker fuel** & **ethene for plastics**.', {
+  T(cmpPanel, 0, 118, 'One of the **world\'s major** refining & petrochemical hubs!\nSupplies **Changi Airport jet fuel**, **ship bunker fuel** & **ethene for plastics**.', {
     size: 17, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#7DD3FC', font: FB, lh: 26,
   });
 

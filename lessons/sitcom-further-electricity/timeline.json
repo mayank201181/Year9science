@@ -192,7 +192,7 @@
    "short": "Ohm's Law & I–V",
    "card": true,
    "start": 288.401,
-   "end": 406.759,
+   "end": 405.842,
    "lines": [
     {
      "id": "ohm",
@@ -246,8 +246,8 @@
     {
      "id": "real",
      "start": 393.827,
-     "end": 405.859,
-     "cap": "**Helix:** Across Singapore, **LDRs** switch on automatic streetlights and MRT tunnel lights at dusk, while **NTC thermistors** tell classroom air-conditioners when to turn off the compressor!",
+     "end": 404.942,
+     "cap": "**Helix:** Across Singapore, **LDRs** switch on automatic streetlights and garden lights at dusk, while **NTC thermistors** tell classroom air-conditioners when to turn off the compressor!",
      "who": "helix"
     }
    ]
@@ -257,55 +257,55 @@
    "title": "Electrical power, energy & 3-pin plugs",
    "short": "Power & Safety",
    "card": true,
-   "start": 406.759,
-   "end": 513.275,
+   "start": 405.842,
+   "end": 512.614,
    "lines": [
     {
      "id": "hairdryer",
-     "start": 408.559,
-     "end": 423.193,
+     "start": 407.642,
+     "end": 422.276,
      "cap": "**Ms Wong:** Fuse puzzle! A **230 V** Singapore hairdryer is rated **1840 W**. Drawer fuses: **3 A, 5 A, 13 A**. Find normal current: **I = 1840 ÷ 230 = 8 A**! Pick the next rating ABOVE: **13 A**!",
      "who": "ms_wong"
     },
     {
      "id": "powereq",
-     "start": 423.493,
-     "end": 436.997,
+     "start": 422.576,
+     "end": 436.08,
      "cap": "**Spark:** **Electrical power (P)** is energy transferred per second, in **watts (1 W = 1 J/s)**: **P = I × V** and **E = P × t** (or **I × V × t**). Multiplying coulombs per second (**I**) by joules per coulomb (**V**) leaves **joules per second**!",
      "who": "spark"
     },
     {
      "id": "kettle",
-     "start": 437.297,
-     "end": 453.212,
+     "start": 436.38,
+     "end": 452.295,
      "cap": "**Neel:** Kettle! **2300 W** on **230 V** for **2 minutes**. Current **= 2300 ÷ 230 = 10 A** → **13 A fuse**! Convert **2 min = 120 s**: **E = 2300 × 120 = 276 000 J = 276 kJ**!",
      "who": "neel"
     },
     {
      "id": "usbc",
-     "start": 453.512,
-     "end": 465.907,
+     "start": 452.595,
+     "end": 464.99,
      "cap": "**Helix:** **USB-C fast charging** boosts voltage four times from **5 V to 20 V**, delivering **60 W** at just **3 A** instead of **12 A** — keeping laptop cables thin and cool!",
      "who": "helix"
     },
     {
      "id": "plug",
-     "start": 466.207,
-     "end": 483.188,
-     "cap": "**Ms Wong:** Open a UK/Singapore **BS 1363 3-pin plug** (**230 V AC, 50 Hz**): **bLue Left** (Neutral, **0 V**), **bRown Right** (Live, **230 V** + **fuse**), **sTriped Top** (Green/Yellow Earth, **0 V**)! Brass pins conduct; plastic insulates!",
+     "start": 465.29,
+     "end": 482.527,
+     "cap": "**Ms Wong:** Look inside a UK/Singapore **BS 1363 3-pin plug** (**230 V AC, 50 Hz**): **bLue Left** (Neutral, **0 V**), **bRown Right** (Live, **230 V** + **fuse**), **sTriped Top** (Green/Yellow Earth, **0 V**)! Brass pins conduct; plastic insulates!",
      "who": "ms_wong"
     },
     {
      "id": "earth",
-     "start": 483.488,
-     "end": 497.653,
+     "start": 482.827,
+     "end": 496.992,
      "cap": "**Spark:** Wire **fuses** and **switches** ONLY in the **live wire**! If a loose live wire touches a **metal case**, huge fault current rushes down the low-resistance **earth wire**, melting the fuse — or tripping a faster, resettable **circuit breaker**!",
      "who": "spark"
     },
     {
      "id": "double",
-     "start": 497.953,
-     "end": 512.375,
+     "start": 497.292,
+     "end": 511.714,
      "cap": "**Beaker:** Plastic-cased chargers have **double insulation** (double-square symbol), so they need **no earth wire**! And NEVER fit a **13 A fuse** on a **1 A** lamp — a **10 A** fault overheats the thin flex before it ever melts!",
      "who": "beaker"
     }
@@ -316,41 +316,41 @@
    "title": "Static electricity & charging by friction",
    "short": "Static Electricity",
    "card": true,
-   "start": 513.275,
-   "end": 575.287,
+   "start": 512.614,
+   "end": 574.626,
    "lines": [
     {
      "id": "friction",
-     "start": 515.075,
-     "end": 526.531,
+     "start": 514.414,
+     "end": 525.87,
      "cap": "**Beaker:** Rub two **insulators** together and friction transfers ONLY **negative electrons** from one surface to the other. **Protons NEVER move** — they stay locked inside atomic nuclei!",
      "who": "beaker"
     },
     {
      "id": "polythene",
-     "start": 526.831,
-     "end": 537.519,
+     "start": 526.17,
+     "end": 536.858,
      "cap": "**Ms Wong:** Take a **polythene rod** and rub it with a **dry cloth**: electrons move from cloth onto rod. Polythene **gains electrons** (**negative, −**); the cloth **loses electrons** (**positive, +**)!",
      "who": "ms_wong"
     },
     {
      "id": "perspex",
-     "start": 537.819,
-     "end": 549.723,
+     "start": 537.158,
+     "end": 549.062,
      "cap": "**Neel:** Rub a **perspex (acrylic) rod** with a **dry woollen cloth**: **electrons move OFF the perspex** onto the cloth, leaving the rod **positive (+)** and cloth equally **negative (−)** — NEVER say 'gained protons'!",
      "who": "neel"
     },
     {
      "id": "forces",
-     "start": 550.023,
-     "end": 560.775,
+     "start": 549.362,
+     "end": 560.114,
      "cap": "**Spark:** Electrostatic force rules: **like charges repel** (+ repels +, − repels −), and **unlike (opposite) charges attract** (+ attracts −)!",
      "who": "spark"
     },
     {
      "id": "changi",
-     "start": 561.075,
-     "end": 574.387,
+     "start": 560.414,
+     "end": 573.726,
      "cap": "**Helix:** At **Changi Airport**, aviation fuel rushing through hoses builds static charge by friction — ground crew clip a copper **earthing cable** between tanker and plane so electrons drain safely without sparking!",
      "who": "helix"
     }
@@ -361,62 +361,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 575.287,
-   "end": 652.983,
+   "start": 574.626,
+   "end": 652.322,
    "lines": [
     {
      "id": "intro",
-     "start": 577.087,
-     "end": 583.401,
+     "start": 576.426,
+     "end": 582.74,
      "cap": "**Ms Wong:** Final bell in Lab S2 — three memory hooks and six Year 9 Electricity exam traps that save easy marks!",
      "who": "ms_wong"
     },
     {
      "id": "hooks",
-     "start": 583.701,
-     "end": 594.709,
+     "start": 583.04,
+     "end": 594.048,
      "cap": "**Neel:** **Q = It** ('Quit'), **V = IR** ('Vir'), **P = IV** ('Piv')! **L-U-R-D** and **T-U-R-D**! And **bLue Left, bRown Right, sTriped Top**!",
      "who": "neel"
     },
     {
      "id": "t1",
-     "start": 595.009,
-     "end": 603.863,
+     "start": 594.348,
+     "end": 603.202,
      "cap": "**Spark:** Trap 1: convert units FIRST — **minutes × 60** to seconds, **mA ÷ 1000** to amps, **kW × 1000** to watts!",
      "who": "spark"
     },
     {
      "id": "t2",
-     "start": 604.163,
-     "end": 616.237,
+     "start": 603.502,
+     "end": 615.576,
      "cap": "**Helix:** Trap 2: current is NEVER 'used up' in series — and in parallel, NEVER add **R₁ + R₂**! Find branch currents first; parallel **R_total** is smaller than the smallest branch!",
      "who": "helix"
     },
     {
      "id": "t3",
-     "start": 616.537,
-     "end": 627.375,
+     "start": 615.876,
+     "end": 626.714,
      "cap": "**Spark:** Trap 3: on an **I–V graph**, steeper means **LOWER** R (**gradient = 1 ÷ R**)! Hot filament **R rises** (vibrating ions); hot thermistor **R falls**!",
      "who": "spark"
     },
     {
      "id": "t4",
-     "start": 627.675,
-     "end": 633.776,
+     "start": 627.014,
+     "end": 633.115,
      "cap": "**Ms Wong:** Trap 4: ALWAYS wire an **ammeter in series** and a **voltmeter in parallel** — with no gaps at circuit corners!",
      "who": "ms_wong"
     },
     {
      "id": "t5",
-     "start": 634.076,
-     "end": 643.953,
+     "start": 633.415,
+     "end": 643.292,
      "cap": "**Beaker:** Trap 5: ALWAYS put the **fuse** and **switch** in the **brown live wire** — rated just **above** normal current (13 A is NOT safer for a 1 A lamp)!",
      "who": "beaker"
     },
     {
      "id": "t6",
-     "start": 644.253,
-     "end": 652.083,
+     "start": 643.592,
+     "end": 651.422,
      "cap": "**Neel:** Trap 6: NEVER write 'protons move' in static electricity — positive charge means the object **lost negative electrons**!",
      "who": "neel"
     }
@@ -427,109 +427,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 652.983,
-   "end": 784.928,
+   "start": 652.322,
+   "end": 784.267,
    "lines": [
     {
      "id": "intro",
-     "start": 654.783,
-     "end": 660.735,
+     "start": 654.122,
+     "end": 660.074,
      "cap": "**Neel:** Five quick-fire Lab S2 Electricity questions! Shout each answer before the timer runs out.",
      "who": "neel"
     },
     {
      "id": "q1",
-     "start": 661.035,
-     "end": 668.629,
+     "start": 660.374,
+     "end": 667.968,
      "cap": "**Spark:** A steady current of **1.5 A** flows through a lamp for **3 minutes**. Calculate the charge transferred in coulombs!",
      "who": "spark"
     },
     {
      "id": "a1",
-     "start": 672.929,
-     "end": 680.844,
+     "start": 672.268,
+     "end": 680.183,
      "cap": "**Spark:** **270 C**! **3 × 60 = 180 s**, then **Q = 1.5 × 180 = 270 C**!",
      "who": "spark"
     },
     {
      "id": "q2",
-     "start": 681.144,
-     "end": 687.437,
+     "start": 680.483,
+     "end": 686.776,
      "cap": "**Ms Wong:** A **15 V** battery is in series with **3 Ω** and **7 Ω** resistors. What current flows?",
      "who": "ms_wong"
     },
     {
      "id": "a2",
-     "start": 691.737,
-     "end": 699.268,
+     "start": 691.076,
+     "end": 698.607,
      "cap": "**Ms Wong:** **1.5 A** everywhere! **R_total = 3 + 7 = 10 Ω**, so **I = 15 ÷ 10 = 1.5 A**!",
      "who": "ms_wong"
     },
     {
      "id": "q3",
-     "start": 699.568,
-     "end": 711.216,
+     "start": 698.907,
+     "end": 710.555,
      "cap": "**Helix:** At 60 °C, an NTC thermistor has **100 Ω** across **10 V**. Find the current — and how does R change as temperature rises?",
      "who": "helix"
     },
     {
      "id": "a3",
-     "start": 715.516,
-     "end": 721.553,
+     "start": 714.855,
+     "end": 720.892,
      "cap": "**Helix:** **0.1 A** (**10 ÷ 100**)! And resistance **decreases** as temperature rises (**T-U-R-D**)!",
      "who": "helix"
     },
     {
      "id": "q4",
-     "start": 721.853,
-     "end": 730.259,
+     "start": 721.192,
+     "end": 729.598,
      "cap": "**Beaker:** A **230 V** hairdryer draws **5 A**. Calculate its power — and name the colour and side of the **live** wire!",
      "who": "beaker"
     },
     {
      "id": "a4",
-     "start": 734.559,
-     "end": 739.529,
+     "start": 733.898,
+     "end": 738.868,
      "cap": "**Beaker:** **1150 W** (**5 × 230**)! And the live wire is **brown on the right**, with the **fuse**!",
      "who": "beaker"
     },
     {
      "id": "q5",
-     "start": 739.829,
-     "end": 747.04,
+     "start": 739.168,
+     "end": 746.379,
      "cap": "**Neel:** Rubbing a perspex rod with a woollen cloth makes the rod **positive**. Which particles moved, and which way?",
      "who": "neel"
     },
     {
      "id": "a5",
-     "start": 751.34,
-     "end": 756.14,
+     "start": 750.679,
+     "end": 755.479,
      "cap": "**Neel:** Negative **electrons** moved **off the perspex onto the cloth** — protons NEVER move!",
      "who": "neel"
     },
     {
      "id": "outro",
-     "start": 756.44,
-     "end": 763.117,
+     "start": 755.779,
+     "end": 762.456,
      "cap": "**Neel:** How many did you ace? Head to **Practise** now to lock in circuits, Ohm's Law, power, plugs, and static electricity!",
      "who": "neel"
     },
     {
      "id": "sting1",
-     "start": 763.417,
-     "end": 775.833,
+     "start": 762.756,
+     "end": 775.172,
      "cap": "**Neel:** Redeemed Wiring Certificate! Put the ammeter in series, parallel lowers R, **L-U-R-D** and **T-U-R-D**, **bLue Left, bRown Right, sTriped Top**, and ONLY electrons move!",
      "who": "neel"
     },
     {
      "id": "sting2",
-     "start": 776.133,
-     "end": 783.728,
+     "start": 775.472,
+     "end": 783.067,
      "cap": "**Spark:** Wait — he even converted minutes to seconds AND wired the fuse into the brown live wire?! Stamp it, Lab S2 — **Circuit Certified**!",
      "who": "spark"
     }
    ]
   }
  ],
- "total": 784.928
+ "total": 784.267
 }

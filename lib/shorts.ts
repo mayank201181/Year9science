@@ -84,7 +84,7 @@ export const SHORTS: ShortClip[] = [
     "index": 3,
     "totalInTopic": 4,
     "title": "Never Join Points Dot-To-Dot!",
-    "summary": "Year 9 Takeaway: Avoid: Connect every plotted cross with a zig-zag ruler line. → Write: Draw one smooth line or curve of best fit ignoring circled anomalies.",
+    "summary": "Year 9 Takeaway: Avoid: Connect every plotted cross with a zig-zag ruler line. → Write: Draw one smooth line or curve of best fit, ignoring circled anomalies (unless the question tells you to join the points).",
     "startSec": 0,
     "endSec": 80,
     "durationSec": 80,

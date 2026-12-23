@@ -65,7 +65,7 @@ scene('graphs', S => {
   E('line', { x1: 144, y1: 48, x2: 304, y2: 48, stroke: '#FFE45C', 'stroke-width': 2, 'stroke-dasharray': '5 4' }, fitG);
   T(fitG, 223, -86, '✓ SMOOTH CURVE', { size: 19, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
   T(fitG, 223, 88, 'Flattens at 22 °C!', { size: 18, weight: 700, anchor: 'middle', fill: '#FFE45C', font: FB });
-  T(fitG, 0, 152, 'Balanced scatter above & below reveals the true scientific pattern!', { size: 20, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
+  T(fitG, 0, 152, 'Equal scatter above & below. Join points ONLY if the question says so!', { size: 20, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
 
   // Directly Proportional vs Linear
   const propG = G(d.fg);

@@ -13,7 +13,7 @@ scene('thermal', S => {
 
   /* 1. Steel vs Wood at 22°C ('touch') */
   const touchCmp = sci9Compare(d.fg,
-    { title: 'STEEL LEG (22 °C)', col: SCI9.sky, body: 'Feels **icy cold**!\n\nPacked with **free electrons** → pulls thermal energy out of your **37 °C** hand rapidly.' },
+    { title: 'STEEL LEG (22 °C)', col: SCI9.sky, body: 'Feels **icy cold**!\n\nPacked with **free electrons** → pulls thermal energy out of your **33 °C** hand rapidly.' },
     { title: 'WOODEN LEG (22 °C)', col: SCI9.gold, body: 'Feels **warm**!\n\n**Thermal insulator** → conducts thermal energy out of your hand very slowly.\n\n**Both are 22 °C!**' },
     { w: 720 }
   );

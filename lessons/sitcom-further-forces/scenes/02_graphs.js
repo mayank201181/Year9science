@@ -65,10 +65,10 @@ scene('graphs', S => {
   E('line', { x1: -292, y1: 68, x2: -42, y2: 68, stroke: '#E2E8F0', 'stroke-width': 2.5 }, decPanel);
   E('line', { x1: -292, y1: 68, x2: -292, y2: -94, stroke: '#E2E8F0', 'stroke-width': 2.5 }, decPanel);
   T(decPanel, -166, 90, 'Time (s)', { size: 15, weight: 700, anchor: 'middle', fill: '#94A3B8', font: FB });
-  const dtLine = E('path', { d: 'M-292,68 L-214,-4 L-144,-4 L-66,-82', fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, decPanel);
-  T(decPanel, -252, 4, 'Steady', { size: 14.5, weight: 800, anchor: 'middle', fill: '#7DD3FC', font: FB });
-  T(decPanel, -179, -16, 'Stationary', { size: 14.5, weight: 800, anchor: 'middle', fill: '#FF6B6B', font: FB });
-  T(decPanel, -86, -24, 'Faster!', { size: 14.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  const dtLine = E('path', { d: 'M-292,68 L-206,20 L-136,20 L-66,-78', fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, decPanel);
+  T(decPanel, -260, 20, 'Steady', { size: 14.5, weight: 800, anchor: 'middle', fill: '#7DD3FC', font: FB });
+  T(decPanel, -171, 8, 'Stationary', { size: 14.5, weight: 800, anchor: 'middle', fill: '#FF6B6B', font: FB });
+  T(decPanel, -60, -10, 'Faster!', { size: 14.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
   T(decPanel, -176, 122, '**Gradient = Speed (m/s)**', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });
 
   // Right box: Velocity-Time

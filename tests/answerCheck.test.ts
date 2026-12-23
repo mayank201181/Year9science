@@ -439,3 +439,19 @@ test("written suggestMarks: markdown, short-keyword word boundaries, stem-copy s
     assert.deepEqual(suggestMarks(q, na), [false, false, false], na);
   }
 });
+
+test("country spellings pass, look-alike science words don't", () => {
+  const text = (accept: string[], typed: string) => checkAnswer({ type: "text", accept }, typed).status;
+  for (const [accept, typed] of [["sulfur dioxide", "sulphur dioxide"], ["sulfuric acid", "sulphuric acid"], ["oestrogen", "estrogen"], ["aluminium", "aluminum"]]) {
+    assert.equal(text([accept], typed), "correct", typed);
+  }
+  for (const [accept, typed] of [["sulfate", "sulphide"], ["ethanol", "ethanal"], ["chloride", "chlorine"], ["mitosis", "meiosis"], ["sulfur dioxide", "sulfur trioxide"]]) {
+    assert.equal(text([accept], typed), "incorrect", typed);
+  }
+});
+
+test("numbers said in other words, and words that change a number", () => {
+  const num = (value: number, typed: string) => checkAnswer({ type: "number", value, tolerance: 0 }, typed).status;
+  for (const [value, typed] of [[13, "pH 13"], [-1, "minus 1"], [2, "2+"], [-2, "2−"], [3, "3-fold"]] as const) assert.equal(num(value, typed), "correct", typed);
+  for (const typed of ["5 squared", "5 cubed", "5 hundred", "5 or 6"]) assert.notEqual(num(5, typed), "correct", typed);
+});

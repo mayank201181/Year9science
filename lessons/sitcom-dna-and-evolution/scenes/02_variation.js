@@ -27,13 +27,13 @@ scene('variation', S => {
   };
   drawTwin(-174, 'MAYA (Age 15)', '#38BDF8', [
     ['Blood group O · Brown eyes', '#56D69B'],
-    ['3 cm TALLER (Both)', '#F5B731'],
+    ['3 cm TALLER (Env.)', '#F5B731'],
     ['Fluent Mandarin (Beijing)', '#F06A8A'],
     ['Small chin scar (Env.)', '#F06A8A'],
   ]);
   drawTwin(174, 'SARA (Age 15)', '#A78BFA', [
     ['Blood group O · Brown eyes', '#56D69B'],
-    ['3 cm shorter (Both)', '#F5B731'],
+    ['3 cm shorter (Env.)', '#F5B731'],
     ['No Mandarin (Env.)', '#F06A8A'],
     ['No chin scar (Env.)', '#F06A8A'],
   ]);
@@ -64,7 +64,7 @@ scene('variation', S => {
   });
 
   /* 4. The In-Between Test ('inbetween') */
-  const ibCard = sci9Card(d.fg, '**THE IN-BETWEEN TEST**\n• Halfway between **161 cm** and **162 cm**? YES (**161.4 cm**) → **CONTINUOUS**!\n• Blood group halfway between **A** and **O**? NO → **DISCONTINUOUS**!', {
+  const ibCard = sci9Card(d.fg, '**THE IN-BETWEEN TEST**\n• A value between **161 cm** and **162 cm**? YES (**161.4 cm**) → **CONTINUOUS**!\n• Blood group halfway between **A** and **O**? NO → **DISCONTINUOUS**!', {
     w: 710, size: 26, tab: 'EXAM SHORTCUT', tabCol: '#0284C7', stroke: SCI9.sky, boldFill: '#FFE45C',
   });
 

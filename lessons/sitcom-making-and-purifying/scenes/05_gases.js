@@ -17,7 +17,7 @@ scene('gases', S => {
   d.who('neel'); d.who('ms_wong'); d.who('helix'); d.who('beaker'); d.who('spark');
 
   /* 1. Discovery Puzzle: Unknown White Powder + HCl ('puzzle') */
-  const puzPanel = ep5Panel(d.fg, 710, 424, SCI9.gold, 'MYSTERY FIZZ: WHITE POWDER + DILUTE HCl');
+  const puzPanel = ep5Panel(d.fg, 710, 424, SCI9.gold, 'MYSTERY FIZZ: POWDER + DILUTE HCl');
   const puzTube = testTube(puzPanel, 64, 210, { level: 0.45, liquid: '#BAE6FD' }); tr(puzTube, -220, 12);
   const puzBub = bubbles(puzPanel, -242, -78, 44, 146, { n: 12, r: 5.5, speed: 0.75, color: '#FFFFFF' });
   T(puzPanel, -220, 152, 'Colourless gas!', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
@@ -44,7 +44,7 @@ scene('gases', S => {
   const popLbl = T(hBox, -173, -38, 'POP!', { size: 22, weight: 800, anchor: 'middle', fill: '#DC2626' });
   T(hBox, -173, 118, '**LIT** (burning) splint', { size: 18.5, weight: 800, anchor: 'middle', fill: '#FFFFFF', boldFill: '#FFE45C', font: FB });
   T(hBox, -173, 146, '→ burns with a **squeaky pop**!', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FCA5A5', boldFill: '#FF6B6B', font: FB });
-  T(hBox, -173, 178, '2H₂ + O₂ → 2H₂O (shockwave)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(hBox, -173, 178, '2H₂ + O₂ → 2H₂O (tiny explosion)', { size: 15.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 
   // Right station: Oxygen O2
   const oBox = G(hoPanel);
@@ -114,7 +114,7 @@ scene('gases', S => {
   E('rect', { x: -50, y: 34, width: 360, height: 64, rx: 12, fill: 'rgba(239,68,68,0.16)', stroke: '#F87171', 'stroke-width': 2 }, clPanel);
   T(clPanel, 130, 62, 'Why **DAMP**? Dry Cl₂ cannot form acids!', { size: 16, weight: 800, anchor: 'middle', fill: '#FECACA', boldFill: '#FFE45C', font: FB });
   T(clPanel, 130, 86, 'Always test toxic Cl₂ in a **fume cupboard**.', { size: 15, weight: 700, anchor: 'middle', fill: '#F8FAFC', boldFill: '#56D69B', font: FB });
-  T(clPanel, 130, 142, 'Singapore pools: Cl₂ kills bacteria (monitored!).', { size: 14.5, weight: 700, anchor: 'middle', fill: '#99F6E4', font: FB });
+  T(clPanel, 130, 142, 'Singapore pools: dissolved HClO kills bacteria.', { size: 14.5, weight: 700, anchor: 'middle', fill: '#99F6E4', font: FB });
 
   /* 5. Worked 2-Tube Salt Mystery ('worked') */
   const workCmp = sci9Compare(d.fg,

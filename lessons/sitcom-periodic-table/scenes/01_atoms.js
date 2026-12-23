@@ -39,7 +39,7 @@ scene('atoms', S => {
   // 2. Subatomic Particles Table
   const partG = G(d.fg);
   E('rect', { x: -355, y: -180, width: 710, height: 360, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: SCI9.sky, 'stroke-width': 4 }, partG);
-  T(partG, 0, -134, 'INSIDE EVERY ATOM: SUBATOMIC PARTICLES', { size: 23, weight: 800, anchor: 'middle', fill: SCI9.gold });
+  T(partG, 0, -134, 'INSIDE ATOMS: THREE SUBATOMIC PARTICLES', { size: 23, weight: 800, anchor: 'middle', fill: SCI9.gold });
   const hdrs = [[-250, 'Particle'], [-75, 'Location'], [110, 'Rel. Mass'], [265, 'Charge']];
   E('rect', { x: -330, y: -102, width: 660, height: 42, rx: 8, fill: 'rgba(56,189,248,0.2)', stroke: SCI9.sky, 'stroke-width': 1.5 }, partG);
   hdrs.forEach(([x, h]) => T(partG, x, -74, h, { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' }));
@@ -60,7 +60,7 @@ scene('atoms', S => {
   // 3. Sodium Tile (23, 11) + PEN & MAN
   const tileG = G(d.fg);
   E('rect', { x: -355, y: -195, width: 710, height: 390, rx: 22, fill: 'rgba(15,23,42,0.96)', stroke: SCI9.accent, 'stroke-width': 4 }, tileG);
-  T(tileG, 0, -148, 'READING ANY ELEMENT TILE: PEN & MAN', { size: 23, weight: 800, anchor: 'middle', fill: SCI9.gold });
+  T(tileG, 0, -148, 'READING AN ATOM’S SYMBOL: PEN & MAN', { size: 23, weight: 800, anchor: 'middle', fill: SCI9.gold });
   // Big tile left
   E('rect', { x: -310, y: -102, width: 170, height: 210, rx: 16, fill: '#1E293B', stroke: SCI9.gold, 'stroke-width': 4 }, tileG);
   T(tileG, -225, -52, '23', { size: 36, weight: 800, anchor: 'middle', fill: '#FB923C' });
@@ -124,7 +124,7 @@ scene('atoms', S => {
   const bLi = drawBohr(shG, -225, -24, 'Li', [2, 1], '#F87171', 'Li: 2, 1', 'Per 2 · Grp 1');
   const bCl = drawBohr(shG, 0, -24, 'Cl', [2, 8, 7], '#56D69B', 'Cl: 2, 8, 7', 'Per 3 · Grp 7');
   const bCa = drawBohr(shG, 225, -24, 'Ca', [2, 8, 8, 2], '#FFE45C', 'Ca: 2, 8, 8, 2', 'Per 4 · Grp 2');
-  const heExc = chip(shG, 'EXCEPTION: Helium (2) has a FULL 1st shell → GROUP 0!', { size: 19, fill: '#0F766E', stroke: '#56D69B', sw: 2.5, color: '#FFFFFF' });
+  const heExc = chip(shG, 'EXCEPTION: full outer shell (He, Ne, Ar) → GROUP 0!', { size: 19, fill: '#0F766E', stroke: '#56D69B', sw: 2.5, color: '#FFFFFF' });
   tr(heExc, 0, 156);
 
   // 6. Worked Example 1: Potassium (Z=19, A=39) + Fluorine bonus

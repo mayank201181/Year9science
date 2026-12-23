@@ -172,7 +172,7 @@
           q: 'Why is a floating solar farm on Tengeh Reservoir well suited to Singapore compared with geothermal or huge onshore wind farms?',
           o: [
             'Singapore has active volcanoes and steep mountain valleys',
-            'Singapore has strong sunshine, limited flat land, and water cools panels to boost efficiency',
+            'Singapore has strong sunshine, limited spare land, and water cools panels to boost efficiency',
             'Solar panels produce steady power all night without storage',
             'Reservoirs create nuclear fuel naturally'
           ],

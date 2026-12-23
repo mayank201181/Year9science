@@ -39,7 +39,7 @@ scene('cold', S => {
   const stampErr = sci9Stamp(d.fg, 'BIOLOGY ALERT!', '#EF4444');
 
   /* Beaker probability card */
-  const beakerCard = sci9Card(d.fg, '**Punnett Probability Myth:**\n3 brown-eyed kids NEVER force Baby 4 to be blue!\nEvery baby is an independent **25%** chance.', {
+  const beakerCard = sci9Card(d.fg, '**Punnett Probability Myth:**\n3 brown-eyed kids NEVER force Baby 4 to be blue!\nTwo **Bb** parents: every baby has a fresh **25%** chance of blue eyes.', {
     w: 640, size: 27, stroke: SCI9.violet, boldFill: '#FFE45C', tab: 'PROBABILITY CHECK', tabCol: '#6D28D9',
   });
 
@@ -49,7 +49,7 @@ scene('cold', S => {
   });
 
   /* Ms Wong roadmap card */
-  const roadmap = sci9Card(d.fg, '**37 TRILLION CELLS · ~2 METRES OF DNA**\nDNA & Genes · Variation · Punnett Squares · Natural Selection · Fossils & Biodiversity', {
+  const roadmap = sci9Card(d.fg, '**~2 METRES OF DNA PER BODY-CELL NUCLEUS**\nDNA & Genes · Variation · Punnett Squares · Natural Selection · Fossils & Biodiversity', {
     w: 700, size: 26, stroke: SCI9.accent, boldFill: '#56D69B',
   });
 

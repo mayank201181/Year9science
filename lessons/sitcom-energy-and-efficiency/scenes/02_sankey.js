@@ -111,7 +111,7 @@ scene('sankey', S => {
   E('rect', { x: -355, y: -215, width: 710, height: 430, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI9.accent, 'stroke-width': 4 }, boostPanel);
   T(boostPanel, 0, -172, 'SHRINKING WASTE: 4 EFFICIENCY UPGRADES', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const BOOSTS = [
-    ['1. Lubrication (oil / grease)', 'Smooths moving parts to cut friction & heat', '#38BDF8'],
+    ['1. Lubrication (oil / grease)', 'Oil film separates parts: less friction & heat', '#38BDF8'],
     ['2. Streamlining', 'Aerodynamic shapes cut air resistance (drag)', '#56D69B'],
     ['3. Thermal insulation', 'Traps air / low conductivity slows heat loss', '#F5B731'],
     ['4. Tight parts & ball bearings', 'Cuts wasted sound vibrations & sliding friction', '#A78BFA'],
@@ -125,7 +125,7 @@ scene('sankey', S => {
   });
 
   /* 9. Singapore MRT Regenerative Braking ('mrt') */
-  const mrtCard = sci9Card(d.fg, '**SINGAPORE REAL WORLD: MRT & EV BRAKING**\nNormal brakes dump all **kinetic energy** into hot brake pads.\n\n**Regenerative braking** runs the motor backwards as a **generator** — recovering energy back into electrical / chemical stores!', {
+  const mrtCard = sci9Card(d.fg, '**SINGAPORE REAL WORLD: MRT & EV BRAKING**\nNormal brakes dump all **kinetic energy** into hot brake pads.\n\n**Regenerative braking** runs the motor backwards as a **generator** — sending energy back to the supply or a battery’s chemical store!', {
     w: 700, size: 25, stroke: SCI9.sky, boldFill: '#56D69B', tab: 'REGENERATIVE BRAKING', tabCol: '#0369A1',
   });
 

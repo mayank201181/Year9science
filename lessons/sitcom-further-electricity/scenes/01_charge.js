@@ -91,7 +91,7 @@ scene('charge', S => {
   E('rect', { x: -246, y: 60, width: 492, height: 96, rx: 46, fill: 'none', stroke: '#475569', 'stroke-width': 10 }, pdPanel);
   const trackDots = wire(pdPanel, [[-200, 60], [200, 60], [246, 108], [200, 156], [-200, 156], [-246, 108], [-200, 60]], { color: '#64748B', width: 2, dot: 7, dotColor: '#FFE45C', spacing: 92 });
   T(pdPanel, -150, 114, 'Ammeter counts\ncyclists / sec (I)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#7DD3FC', font: FB, lh: 20 });
-  T(pdPanel, 150, 114, 'Voltmeter measures\nenergy dropped (V)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB, lh: 20 });
+  T(pdPanel, 150, 114, 'Voltmeter measures\nenergy per cyclist (V)', { size: 15.5, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB, lh: 20 });
 
   /* 6. SHOWPIECE: Animated Measuring Circuit ('meters') */
   const metPanel = G(d.fg);
@@ -141,7 +141,7 @@ scene('charge', S => {
   T(flowPanel, 169, 134, 'ELECTRON FLOW (METALS)', { size: 17.5, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
   T(flowPanel, 169, 168, 'Negative (−)  →  Positive (+)', { size: 18, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
 
-  ep9Arrow(flowPanel, -190, -124, -100, -124, '#FF8A3D', 4);
+  ep9Arrow(flowPanel, -100, -124, -190, -124, '#FF8A3D', 4);
   T(flowPanel, -145, -138, 'Conventional (+ → −)', { size: 14.5, weight: 800, anchor: 'middle', fill: '#FDBA74', font: FB });
   ep9Arrow(flowPanel, 100, -124, 190, -124, '#38BDF8', 4);
   T(flowPanel, 145, -138, 'Electrons (− → +)', { size: 14.5, weight: 800, anchor: 'middle', fill: '#7DD3FC', font: FB });

@@ -95,8 +95,8 @@ scene('accuracy', S => {
     T(g, 0, -18, lbl, { size: 17, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
     return g;
   });
-  T(neaG, 0, 118, 'Independent high-resolution sensors cross-checked across sites', { size: 20, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
-  T(neaG, 0, 154, '→ Strong REPRODUCIBILITY before public alerts go out!', { size: 21, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(neaG, 0, 118, 'Automatic sensors measure rain and air pollution day and night', { size: 20, weight: 700, anchor: 'middle', fill: '#E2E8F0', font: FB });
+  T(neaG, 0, 154, '→ Many readings: one odd value stands out (ANOMALY?)', { size: 21, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   d.shot(0, { set: 'room', cast: { ms_wong: { x: 200, y: 495, s: 0.94, mood: 'happy' } } })
     .shot(at('bulls') - 0.05, { set: 'stage', cast: { spark: { x: 200, y: 475, s: 0.94, mood: 'happy' } } })

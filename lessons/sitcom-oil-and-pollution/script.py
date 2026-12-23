@@ -67,8 +67,8 @@ CHAPTERS = [
         "short": "Alkanes",
         "lines": [
             {"id": "puzzle", "who": "neel",
-             "cap": "**Neel:** Cooking gas **propane** (**C₃H₈**) ignites with one spark, yet sticky road **bitumen** (**C₃₅H₇₂**) won't burn at room temp — both are only C and H! Why?",
-             "say": "Cooking gas propane, C three H eight, ignites with one spark, yet sticky road bitumen, C thirty-five H seventy-two, will not burn at room temp. Both are only C and H! Why?"},
+             "cap": "**Neel:** Cooking gas **propane** (**C₃H₈**) ignites with one spark, yet sticky road **bitumen** (more than **35 carbons**) won't burn at room temp — both are only C and H! Why?",
+             "say": "Cooking gas propane, C three H eight, ignites with one spark, yet sticky road bitumen, with more than thirty-five carbons per molecule, will not burn at room temp. Both are only C and H! Why?"},
             {"id": "origin", "who": "ms_wong",
              "cap": "**Ms Wong:** **Crude oil** is a **finite** fossil fuel formed over millions of years from ancient **marine plankton** buried with no oxygen. It is a **mixture** of **hydrocarbons** — compounds of **hydrogen and carbon ONLY**!",
              "say": "Crude oil is a finite fossil fuel formed over millions of years from ancient marine plankton buried with no oxygen. It is a mixture of hydrocarbons, compounds of hydrogen and carbon only!"},
@@ -121,8 +121,8 @@ CHAPTERS = [
              "cap": "**Beaker:** Worked trays (**340, 260, 180, 80, 20 °C**): **hexadecane** (b.p. **287 °C**) condenses at **260 °C** (diesel); **octane** (**126 °C**) condenses at **80 °C** (petrol); **butane** (**−0.5 °C**) exits the top past 20 °C as **refinery gas**!",
              "say": "Worked trays at three forty, two sixty, one eighty, eighty, and twenty degrees: hexadecane boils at two eighty-seven, so it condenses at two sixty, diesel; octane, at one twenty-six, condenses at eighty, petrol; butane, at minus zero point five, leaves the top as refinery gas!"},
             {"id": "compare", "who": "neel",
-             "cap": "**Neel:** **Petrol** (top) has **shorter chains**, **lower viscosity**, and **higher flammability** than **heavy fuel oil** (bottom)! And Singapore's **Jurong Island** — a top-five global refining hub — powers **Changi** jets, ships, and plastics!",
-             "say": "Petrol near the top has shorter chains, lower viscosity, and higher flammability than heavy fuel oil near the bottom! And Singapore's Joo-rong Island, a top-five global refining hub, powers Changi jets, ships, and plastics!"},
+             "cap": "**Neel:** **Petrol** (top) has **shorter chains**, **lower viscosity**, and **higher flammability** than **heavy fuel oil** (bottom)! And Singapore's **Jurong Island** — a major global refining hub — powers **Changi** jets, ships, and plastics!",
+             "say": "Petrol near the top has shorter chains, lower viscosity, and higher flammability than heavy fuel oil near the bottom! And Singapore's Joo-rong Island, a major global refining hub, powers Changi jets, ships, and plastics!"},
         ],
     },
 
@@ -181,8 +181,8 @@ CHAPTERS = [
              "cap": "**Helix:** **Carbon monoxide (CO)** from faulty boilers or exhausts is **colourless and odourless** — and binds to **haemoglobin** roughly **200 times tighter** than O₂, blocking oxygen transport! Homes install **CO alarms**!",
              "say": "Carbon monoxide from faulty boilers or exhausts is colourless and odourless, binding to haemoglobin roughly two hundred times tighter than oxygen and blocking oxygen transport! Homes install carbon monoxide alarms!"},
             {"id": "soot", "who": "ms_wong",
-             "cap": "**Ms Wong:** Solid **soot particulates (C)** from diesel engines and wood fires reflect sunlight causing **global dimming**, blacken buildings, and trigger **asthma** — trapped by diesel **particulate filters**!",
-             "say": "Solid soot particulates from diesel engines and wood fires reflect sunlight causing global dimming, blacken buildings, and trigger asthma, trapped by diesel particulate filters!"},
+             "cap": "**Ms Wong:** Solid **soot particulates (C)** from diesel engines and wood fires absorb sunlight causing **global dimming**, blacken buildings, and trigger **asthma** — trapped by diesel **particulate filters**!",
+             "say": "Solid soot particulates from diesel engines and wood fires absorb sunlight causing global dimming, blacken buildings, and trigger asthma, trapped by diesel particulate filters!"},
         ],
     },
 
@@ -214,8 +214,8 @@ CHAPTERS = [
              "cap": "**Beaker:** **Three-way catalytic converters** (platinum, rhodium, palladium honeycombs) run **2CO + 2NO → 2CO₂ + N₂**, cutting **CO** and **NOₓ** by over **90%** — yet they still emit greenhouse **CO₂**, so they don't stop warming!",
              "say": "Three-way catalytic converters use platinum, rhodium, and palladium honeycombs to convert carbon monoxide and nitrogen monoxide into carbon dioxide and nitrogen, cutting toxic gases by over ninety per cent, yet they still emit greenhouse carbon dioxide!"},
             {"id": "clean", "who": "ms_wong",
-             "cap": "**Ms Wong:** Clean energy cuts CO₂ too: **electric vehicles**, **solar and wind renewables**, better **insulation**, diesel **particulate filters**, and **hydrogen fuel cells** producing **only water**!",
-             "say": "Clean energy cuts carbon dioxide too: electric vehicles, solar and wind renewables, better insulation, diesel particulate filters, and hydrogen fuel cells producing only water!"},
+             "cap": "**Ms Wong:** Clean energy cuts CO₂ too: **electric vehicles**, **solar and wind renewables**, better **insulation**, and **hydrogen fuel cells** producing **only water** — while **particulate filters** trap diesel soot!",
+             "say": "Clean energy cuts carbon dioxide too: electric vehicles, solar and wind renewables, better insulation, and hydrogen fuel cells producing only water, while particulate filters trap diesel soot!"},
         ],
     },
 

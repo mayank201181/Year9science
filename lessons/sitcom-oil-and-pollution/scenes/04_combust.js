@@ -104,7 +104,7 @@ scene('combust', S => {
   /* 6. Carbon Soot Particulates & Filters ('soot') */
   const sootPanel = ep6Panel(d.fg, 710, 414, '#94A3B8', 'CARBON SOOT PARTICULATES (C) & FILTERS');
   const sTiles = [
-    [-222, 'GLOBAL DIMMING', 'Dark soot reflects\nsunlight back to\nspace, cooling day\nsurface light!', '#F59E0B'],
+    [-222, 'GLOBAL DIMMING', 'Dark soot absorbs\nsunlight, so less\nlight reaches\nthe ground!', '#F59E0B'],
     [0,    'LUNGS & HEALTH', 'Tiny particulates\nreach deep lungs,\ntriggering **asthma**\n& lung disease!', '#EF4444'],
     [222,  'THE SOLUTION',   '**Diesel particulate**\n**filters** trap black\nsoot before it enters\ncity air!', '#56D69B'],
   ];

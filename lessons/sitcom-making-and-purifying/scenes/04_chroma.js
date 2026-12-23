@@ -50,7 +50,7 @@ scene('chroma', S => {
     ['1. PENCIL', '**Insoluble** graphite (pen ink dissolves!)'],
     ['2. BELOW', 'Solvent **below** line so spots stay put'],
     ['3. LID ON', 'Stops volatile **ethanol** evaporating'],
-    ['4. MARK', 'Mark **solvent front** early in pencil!'],
+    ['4. MARK', 'Mark **solvent front** before it dries!'],
   ], { w: 710, stroke: SCI9.gold });
   const rulePanel = ruleSteps;
 
@@ -133,7 +133,7 @@ scene('chroma', S => {
   /* 6. Real World: Forensic Ink & Anti-Doping ('forensic') */
   const forCmp = sci9Compare(d.fg,
     { title: 'FORENSIC INK ANALYSIS', col: '#38BDF8', body: '• Ink from a **forged cheque** is separated by chromatography\n• Matching **Rf values** and spot patterns link ink to a suspect pen!' },
-    { title: 'SPORTS ANTI-DOPING', col: '#56D69B', body: '• Sports laboratories use advanced chromatography on **athletes\' samples**\n• Pinpoints tiny traces of banned substances by exact retention ratios!' },
+    { title: 'SPORTS ANTI-DOPING', col: '#56D69B', body: '• Sports laboratories use advanced chromatography on **athletes\' samples**\n• Pinpoints tiny traces of banned substances by retention time and mass!' },
     { w: 710 }
   );
 

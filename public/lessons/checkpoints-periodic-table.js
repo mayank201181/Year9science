@@ -136,7 +136,7 @@
         ["Halogens", "Toxic Group 7 non-metals with 7 outer electrons forming −1 halide ions."],
         ["Diatomic", "Molecules made of two covalently bonded atoms in pairs (F₂, Cl₂, Br₂, I₂)."],
         ["Intermolecular forces", "Attractions between molecules that strengthen down Group 7, raising boiling points."],
-        ["Displacement", "A more reactive halogen kicks out a less reactive halide from solution."],
+        ["Displacement", "A more reactive halogen takes the place of a less reactive halogen in its halide solution."],
         ["Group 7 trend", "Boiling points increase down Group 7, while reactivity decreases down."]
       ],
       qs: [

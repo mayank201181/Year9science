@@ -18,7 +18,7 @@ scene('workpower', S => {
   const stairPanel = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI9.gold, 'stroke-width': 4 }, stairPanel);
   T(stairPanel, 0, -182, 'SAME WORK (3000 J) — DIFFERENT POWER!', { size: 22.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(stairPanel, 0, -148, 'Two 60 kg students climb the exact same 5 m staircase (600 N × 5 m = 3000 J)', { size: 16.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(stairPanel, 0, -148, 'Two 60 kg students climb the same staircase, 5 m high (600 N × 5 m = 3000 J)', { size: 16.5, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 
   // Priya bar (4 s -> 750 W)
   T(stairPanel, -310, -86, 'Priya — Sprint (4 s)', { size: 20, weight: 800, fill: '#56D69B' });

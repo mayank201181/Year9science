@@ -65,7 +65,7 @@ scene('salts', S => {
 
   E('rect', { x: 14, y: -158, width: 312, height: 84, rx: 14, fill: 'rgba(239,68,68,0.16)', stroke: '#EF4444', 'stroke-width': 2.5 }, cuStep1);
   T(cuStep1, 170, -124, '2. Check Cu reactivity:', { size: 17.5, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
-  T(cuStep1, 170, -92, '✗ Cu metal (below H!)', { size: 20, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
+  T(cuStep1, 170, -92, '✗ Cu metal → toxic NO₂!', { size: 20, weight: 800, anchor: 'middle', fill: '#FF6B6B' });
 
   const cuStep2 = G(cuPanel);
   E('rect', { x: -326, y: -56, width: 652, height: 72, rx: 14, fill: 'rgba(34,197,94,0.16)', stroke: '#56D69B', 'stroke-width': 2.5 }, cuStep2);

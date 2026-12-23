@@ -106,7 +106,7 @@
         ['Multi-contact check', 'multiply one shoe area by 2 or one tyre area by 4'],
         ['Liquid pressure', 'acts equally in all directions and increases with depth and liquid density'],
         ['Gas pressure', 'caused by fast-moving gas particles colliding with the inner container walls'],
-        ['Atmospheric pressure', 'weight of air column above (~101 000 Pa at sea level); drops with altitude']
+        ['Atmospheric pressure', 'caused by the weight of the air above (~101 000 Pa at sea level); drops with altitude']
       ],
       qs: [
         {
@@ -163,8 +163,8 @@
         ['Extension (e)', 'stretched length minus original unstretched length; E is Extra, never Entire'],
         ['Hooke\u2019s Law', 'F = k \u00d7 e; extension is directly proportional to force within the limit'],
         ['Spring constant (k)', 'spring stiffness in N/m; equals the gradient of a Force\u2013Extension graph'],
-        ['Elastic deformation', 'spring obeys Hooke\u2019s Law and returns to its exact original length when unloaded'],
-        ['Plastic deformation', 'past the limit of proportionality, the graph curves and stretch becomes permanent']
+        ['Elastic deformation', 'the spring returns to its exact original length when the force is removed'],
+        ['Plastic deformation', 'past the elastic limit, the spring stays permanently stretched when unloaded']
       ],
       qs: [
         {
@@ -182,7 +182,7 @@
             'Its extension drops back to zero while the weight is still hanging'
           ],
           a: 1,
-          e: 'Past the limit of proportionality, force and extension are no longer proportional and the spring suffers permanent plastic (inelastic) deformation.'
+          e: 'Past the limit of proportionality, force and extension are no longer proportional; past the elastic limit, the spring suffers permanent plastic (inelastic) deformation.'
         }
       ]
     }

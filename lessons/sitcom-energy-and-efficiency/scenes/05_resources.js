@@ -54,7 +54,7 @@ scene('resources', S => {
   T(hgPanel, 0, -176, 'HYDROELECTRIC, GEOTHERMAL & BIOMASS', { size: 22.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const HG = [
     ['Hydroelectric', '✓ Reliable, fast start-up, zero CO₂', '✗ Floods valleys, disrupts rivers; needs hills', '#38BDF8'],
-    ['Geothermal', '✓ 24/7 reliable baseload, zero/very low CO₂', '✗ Only viable in volcanically active regions', '#FF8A3D'],
+    ['Geothermal', '✓ 24/7 reliable baseload, zero/very low CO₂', '✗ Best sites are in volcanically active regions', '#FF8A3D'],
     ['Biomass', '✓ Reliable, uses organic waste (~carbon-neutral)', '✗ Needs large land area; local air pollution', '#56D69B'],
   ];
   const hgRows = HG.map(([nm, pro, con, col], i) => {
@@ -88,11 +88,11 @@ scene('resources', S => {
   // Bottom 2 callouts: SG mix + Pumped storage
   E('rect', { x: -318, y: 66, width: 306, height: 126, rx: 14, fill: 'rgba(245,183,49,0.12)', stroke: SCI9.gold, 'stroke-width': 2.5 }, sgPanel);
   T(sgPanel, -165, 100, 'SINGAPORE REALITY', { size: 17.5, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(sgPanel, -165, 132, '~95% natural gas today;\nlittle flat land, weak wind\n→ floating solar + imports!', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB, lh: 21 });
+  T(sgPanel, -165, 132, '~95% natural gas today;\nlittle spare land, weak wind\n→ floating solar + imports!', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB, lh: 21 });
 
   E('rect', { x: 12, y: 66, width: 306, height: 126, rx: 14, fill: 'rgba(86,214,155,0.12)', stroke: '#56D69B', 'stroke-width': 2.5 }, sgPanel);
-  T(sgPanel, 165, 100, 'PUMPED-STORAGE HYDRO', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(sgPanel, 165, 132, 'Spare solar/wind pumps water\nuphill (GPE) → runs turbines\nat peak evening demand!', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB, lh: 21 });
+  T(sgPanel, 165, 100, 'BATTERY STORAGE', { size: 17.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(sgPanel, 165, 132, 'Spare midday solar charges\nbatteries (chemical store) →\npower for the evening peak!', { size: 15.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', font: FB, lh: 21 });
 
   /* 7. Two-Axis Evaluation Strategy ('eval') */
   const evalCard = sci9Card(d.fg, '**EXAM STRATEGY: TWO-AXIS EVALUATION**\nWhenever comparing energy resources, ALWAYS include:\n\n1. **Environmental factor** — CO₂ emissions, habitat loss, radioactive waste\n2. **Practical factor** — reliability / intermittency, cost, location', {

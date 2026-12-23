@@ -25,8 +25,8 @@ scene('power', S => {
 
   // 3 Fuses from drawer
   const FUSES = [
-    { cx: -210, lbl: '3 A FUSE', sub: 'Melts immediately! ✗', col: '#FF6B6B', ok: false },
-    { cx: 0,    lbl: '5 A FUSE', sub: 'Melts immediately! ✗', col: '#FF6B6B', ok: false },
+    { cx: -210, lbl: '3 A FUSE', sub: 'Melts in normal use! ✗', col: '#FF6B6B', ok: false },
+    { cx: 0,    lbl: '5 A FUSE', sub: 'Melts in normal use! ✗', col: '#FF6B6B', ok: false },
     { cx: 210,  lbl: '13 A FUSE', sub: 'Next above 8 A! ✓', col: '#56D69B', ok: true },
   ];
   const fuseTiles = FUSES.map(f => {

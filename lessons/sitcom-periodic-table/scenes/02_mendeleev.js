@@ -48,8 +48,8 @@ scene('mendeleev', S => {
   E('rect', { x: -64, y: -56, width: 128, height: 112, rx: 12, fill: 'rgba(245,183,49,0.16)', stroke: '#FFE45C', 'stroke-width': 3, 'stroke-dasharray': '6 4' }, gap2);
   T(gap2, 0, -18, 'Ge?', { size: 32, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   T(gap2, 0, 16, 'Germanium', { size: 17, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  T(gap2, 0, 40, 'matched!', { size: 16, weight: 700, anchor: 'middle', fill: '#56D69B', font: FB });
-  T(movG, -168, 108, 'Predicted density & m.p.', { size: 18, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(gap2, 0, 40, 'close match!', { size: 16, weight: 700, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(movG, -168, 108, 'Predicted mass & density', { size: 18, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
   T(movG, -168, 136, 'before discovery!', { size: 18, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   // Move 2: Animated Te / I Swap on right
@@ -73,7 +73,7 @@ scene('mendeleev', S => {
   const modCard = sci9Card(d.fg, '**MODERN PERIODIC TABLE = ATOMIC (PROTON) NUMBER**\n• **Te (52 p⁺, 128)** has heavier common isotopes than **I (53 p⁺, 127)**!\n• **Ar (18 p⁺, 39.9)** outweighs **K (19 p⁺, 39.1)** for the same reason!\n• Ordering by **increasing atomic number** puts every element in its true group!', { w: 690, size: 25, stroke: SCI9.emerald, tab: 'ISOTOPE PROOF', tabCol: '#15803D', boldFill: '#56D69B' });
 
   // 4. Worked Example 1: Midpoint prediction
-  const midSteps = sci9Steps(d.fg, 'WORKED EXAMPLE 1: PREDICTING GALLIUM LIKE MENDELEEV', [
+  const midSteps = sci9Steps(d.fg, 'WORKED EXAMPLE 1: A QUICK ESTIMATE FOR GALLIUM', [
     ['Neighbours', 'Above: **Al (27)**  ·  Below: **In (115)**'],
     ['Midpoint', '**(27 + 115) ÷ 2 = 142 ÷ 2 = 71**'],
     ['True value', 'Actual **Gallium = 69.7** (Mendeleev predicted ~68!)'],

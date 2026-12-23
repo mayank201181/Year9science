@@ -168,7 +168,7 @@ scene('ohmslaw', S => {
     { w: 720 });
 
   /* 8. Singapore Real-World Applications ('real') */
-  const realCard = sci9Card(d.fg, '**SMART SENSORS AROUND SINGAPORE**\n\n• **Automatic Streetlights & MRT Tunnels (LDR):** At tropical dusk or monsoon clouds, darkness raises LDR resistance, triggering LED lights automatically.\n\n• **Classroom Air-Conditioners (NTC Thermistor):** As the room cools, thermistor resistance rises until the controller switches off the compressor to save energy!', {
+  const realCard = sci9Card(d.fg, '**SMART SENSORS AROUND SINGAPORE**\n\n• **Automatic Streetlights & Garden Lights (LDR):** At tropical dusk or monsoon clouds, darkness raises LDR resistance, triggering LED lights automatically.\n\n• **Classroom Air-Conditioners (NTC Thermistor):** As the room cools, thermistor resistance rises until the controller switches off the compressor to save energy!', {
     w: 710, size: 22, stroke: SCI9.emerald, boldFill: '#FFE45C', tab: 'SINGAPORE PHYSICS', tabCol: '#15803D',
   });
 

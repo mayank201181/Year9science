@@ -61,6 +61,7 @@ scene('leaves', S => {
   E('rect', { x: lx, y: 36, width: lw, height: 102, fill: 'rgba(15,23,42,0.55)', stroke: '#475569', 'stroke-width': 1.5, 'stroke-dasharray': '5 4' }, leafG);
   [[-295, 66], [-242, 102], [-186, 68], [-55, 70], [-36, 114]].forEach(([cx, cy]) => {
     E('circle', { cx, cy, r: 21, fill: 'rgba(34,197,94,0.24)', stroke: '#4ADE80', 'stroke-width': 2 }, leafG);
+    [[-9, -6], [8, 7]].forEach(([dx, dy]) => E('circle', { cx: cx + dx, cy: cy + dy, r: 4.5, fill: '#22C55E', stroke: '#86EFAC', 'stroke-width': 1 }, leafG));
   });
   // Vascular bundle (vein): Xylem upper, Phloem lower
   const vein = G(leafG); tr(vein, -120, 88);

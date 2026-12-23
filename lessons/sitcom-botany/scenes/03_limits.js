@@ -52,14 +52,14 @@ scene('limits', S => {
     T(platG, -276, y + 6, String(v), { size: 17, weight: 700, anchor: 'end', fill: '#94A3B8', font: FB });
   });
   // Low CO2 (0.04%) curve: 0 -> 30 at 400 lux, flat to 800 lux
-  const lowC = E('path', { d: 'M-260,125 L10,0 L280,0', fill: 'none', stroke: '#94A3B8', 'stroke-width': 5, pathLength: 1, 'stroke-dasharray': '1 1' }, platG);
+  const lowC = E('path', { d: 'M-260,125 L-125,42 Q-57,0 10,0 L280,0', fill: 'none', stroke: '#94A3B8', 'stroke-width': 5, pathLength: 1, 'stroke-dasharray': '1 1' }, platG);
   // High CO2 (0.1%) curve: climbs to 52 at 800 lux
-  const highC = E('path', { d: 'M-260,125 Q-60,-40 80,-92 L280,-92', fill: 'none', stroke: '#38BDF8', 'stroke-width': 5.5, pathLength: 1, 'stroke-dasharray': '1 1' }, platG);
+  const highC = E('path', { d: 'M-260,125 L10,-41 Q93,-92 145,-92 L280,-92', fill: 'none', stroke: '#38BDF8', 'stroke-width': 5.5, pathLength: 1, 'stroke-dasharray': '1 1' }, platG);
   T(platG, 185, -108, '0.1% CO₂ (52 units)', { size: 18, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   T(platG, 290, -14, '0.04% CO₂ (30)', { size: 17, weight: 800, anchor: 'end', fill: '#CBD5E1' });
   // Highlight dots at 200 lux & 600 lux
   const pt200 = G(platG);
-  E('circle', { cx: -125, cy: 62, r: 9, fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 2.5 }, pt200);
+  E('circle', { cx: -125, cy: 42, r: 9, fill: '#56D69B', stroke: '#FFFFFF', 'stroke-width': 2.5 }, pt200);
   T(pt200, -108, 92, '200 lux: LIGHT limits', { size: 18, weight: 800, fill: '#56D69B' });
   const pt600 = G(platG);
   E('circle', { cx: 145, cy: 0, r: 9, fill: '#FF6B6B', stroke: '#FFFFFF', 'stroke-width': 2.5 }, pt600);

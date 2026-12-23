@@ -48,7 +48,7 @@ scene('cold', S => {
   const x3 = cross(tray1, 14, '#EF4444'); tr(x3, 182, 86);
 
   /* Beaker confessional card + CHEMISTRY ALERT stamp ('beaker1') */
-  const beakerCard = sci9Card(d.fg, '**THREE CHEMISTRY BLUNDERS!**\n• **Copper metal** is too unreactive for dilute acid\n• Boiling dry makes spitting **anhydrous powder**\n• Orange juice is a **mixture**, not chemically pure!', {
+  const beakerCard = sci9Card(d.fg, '**THREE CHEMISTRY BLUNDERS!**\n• **Copper metal** does not react with dilute H₂SO₄\n• Boiling dry makes spitting **anhydrous powder**\n• Orange juice is a **mixture**, not chemically pure!', {
     w: 650, size: 25, stroke: SCI9.violet, boldFill: '#FFE45C', tab: 'BEAKER CHECK', tabCol: '#6D28D9',
   });
   const stampAlert = sci9Stamp(d.fg, 'CHEMISTRY ALERT!', '#EF4444');

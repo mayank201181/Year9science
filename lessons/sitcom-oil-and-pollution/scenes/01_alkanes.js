@@ -27,12 +27,12 @@ scene('alkanes', S => {
 
   // Right: Road bitumen
   E('rect', { x: 14, y: -146, width: 316, height: 244, rx: 16, fill: 'rgba(148,163,184,0.14)', stroke: '#94A3B8', 'stroke-width': 2.5 }, puzPanel);
-  T(puzPanel, 172, -112, 'ROAD BITUMEN (C₃₅H₇₂)', { size: 20, weight: 800, anchor: 'middle', fill: '#FDBA74' });
+  T(puzPanel, 172, -112, 'ROAD BITUMEN (> C₃₅)', { size: 20, weight: 800, anchor: 'middle', fill: '#FDBA74' });
   // Long coiled dark chain schematic
   const bitPath = E('path', { d: 'M56,-56 Q86,-82 116,-56 T176,-56 T236,-56 T288,-56', fill: 'none', stroke: '#CBD5E1', 'stroke-width': 7, 'stroke-linecap': 'round' }, puzPanel);
   for (let i = 0; i < 8; i++) E('circle', { cx: 64 + i * 31, cy: -56 + (i % 2 ? -10 : 10), r: 6.5, fill: '#475569', stroke: '#E2E8F0', 'stroke-width': 1.5 }, puzPanel);
   T(puzPanel, 172, 28, '• Thick sticky black tar', { size: 17, weight: 700, anchor: 'middle', fill: '#F8FAFC', font: FB });
-  T(puzPanel, 172, 56, '• Refuses to catch fire!', { size: 17, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
+  T(puzPanel, 172, 56, '• Very hard to ignite!', { size: 17, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
   T(puzPanel, 172, 82, '• b.p. > 350 °C', { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFE45C', font: FB });
 
   E('rect', { x: -330, y: 116, width: 660, height: 68, rx: 14, fill: 'rgba(245,183,49,0.16)', stroke: SCI9.gold, 'stroke-width': 2.5 }, puzPanel);

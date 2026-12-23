@@ -87,9 +87,9 @@ scene('newton', S => {
   E('circle', { cx: -38, cy: -66, r: 12, fill: '#1E293B', stroke: '#94A3B8', 'stroke-width': 3 }, carPanel);
   E('circle', { cx: 38, cy: -66, r: 12, fill: '#1E293B', stroke: '#94A3B8', 'stroke-width': 3 }, carPanel);
   T(carPanel, 0, -86, '1200 kg', { size: 18, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
-  ep8ForceArrow(carPanel, -72, -93, -210, -93, '#FF6B6B', 5);
-  T(carPanel, -196, -114, 'Drag + friction', { size: 15, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
-  T(carPanel, -196, -64, '1800 N ←', { size: 18, weight: 800, anchor: 'middle', fill: '#FF6B6B', font: FB });
+  ep8ForceArrow(carPanel, -72, -93, -150, -93, '#FF6B6B', 5);
+  T(carPanel, -150, -114, 'Drag + friction', { size: 15, weight: 700, anchor: 'middle', fill: '#FCA5A5', font: FB });
+  T(carPanel, -150, -64, '1800 N ←', { size: 18, weight: 800, anchor: 'middle', fill: '#FF6B6B', font: FB });
   ep8ForceArrow(carPanel, 72, -93, 254, -93, '#56D69B', 5.5);
   T(carPanel, 188, -114, 'Driving force', { size: 15, weight: 700, anchor: 'middle', fill: '#BBF7D0', font: FB });
   T(carPanel, 188, -64, '4200 N →', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
@@ -139,9 +139,9 @@ scene('newton', S => {
 
   const STAGES = [
     { cx: -264, title: '1. Jump Out', drag: 0, dragLbl: 'Drag 0 N', fres: '700 N ↓', sub: 'Max accel.', col: '#FF6B6B', chute: false },
-    { cx: -88,  title: '2. Terminal v₁', drag: 46, dragLbl: '700 N ↑', fres: 'F_res = 0 N', sub: 'High steady v', col: '#56D69B', chute: false },
-    { cx: 88,   title: '3. Chute Opens', drag: 60, dragLbl: '1400 N ↑', fres: '700 N ↑', sub: 'Decelerates ↓!', col: '#38BDF8', chute: true },
-    { cx: 264,  title: '4. Terminal v₂', drag: 40, dragLbl: '700 N ↑', fres: 'F_res = 0 N', sub: 'Slow safe v', col: '#56D69B', chute: true },
+    { cx: -88,  title: '2. Terminal v₁', drag: 32, dragLbl: '700 N ↑', fres: 'F_res = 0 N', sub: 'High steady v', col: '#56D69B', chute: false },
+    { cx: 88,   title: '3. Chute Opens', drag: 64, dragLbl: '1400 N ↑', fres: '700 N ↑', sub: 'Decelerates ↓!', col: '#38BDF8', chute: true },
+    { cx: 264,  title: '4. Terminal v₂', drag: 32, dragLbl: '700 N ↑', fres: 'F_res = 0 N', sub: 'Slow safe v', col: '#56D69B', chute: true },
   ];
   const stageCols = STAGES.map(st => {
     const g = G(skyPanel);
@@ -157,8 +157,8 @@ scene('newton', S => {
     }
     const sd = ep8Skydiver(g, { chute: st.chute, chuteCol: st.col, s: st.chute ? 0.58 : 0.68 });
     tr(sd, st.cx, divY);
-    ep8ForceArrow(g, st.cx, divY + 14, st.cx, divY + 60, '#FF6B6B', 4.5);
-    T(g, st.cx, divY + 80, 'W = 700 N ↓', { size: 15, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
+    ep8ForceArrow(g, st.cx, divY + 14, st.cx, divY + 46, '#FF6B6B', 4.5);
+    T(g, st.cx, divY + 66, 'W = 700 N ↓', { size: 15, weight: 800, anchor: 'middle', fill: '#FCA5A5', font: FB });
     E('rect', { x: st.cx - 70, y: 102, width: 140, height: 54, rx: 10, fill: 'rgba(15,23,42,0.92)', stroke: st.col, 'stroke-width': 1.8 }, g);
     T(g, st.cx, 125, st.fres, { size: 16.5, weight: 800, anchor: 'middle', fill: '#FFFFFF', font: FB });
     T(g, st.cx, 147, st.sub, { size: 14.5, weight: 700, anchor: 'middle', fill: st.col, font: FB });

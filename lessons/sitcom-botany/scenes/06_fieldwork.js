@@ -65,7 +65,7 @@ scene('fieldwork', S => {
       E('rect', { x: gx0 + c * cell, y: gy0 + r * cell, width: cell, height: cell, fill: 'none', stroke: 'rgba(250,204,21,0.45)', 'stroke-width': 1 }, covG);
     }
   }
-  T(covG, -196, 134, '10 × 10 grid → 37% moss cover', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(covG, -196, 134, '10 × 10 grid → 35% moss cover', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
   // Right text card
   E('rect', { x: -46, y: -102, width: 372, height: 212, rx: 16, fill: 'rgba(30,41,59,0.95)', stroke: SCI9.sky, 'stroke-width': 2.5 }, covG);
   T(covG, -24, -64, '• Sample at least **10 quadrats**\n  for a **reliable mean**.\n• **Count individuals** (e.g. ferns).\n• For dense mats (**moss / grass**),\n  count shaded squares out of 100\n  for **percentage cover**!', { size: 19, weight: 700, fill: '#FFFFFF', boldFill: '#FFE45C', font: FB, lh: 29 });

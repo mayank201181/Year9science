@@ -118,7 +118,7 @@ scene('selection', S => {
     });
     return g;
   };
-  const d1 = drawDish(-222, '1. Mutation (~20 min)', '#38BDF8', [[-30, -24, false], [18, -30, false], [-22, 22, false], [26, 20, false], [0, 0, true]]);
+  const d1 = drawDish(-222, '1. Random mutation', '#38BDF8', [[-30, -24, false], [18, -30, false], [-22, 22, false], [26, 20, false], [0, 0, true]]);
   arrow(mrsaPanel, -134, -54, -92, -54, { color: '#FFE45C', width: 4, head: 11 });
   const d2 = drawDish(0, '2. Antibiotic kills', '#F5B731', [[-30, -24, false, true], [18, -30, false, true], [-22, 22, false, true], [26, 20, false, true], [0, 0, true, false]]);
   arrow(mrsaPanel, 90, -54, 132, -54, { color: '#FFE45C', width: 4, head: 11 });

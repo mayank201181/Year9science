@@ -27,7 +27,7 @@ scene('transport', S => {
   // Rising cohesive water dots up the trunk
   const cohDots = [];
   for (let i = 0; i < 6; i++) cohDots.push(E('circle', { cx: -82, cy: 110 - i * 32, r: 5.5, fill: '#38BDF8', stroke: '#E0F2FE', 'stroke-width': 1.5 }, tallG));
-  T(tallG, -82, 152, '90+ m Eucalyptus', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(tallG, -82, 152, '~90 m Eucalyptus', { size: 17, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
   // Right explanation card
   E('rect', { x: 16, y: -102, width: 310, height: 226, rx: 16, fill: 'rgba(30,41,59,0.94)', stroke: SCI9.sky, 'stroke-width': 2.5 }, tallG);
   T(tallG, 171, -60, 'HOW WATER CLIMBS 90 m', { size: 20, weight: 800, anchor: 'middle', fill: '#7DD3FC' });

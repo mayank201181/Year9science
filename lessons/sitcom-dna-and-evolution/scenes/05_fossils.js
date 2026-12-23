@@ -21,7 +21,7 @@ scene('fossils', S => {
   /* 2. Three Ways Fossils Form in Sedimentary Rock ('howform') */
   const formPanel = G(d.fg);
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI9.gold, 'stroke-width': 4 }, formPanel);
-  T(formPanel, 0, -180, 'HOW FOSSILS FORM — SEDIMENTARY ROCK ONLY!', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(formPanel, 0, -180, 'HOW FOSSILS FORM — MOSTLY SEDIMENTARY ROCK', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const modes = [
     ['1. Mineral\nReplacement', '#38BDF8', 'Hard bones, teeth,\nor shells slowly\nreplaced by minerals\n(petrification)', -228],
     ['2. No Decay\nPreservation', '#56D69B', 'Amber (tree resin),\nglaciers / ice, or\nacidic peat bogs\nstop decomposers', 0],
@@ -120,7 +120,7 @@ scene('fossils', S => {
   E('rect', { x: -355, y: -225, width: 710, height: 450, rx: 22, fill: 'rgba(12,24,38,0.96)', stroke: SCI9.emerald, 'stroke-width': 4 }, consPanel);
   T(consPanel, 0, -180, 'PROTECTING BIODIVERSITY — CONSERVATION TOOLKIT', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const tools = [
-    ['Protected Reserves', 'Bukit Timah (1.6 km² > North America\nnative trees!) & Sungei Buloh', '#56D69B', -172, -62],
+    ['Protected Reserves', 'Bukit Timah (1.6 km², hundreds of\nnative tree species) & Sungei Buloh', '#56D69B', -172, -62],
     ['Captive Breeding', 'Breeding endangered animals in zoos\nfor habitat reintroduction', '#38BDF8', 172, -62],
     ['Seed Banks (−18 °C)', 'Svalbard Global Seed Vault & Kew\nsafeguard plant genetic diversity', '#F5B731', -172, 92],
     ['Gene Banks (Cryobanks)', 'Freeze sperm, eggs, embryos & tissue\nin liquid nitrogen to save rare alleles', '#A78BFA', 172, 92],

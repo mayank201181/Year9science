@@ -110,7 +110,7 @@ scene('pollute', S => {
 
   T(desPanel, -304, 134, 'IMO 2020', { size: 16.5, weight: 800, fill: '#56D69B' });
   const barNew = E('rect', { x: -162, y: 112, width: 54, height: 32, rx: 8, fill: '#22C55E' }, desPanel);
-  T(desPanel, -94, 134, '0.5%  (7× cleaner air around ports!)', { size: 17.5, weight: 800, fill: '#56D69B' });
+  T(desPanel, -94, 134, '0.5%  (7× less sulfur in ship fuel!)', { size: 17.5, weight: 800, fill: '#56D69B' });
 
   /* 7. Three-Way Catalytic Converter ('catconv') */
   const catPanel = ep6Panel(d.fg, 720, 434, SCI9.violet, 'THREE-WAY CATALYTIC CONVERTERS IN CAR EXHAUSTS');

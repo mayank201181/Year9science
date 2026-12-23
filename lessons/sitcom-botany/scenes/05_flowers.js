@@ -30,9 +30,9 @@ scene('flowers', S => {
   E('rect', { x: -10, y: -56, width: 20, height: 92, fill: 'rgba(34,197,94,0.28)', stroke: '#4ADE80', 'stroke-width': 3 }, flwG);
   E('ellipse', { cx: 0, cy: -62, rx: 24, ry: 12, fill: '#22C55E', stroke: '#DCFCE7', 'stroke-width': 3 }, flwG);
   // Stamens (male): filaments + anthers
-  E('path', { d: 'M-28,84 Q-64,22 -60,-34', fill: 'none', stroke: '#CBD5E1', 'stroke-width': 4 }, flwG);
+  E('path', { d: 'M-10,121 Q-78,88 -60,-34', fill: 'none', stroke: '#CBD5E1', 'stroke-width': 4 }, flwG);
   E('ellipse', { cx: -60, cy: -42, rx: 13, ry: 20, fill: '#F59E0B', stroke: '#FFE45C', 'stroke-width': 2.5 }, flwG);
-  E('path', { d: 'M28,84 Q64,22 60,-34', fill: 'none', stroke: '#CBD5E1', 'stroke-width': 4 }, flwG);
+  E('path', { d: 'M10,121 Q78,88 60,-34', fill: 'none', stroke: '#CBD5E1', 'stroke-width': 4 }, flwG);
   E('ellipse', { cx: 60, cy: -42, rx: 13, ry: 20, fill: '#F59E0B', stroke: '#FFE45C', 'stroke-width': 2.5 }, flwG);
   // Left labels: Male stamen
   const lblM = G(flwG);
@@ -43,7 +43,7 @@ scene('flowers', S => {
   const lblF = G(flwG);
   E('rect', { x: 158, y: -116, width: 174, height: 196, rx: 14, fill: 'rgba(34,197,94,0.14)', stroke: '#4ADE80', 'stroke-width': 2.5 }, lblF);
   T(lblF, 245, -84, 'FEMALE CARPEL', { size: 18, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(lblF, 245, -46, '• **Stigma** (catches)\n• **Style** (tube path)\n• **Ovary** (outer)\n• **Ovules** (eggs)', { size: 17, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB, lh: 27 });
+  T(lblF, 245, -46, '• **Stigma** (catches)\n• **Style** (tube path)\n• **Ovary** (outer)\n• **Ovules** (hold eggs)', { size: 17, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB, lh: 27 });
 
   // 2. Insect vs Wind Pollinated Compare (persists across insect & wind)
   const iwG = G(d.fg);
@@ -51,7 +51,7 @@ scene('flowers', S => {
   T(iwG, 0, -168, 'INSECT-POLLINATED vs WIND-POLLINATED FLOWERS', { size: 21, weight: 800, anchor: 'middle', fill: SCI9.gold });
   const insCol = G(iwG);
   E('rect', { x: -332, y: -136, width: 320, height: 324, rx: 16, fill: 'rgba(244,63,94,0.14)', stroke: '#FB7185', 'stroke-width': 3 }, insCol);
-  T(insCol, -172, -98, 'INSECT (e.g. Hibiscus)', { size: 21, weight: 800, anchor: 'middle', fill: '#FB7185' });
+  T(insCol, -172, -98, 'INSECT (e.g. Sweet pea)', { size: 21, weight: 800, anchor: 'middle', fill: '#FB7185' });
   T(insCol, -312, -56, '• **Large, bright** petals\n• Strong **scent & nectar**\n• Anthers **firmly inside**\n• **Sticky / spiky** pollen\n• **Sticky** enclosed stigma', { size: 19, weight: 700, fill: '#FFFFFF', boldFill: '#FFE45C', font: FB, lh: 42 });
 
   const wndCol = G(iwG);
@@ -106,7 +106,7 @@ scene('flowers', S => {
     [-170, -48, '1. WIND', 'Parachutes (dandelion)\n& Bukit Timah Shorea\nhelicopter wings', '#38BDF8'],
     [170, -48, '2. ANIMAL', 'Fleshy fruits eaten &\negested, or hooked\nburrs on animal fur', '#FB7185'],
     [-170, 96, '3. WATER', 'Buoyant air-filled husks:\ncoconuts & Sungei\nBuloh mangroves', '#2DD4BF'],
-    [170, 96, '4. EXPLOSIVE', 'Drying pods burst open\nunder tension: balsam\n& Gippsland wattles', '#F59E0B'],
+    [170, 96, '4. EXPLOSIVE', 'Pods burst open under\ntension: juicy balsam\n& dry Gippsland wattles', '#F59E0B'],
   ].map(([x, y, title, body, col]) => {
     const g = G(w4G); tr(g, x, y);
     E('rect', { x: -158, y: -62, width: 316, height: 126, rx: 16, fill: 'rgba(30,41,59,0.95)', stroke: col, 'stroke-width': 3 }, g);

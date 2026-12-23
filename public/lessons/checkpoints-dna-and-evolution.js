@@ -9,13 +9,13 @@
       title: 'Cold open: The Moth That Chose To Turn Black',
       words: [
         ['DNA', 'coiled chemical code inside cell nuclei carrying genetic instructions'],
-        ['Gametes', 'sex cells (sperm and egg) carrying half the body-cell chromosome count'],
+        ['Gametes', 'sex cells (sperm and egg) with half the chromosomes of a body cell (23, not 46, in humans; other species differ)'],
         ['Independent probability', 'each fertilisation is a fresh chance, not affected by earlier children'],
         ['Natural selection', 'pre-existing genetic variants survive and breed; individuals never choose to adapt']
       ],
       qs: [
         {
-          q: 'Why would chromosome counts crash if human sperm and egg each carried 46 chromosomes?',
+          q: 'What would go wrong if human sperm and egg each carried 46 chromosomes?',
           o: [
             'Cells would lose all DNA',
             'Chromosome counts would double every generation (46 → 92 → 184 → 368)',
@@ -134,7 +134,7 @@
         ['Mutation', 'a random change in DNA base sequence creating brand-new alleles'],
         ['V-C-S-R-G', 'Variation, Competition, Survival, Reproduction (alleles), Generations — five natural selection steps'],
         ['Antibiotic resistance', 'resistant bacteria mutants survive antibiotics and multiply; never write immune'],
-        ['Darwin vs Lamarck', 'pre-existing inherited alleles are selected; acquired lifetime traits are not inherited']
+        ['Darwin vs Lamarck', 'pre-existing inherited variation is selected; acquired lifetime traits are not inherited']
       ],
       qs: [
         {

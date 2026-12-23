@@ -79,16 +79,16 @@ scene('pressure', S => {
   T(liqPanel, -170, -124, 'Spouting Bottle Test', { size: 18.5, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
   E('rect', { x: -306, y: -96, width: 92, height: 210, fill: 'rgba(56,189,248,0.34)', stroke: '#E2E8F0', 'stroke-width': 3 }, liqPanel);
   // 3 animated water jets shooting further with depth
-  const jet1 = E('path', { d: 'M-214,-56 Q-184,-52 -176,114', fill: 'none', stroke: '#7DD3FC', 'stroke-width': 3.5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, liqPanel);
-  const jet2 = E('path', { d: 'M-214,6 Q-154,10 -132,114', fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.2, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, liqPanel);
-  const jet3 = E('path', { d: 'M-214,68 Q-104,70 -44,114', fill: 'none', stroke: '#FF6B6B', 'stroke-width': 5.2, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, liqPanel);
+  const jet1 = E('path', { d: 'M-214,-56 Q-164.5,-56 -115,114', fill: 'none', stroke: '#7DD3FC', 'stroke-width': 3.5, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, liqPanel);
+  const jet2 = E('path', { d: 'M-214,6 Q-151,6 -88,114', fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.2, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, liqPanel);
+  const jet3 = E('path', { d: 'M-214,68 Q-162,68 -110,114', fill: 'none', stroke: '#FF6B6B', 'stroke-width': 5.2, pathLength: 1, 'stroke-dasharray': '1 1', 'stroke-dashoffset': 1 }, liqPanel);
   T(liqPanel, -148, -62, 'Low P', { size: 15, weight: 800, fill: '#94A3B8', font: FB });
-  T(liqPanel, -102, 54, 'HIGHEST P!', { size: 16, weight: 800, fill: '#FF6B6B', font: FB });
+  T(liqPanel, -102, 44, 'HIGHEST P!\nfastest jet', { size: 16, weight: 800, fill: '#FF6B6B', font: FB, lh: 19 });
   E('line', { x1: -316, y1: 114, x2: -22, y2: 114, stroke: '#94A3B8', 'stroke-width': 3 }, liqPanel);
 
   // Right half: Marina Barrage / Dam Wall cross-section
   E('rect', { x: 8, y: -152, width: 324, height: 296, rx: 14, fill: 'rgba(255,255,255,0.04)', stroke: '#56D69B', 'stroke-width': 2.5 }, liqPanel);
-  T(liqPanel, 170, -124, 'Marina Barrage & Dam Walls', { size: 18.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  T(liqPanel, 170, -124, 'Reservoir Dam Walls', { size: 18.5, weight: 800, anchor: 'middle', fill: '#56D69B' });
   // Reservoir water
   E('rect', { x: 26, y: -88, width: 120, height: 196, fill: 'rgba(56,189,248,0.32)' }, liqPanel);
   // Sloped thick-base concrete dam wall
@@ -123,7 +123,7 @@ scene('pressure', S => {
   T(gasPanel, 151, 94, 'More particles per unit volume\n**More frequent wall collisions**\n→ Pressure **increases**!', { size: 17.5, weight: 700, anchor: 'middle', fill: '#FFFFFF', boldFill: '#56D69B', font: FB, lh: 26 });
 
   /* 6. Atmospheric Pressure & Collapsing Carton ('atmo') */
-  const atmoCard = sci9Card(d.fg, '**ATMOSPHERIC PRESSURE (AIR COLUMN WEIGHT)**\nSea level: ~**101 000 Pa** (**101 kPa**)\nHigher **altitude** → less air above & lower density → pressure **drops**!\n\n**11 km Aircraft Cabins:** sealed & pressurised (outside < ¼ sea level)!\n**Collapsed Juice Carton:** sucking removes inside air → higher **external atmospheric pressure** pushes walls inward!', {
+  const atmoCard = sci9Card(d.fg, '**ATMOSPHERIC PRESSURE (FROM THE WEIGHT OF AIR)**\nSea level: ~**101 000 Pa** (**101 kPa**)\nHigher **altitude** → less air above & lower density → pressure **drops**!\n\n**11 km Aircraft Cabins:** sealed & pressurised (outside < ¼ sea level)!\n**Collapsed Juice Carton:** sucking removes inside air → higher **external atmospheric pressure** pushes walls inward!', {
     w: 700, size: 21.5, stroke: SCI9.emerald, boldFill: '#FFE45C', tab: 'ATMOSPHERE & ALTITUDE', tabCol: '#15803D',
   });
 

@@ -8,13 +8,13 @@
     cold: {
       title: "Cold open",
       words: [
-        ["Soluble salt", "Ionic compound dissolved in water, made by neutralising an acid."],
+        ["Soluble salt", "Ionic compound that dissolves in water, made by neutralising an acid."],
         ["Chemically pure", "Contains only a single element or a single compound, nothing else."],
         ["Retention factor (Rf)", "Ratio between 0 and 1 with no units showing dye travel."],
         ["Lit vs glowing splint", "Lit splint tests hydrogen (pop); glowing splint tests oxygen (relights)."]
       ],
       qs: [
-        { q: "Why will Neel's copper wire NOT produce copper(II) sulfate crystals in dilute sulfuric acid?", o: ["Because sulfuric acid only forms chloride salts", "Because unreactive copper metal does not react with dilute acids", "Because copper dissolves too rapidly and boils over", "Because copper must be tested with a glowing splint first"], a: 1, e: "Copper sits below hydrogen in the reactivity series, so copper metal does not react with dilute acids — use insoluble copper(II) oxide or carbonate instead." },
+        { q: "Why will Neel's copper wire NOT produce copper(II) sulfate crystals in dilute sulfuric acid?", o: ["Because sulfuric acid only forms chloride salts", "Because unreactive copper metal does not react with dilute sulfuric acid", "Because copper dissolves too rapidly and boils over", "Because copper must be tested with a glowing splint first"], a: 1, e: "Copper sits below hydrogen in the reactivity series, so copper metal does not react with dilute sulfuric acid — use insoluble copper(II) oxide or carbonate instead." },
         { q: "Neel records an Rf value of 1.54 cm from his pen-line chromatogram. Which statement explains why this result is impossible?", o: ["Rf must be measured in millimetres instead of centimetres", "Rf values are always between 0 and 1 with no units", "Rf values are always greater than 10 for coloured inks", "Pen ink always gives an exact Rf of 1.00"], a: 1, e: "A spot can never overtake the solvent carrying it, so Rf is always between 0 and 1 — and centimetre units cancel out completely." }
       ]
     },
@@ -29,7 +29,7 @@
         ["Titration", "Indicator method mixing exact acid and soluble alkali volumes without excess."]
       ],
       qs: [
-        { q: "Which acid and insoluble solid react to make pure copper(II) nitrate crystals?", o: ["Sulfuric acid and copper metal", "Hydrochloric acid and copper(II) oxide", "Nitric acid and excess copper(II) oxide or copper(II) carbonate", "Nitric acid and copper metal wire"], a: 2, e: "Nitrate salts come from nitric acid, and unreactive copper metal will not react — so react nitric acid with excess insoluble copper(II) oxide or copper(II) carbonate." },
+        { q: "Which acid and insoluble solid react to make pure copper(II) nitrate crystals?", o: ["Sulfuric acid and copper metal", "Hydrochloric acid and copper(II) oxide", "Nitric acid and excess copper(II) oxide or copper(II) carbonate", "Nitric acid and excess zinc oxide"], a: 2, e: "Nitrate salts come from nitric acid, and copper metal would give off toxic nitrogen dioxide — so react nitric acid with excess insoluble copper(II) oxide or copper(II) carbonate." },
         { q: "Why should you evaporate a copper(II) sulfate filtrate gently over a water bath instead of boiling it fiercely to dryness?", o: ["Boiling dry causes spitting and drives off water of crystallisation into anhydrous powder", "Water baths keep unreacted black copper(II) oxide dissolved in the crystals", "Boiling dry turns blue copper(II) sulfate into insoluble copper metal", "Water baths make the crystals melt at a lower temperature"], a: 0, e: "Heating fiercely to dryness causes hot concentrated salt to spit and drives off water of crystallisation (turning crystals into dull anhydrous powder or decomposing them)." }
       ]
     },
